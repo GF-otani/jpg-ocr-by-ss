@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JPG_OCR_by_SS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/openseadragon@5.0/build/openseadragon/openseadragon.min.js"></script>
+</head>
+<body>
+<header>
+  <strong>JPG_OCR_by_SS</strong>
+  <button id="open">画像フォルダを選択</button>
+  <button id="add">＋ 範囲追加</button>
+  <button id="adjust">ページ微調整</button>
+  <button id="reset">この画像の補正解除</button>
+  <button id="batch" class="accent" disabled>一括OCR</button>
+  <span id="status">画像フォルダを選択してください</span>
+</header>
+<main>
+  <section class="viewer-wrap">
+    <div id="viewer"></div>
+    <div class="pager"><button id="prev">◀</button><span id="page">0 / 0</span><button id="next">▶</button></div>
+  </section>
+  <aside>
+    <div class="title-row"><h2>選択範囲とOCR順</h2><span id="mode">閲覧モード</span></div>
+    <p class="help">範囲は全画像、奇数番目の画像、偶数番目の画像に適用できます。画像ごとの微調整も可能です。</p>
+    <div id="regions"></div>
+    <hr>
+    <h2>一括OCR結果</h2>
+    <div id="batchResult" class="result">未実行</div>
+    <button id="folder" class="secondary">TEI/XML保存先を開く</button>
+  </aside>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

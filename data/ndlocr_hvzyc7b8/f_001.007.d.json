@@ -1,0 +1,818 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3692,
+            121
+          ],
+          [
+            3692,
+            1312
+          ],
+          [
+            3765,
+            121
+          ],
+          [
+            3765,
+            1312
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「爾は今日まで、二つの大事をして御いで",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3590,
+            98
+          ],
+          [
+            3590,
+            1321
+          ],
+          [
+            3665,
+            98
+          ],
+          [
+            3665,
+            1321
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "になつた。一つは誕生、一つは結婚、誕生",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3466,
+            97
+          ],
+          [
+            3466,
+            1320
+          ],
+          [
+            3537,
+            97
+          ],
+          [
+            3537,
+            1320
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "の時には、母君の力により、結婚の時には",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3361,
+            95
+          ],
+          [
+            3361,
+            1318
+          ],
+          [
+            3432,
+            95
+          ],
+          [
+            3432,
+            1318
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "夫君の腕によつて、新しい世界に進むで御",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3255,
+            99
+          ],
+          [
+            3255,
+            1320
+          ],
+          [
+            3322,
+            99
+          ],
+          [
+            3322,
+            1320
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "いでになつた。爾の兩親も親戚も隣人も",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3149,
+            89
+          ],
+          [
+            3149,
+            1313
+          ],
+          [
+            3218,
+            89
+          ],
+          [
+            3218,
+            1313
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "皆歡び祝つた。 けれども其は皆だめであつ",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3025,
+            97
+          ],
+          [
+            3025,
+            1318
+          ],
+          [
+            3093,
+            97
+          ],
+          [
+            3093,
+            1318
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "た。爾の三十年の旅には、少しも幸の花が",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2914,
+            105
+          ],
+          [
+            2914,
+            1279
+          ],
+          [
+            2985,
+            105
+          ],
+          [
+            2985,
+            1279
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "さかなかつた。けれども三番目の大事が、",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2808,
+            100
+          ],
+          [
+            2808,
+            1318
+          ],
+          [
+            2875,
+            100
+          ],
+          [
+            2875,
+            1318
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "今眼のまへに迫つてきました。爾の周圍の",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2698,
+            98
+          ],
+          [
+            2698,
+            1322
+          ],
+          [
+            2767,
+            98
+          ],
+          [
+            2767,
+            1322
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "人々は、此度は皆悲みます。けれども此",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2590,
+            97
+          ],
+          [
+            2590,
+            1324
+          ],
+          [
+            2659,
+            97
+          ],
+          [
+            2659,
+            1324
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "度こそは、爾は、親に別れ、夫に別れ、唯",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2477,
+            97
+          ],
+          [
+            2477,
+            1325
+          ],
+          [
+            2547,
+            97
+          ],
+          [
+            2547,
+            1325
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "佛の御まことに縋つて、眞實の幸の御國",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2371,
+            102
+          ],
+          [
+            2371,
+            1326
+          ],
+          [
+            2437,
+            102
+          ],
+          [
+            2437,
+            1326
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に御進みになります。其時は今であります。",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2259,
+            100
+          ],
+          [
+            2259,
+            875
+          ],
+          [
+            2327,
+            100
+          ],
+          [
+            2327,
+            875
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "御心靜かに御待ちなさい。」",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2108,
+            120
+          ],
+          [
+            2108,
+            1327
+          ],
+          [
+            2190,
+            120
+          ],
+          [
+            2190,
+            1327
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "私の語の終はるを待つて、此友",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1979,
+            0
+          ],
+          [
+            1979,
+            1317
+          ],
+          [
+            2060,
+            0
+          ],
+          [
+            2060,
+            1317
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一は「私は今は此世の事は何も心に",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1849,
+            0
+          ],
+          [
+            1849,
+            1308
+          ],
+          [
+            1932,
+            0
+          ],
+          [
+            1932,
+            1308
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一懸りませぬ。三人の兒の行末につ",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1719,
+            40
+          ],
+          [
+            1719,
+            1314
+          ],
+          [
+            1799,
+            40
+          ],
+          [
+            1799,
+            1314
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "いても、悶えませぬ。唯斯る罪の",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1586,
+            33
+          ],
+          [
+            1586,
+            1316
+          ],
+          [
+            1669,
+            33
+          ],
+          [
+            1669,
+            1316
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "身が、大悲の御膝下に參らるゝこ",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1461,
+            0
+          ],
+          [
+            1461,
+            1317
+          ],
+          [
+            1539,
+            0
+          ],
+          [
+            1539,
+            1317
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "「との仕合を喜んでをります」との",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1328,
+            0
+          ],
+          [
+            1328,
+            1320
+          ],
+          [
+            1415,
+            0
+          ],
+          [
+            1415,
+            1320
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "事であつた。私は其善く聞かれた",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            31
+          ],
+          [
+            1198,
+            1319
+          ],
+          [
+            1280,
+            31
+          ],
+          [
+            1280,
+            1319
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ことを喜んで、直に歸つた。歸り",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1065,
+            0
+          ],
+          [
+            1065,
+            1319
+          ],
+          [
+            1150,
+            0
+          ],
+          [
+            1150,
+            1319
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "「ながらも大悲引接の思ひ計られぬ",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            934,
+            0
+          ],
+          [
+            934,
+            1322
+          ],
+          [
+            1020,
+            0
+          ],
+          [
+            1020,
+            1322
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "「御力を仰がずにはゐられなかつた",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            127
+          ],
+          [
+            805,
+            1328
+          ],
+          [
+            891,
+            127
+          ],
+          [
+            891,
+            1328
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "十九日午後、河合氏の寓居の隣",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            676,
+            0
+          ],
+          [
+            676,
+            1329
+          ],
+          [
+            755,
+            0
+          ],
+          [
+            755,
+            1329
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一なる圓宗寺の本堂にて、嚴かに告",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            541,
+            0
+          ],
+          [
+            541,
+            1318
+          ],
+          [
+            630,
+            0
+          ],
+          [
+            630,
+            1318
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "別式が行はれた。一卷の『小經』が",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            413,
+            11
+          ],
+          [
+            413,
+            1285
+          ],
+          [
+            501,
+            11
+          ],
+          [
+            501,
+            1285
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "誦まれた。私は柩の側に立つて、",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            282,
+            0
+          ],
+          [
+            282,
+            1324
+          ],
+          [
+            368,
+            0
+          ],
+          [
+            368,
+            1324
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一「私共は、我友達よ、皆私のやうに",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            150,
+            0
+          ],
+          [
+            150,
+            1325
+          ],
+          [
+            234,
+            0
+          ],
+          [
+            234,
+            1325
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "|進めと語らるゝ此柩の中なる人の",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            18,
+            42
+          ],
+          [
+            18,
+            1294
+          ],
+          [
+            106,
+            42
+          ],
+          [
+            106,
+            1294
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "敎を、 共に頂きたい」 との旨を、",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3862,
+    "img_height": 1399,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.007.d.jpg",
+    "img_name": "f_001.007.d.jpg"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            1287,
+            1117
+          ],
+          [
+            1287,
+            1226
+          ],
+          [
+            2643,
+            1117
+          ],
+          [
+            2643,
+            1226
+          ]
+        ],
+        "id": 0,
+        "isVertical": "false",
+        "text": "第壹第卷壹號",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3654,
+            232
+          ],
+          [
+            3654,
+            1119
+          ],
+          [
+            3727,
+            232
+          ],
+          [
+            3727,
+            1119
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "如來爲一切、常作慈父母。",
+        "isTextline": "true",
+        "confidence": 0.953,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3508,
+            229
+          ],
+          [
+            3508,
+            1120
+          ],
+          [
+            3577,
+            229
+          ],
+          [
+            3577,
+            1120
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "當知諸衆生、皆是如來子。",
+        "isTextline": "true",
+        "confidence": 0.955,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3357,
+            233
+          ],
+          [
+            3357,
+            1120
+          ],
+          [
+            3427,
+            233
+          ],
+          [
+            3427,
+            1120
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "世尊大慈悲、爲衆修苦行。",
+        "isTextline": "true",
+        "confidence": 0.954,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3205,
+            234
+          ],
+          [
+            3205,
+            1121
+          ],
+          [
+            3281,
+            234
+          ],
+          [
+            3281,
+            1121
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "如火著鬼魅、狂亂多所爲。",
+        "isTextline": "true",
+        "confidence": 0.935,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3054,
+            746
+          ],
+          [
+            3054,
+            1139
+          ],
+          [
+            3123,
+            746
+          ],
+          [
+            3123,
+            1139
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "『涅槃經』",
+        "isTextline": "true",
+        "confidence": 0.938,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            760,
+            216
+          ],
+          [
+            760,
+            1098
+          ],
+          [
+            823,
+            216
+          ],
+          [
+            823,
+            1098
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "子の母をおもふがごとくにて、",
+        "isTextline": "true",
+        "confidence": 0.951,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            611,
+            216
+          ],
+          [
+            611,
+            1096
+          ],
+          [
+            677,
+            216
+          ],
+          [
+            677,
+            1096
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "衆生、佛を憶すれば、",
+        "isTextline": "true",
+        "confidence": 0.953,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            464,
+            213
+          ],
+          [
+            464,
+            1100
+          ],
+          [
+            526,
+            213
+          ],
+          [
+            526,
+            1100
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "現前當來とほからず、",
+        "isTextline": "true",
+        "confidence": 0.951,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            317,
+            213
+          ],
+          [
+            317,
+            1094
+          ],
+          [
+            381,
+            213
+          ],
+          [
+            381,
+            1094
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "如來を拜見うたがはす、",
+        "isTextline": "true",
+        "confidence": 0.95,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            165,
+            671
+          ],
+          [
+            165,
+            1138
+          ],
+          [
+            232,
+            671
+          ],
+          [
+            232,
+            1138
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "『淨土和讃』",
+        "isTextline": "true",
+        "confidence": 0.922,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3873,
+    "img_height": 1434,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.001.a.jpg",
+    "img_name": "f_001.001.a.jpg"
+  }
+}
