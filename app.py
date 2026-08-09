@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+import copy
 import json
 import mimetypes
 import re
@@ -53,7 +54,15 @@ class Api:
         parts = re.split(r"(\d+)", path.name.lower())
         return [int(part) if part.isdigit() else part for part in parts]
 
-    def select_image_folder(self):
+    def select_image_folder(self, current_project=None):
+        # 新しいフォルダへ切り替える前に、現在の共通OCR範囲を退避する。
+        # ページ別微調整(overrides)はフォルダ間でページ対応が保証できないため引き継がない。
+        inherited_regions = []
+        if isinstance(current_project, dict):
+            current_regions = current_project.get("regions", [])
+            if isinstance(current_regions, list):
+                inherited_regions = copy.deepcopy(current_regions)
+
         result = webview.active_window().create_file_dialog(webview.FileDialog.FOLDER)
         if not result:
             return {"cancelled": True}
@@ -91,7 +100,7 @@ class Api:
             "sourceFolder": str(selected_folder),
             "sourceName": self.source_name,
             "pageCount": len(self.pages),
-            "regions": [],
+            "regions": inherited_regions,
             "overrides": {},
         }
         self.save_project(project)
@@ -104,6 +113,7 @@ class Api:
             "page": self.get_page(0),
             "project": project,
             "invalidImages": invalid_images,
+            "continuedRegionCount": len(inherited_regions),
         }
 
     def get_page(self, index):
