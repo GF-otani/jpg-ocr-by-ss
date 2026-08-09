@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3623,
+            0
+          ],
+          [
+            3623,
+            1339
+          ],
+          [
+            3705,
+            0
+          ],
+          [
+            3705,
+            1339
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「るけれども、誰も仰ぎもせず、各",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3492,
+            0
+          ],
+          [
+            3492,
+            942
+          ],
+          [
+            3573,
+            0
+          ],
+          [
+            3573,
+            942
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一各暗い道に急いでゐた。",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3360,
+            87
+          ],
+          [
+            3360,
+            1337
+          ],
+          [
+            3446,
+            87
+          ],
+          [
+            3446,
+            1337
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "廿六日、何となく疲れを覺えた。",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3236,
+            0
+          ],
+          [
+            3236,
+            1334
+          ],
+          [
+            3315,
+            0
+          ],
+          [
+            3315,
+            1334
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "(此日は巢鴨の同朋だけをたづねた",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3101,
+            0
+          ],
+          [
+            3101,
+            1334
+          ],
+          [
+            3183,
+            0
+          ],
+          [
+            3183,
+            1334
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一落合寅平氏及び令室を見て、令室",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2969,
+            0
+          ],
+          [
+            2969,
+            1335
+          ],
+          [
+            3051,
+            0
+          ],
+          [
+            3051,
+            1335
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "一が當日猛火の中を、知人の身を勞",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2841,
+            43
+          ],
+          [
+            2841,
+            1307
+          ],
+          [
+            2923,
+            43
+          ],
+          [
+            2923,
+            1307
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "はりながら遁れ來られた話は、私",
+        "isTextline": "true",
+        "confidence": 0.853,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2711,
+            0
+          ],
+          [
+            2711,
+            1338
+          ],
+          [
+            2796,
+            0
+          ],
+          [
+            2796,
+            1338
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一に尊かつた。落合氏は、國民思想",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2578,
+            0
+          ],
+          [
+            2578,
+            1339
+          ],
+          [
+            2661,
+            0
+          ],
+          [
+            2661,
+            1339
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "「の將來について、私に大切な注意",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2457,
+            42
+          ],
+          [
+            2457,
+            681
+          ],
+          [
+            2531,
+            42
+          ],
+          [
+            2531,
+            681
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "をあたへられた。",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2321,
+            123
+          ],
+          [
+            2321,
+            1340
+          ],
+          [
+            2407,
+            123
+          ],
+          [
+            2407,
+            1340
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "此日、三度ほど、地が裂しく震",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2191,
+            0
+          ],
+          [
+            2191,
+            1336
+          ],
+          [
+            2276,
+            0
+          ],
+          [
+            2276,
+            1336
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一つた。私共の命は、本當に明日を",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2065,
+            9
+          ],
+          [
+            2065,
+            776
+          ],
+          [
+            2143,
+            9
+          ],
+          [
+            2143,
+            776
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "測ることができぬ。",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1929,
+            299
+          ],
+          [
+            1929,
+            832
+          ],
+          [
+            2002,
+            299
+          ],
+          [
+            2002,
+            832
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "(八)横濱",
+        "isTextline": "true",
+        "confidence": 0.507,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1795,
+            123
+          ],
+          [
+            1795,
+            1339
+          ],
+          [
+            1882,
+            123
+          ],
+          [
+            1882,
+            1339
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "廿七日、 小石川の水道端に小松",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1667,
+            0
+          ],
+          [
+            1667,
+            1337
+          ],
+          [
+            1751,
+            0
+          ],
+          [
+            1751,
+            1337
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一茂治氏夫妻を見、轉じて飯田町を",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1539,
+            40
+          ],
+          [
+            1539,
+            1333
+          ],
+          [
+            1619,
+            40
+          ],
+          [
+            1619,
+            1333
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "かけまわつて一同朋をたづね、そ",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1406,
+            25
+          ],
+          [
+            1406,
+            1333
+          ],
+          [
+            1490,
+            25
+          ],
+          [
+            1490,
+            1333
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "れから汽車に乘り、新宿、品川を",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1278,
+            0
+          ],
+          [
+            1278,
+            858
+          ],
+          [
+            1361,
+            0
+          ],
+          [
+            1361,
+            858
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "經て、横濱に入つた。",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1142,
+            120
+          ],
+          [
+            1142,
+            1334
+          ],
+          [
+            1229,
+            120
+          ],
+          [
+            1229,
+            1334
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "身動きならぬ程の群衆を押分け",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1018,
+            28
+          ],
+          [
+            1018,
+            1337
+          ],
+          [
+            1098,
+            28
+          ],
+          [
+            1098,
+            1337
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "て、驛を出づれば、灰塵濛々とし",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            883,
+            0
+          ],
+          [
+            883,
+            1338
+          ],
+          [
+            971,
+            0
+          ],
+          [
+            971,
+            1338
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "て前が暗い。半ば燒け壞れた煉瓦",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            758,
+            0
+          ],
+          [
+            758,
+            1329
+          ],
+          [
+            845,
+            0
+          ],
+          [
+            845,
+            1329
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一の建物に寄りながら、買ひ得た牛",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            620,
+            15
+          ],
+          [
+            620,
+            1328
+          ],
+          [
+            708,
+            15
+          ],
+          [
+            708,
+            1328
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "乳一壜を飮み、埃の中を櫻木町に",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            496,
+            0
+          ],
+          [
+            496,
+            1336
+          ],
+          [
+            581,
+            0
+          ],
+          [
+            581,
+            1336
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一進んだ。往來の車と人との騷がし",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            367,
+            0
+          ],
+          [
+            367,
+            1327
+          ],
+          [
+            455,
+            0
+          ],
+          [
+            455,
+            1327
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "さ、堪へられぬ程であつた。然る",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            234,
+            0
+          ],
+          [
+            234,
+            1333
+          ],
+          [
+            317,
+            0
+          ],
+          [
+            317,
+            1333
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一に櫻木町を經て、公園にむかへば、",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            101,
+            13
+          ],
+          [
+            101,
+            1332
+          ],
+          [
+            189,
+            13
+          ],
+          [
+            189,
+            1332
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "往來の人が俄に少い。寂しさの思",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1,
+            29
+          ],
+          [
+            1,
+            945
+          ],
+          [
+            54,
+            29
+          ],
+          [
+            54,
+            945
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "が、朝のやうこ勇いた。",
+        "isTextline": "true",
+        "confidence": 0.798,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3783,
+    "img_height": 1397,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.007.c.jpg",
+    "img_name": "f_002.007.c.jpg"
+  }
+}

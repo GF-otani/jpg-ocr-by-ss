@@ -1,0 +1,714 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3679,
+            52
+          ],
+          [
+            3679,
+            1346
+          ],
+          [
+            3758,
+            52
+          ],
+          [
+            3758,
+            1346
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "やうに定まつてあることは、私共",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3547,
+            0
+          ],
+          [
+            3547,
+            1347
+          ],
+          [
+            3633,
+            0
+          ],
+          [
+            3633,
+            1347
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "の都合からではなく、 愚かな私共",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3414,
+            0
+          ],
+          [
+            3414,
+            1348
+          ],
+          [
+            3495,
+            0
+          ],
+          [
+            3495,
+            1348
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一の都合を案じて下さつた大悲の親",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3287,
+            0
+          ],
+          [
+            3287,
+            1343
+          ],
+          [
+            3369,
+            0
+          ],
+          [
+            3369,
+            1343
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一の思召からであつた。釋尊親しく",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3158,
+            0
+          ],
+          [
+            3158,
+            1348
+          ],
+          [
+            3242,
+            0
+          ],
+          [
+            3242,
+            1348
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "『其『涅槃經』において、思ふことも",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3025,
+            0
+          ],
+          [
+            3025,
+            1355
+          ],
+          [
+            3108,
+            0
+          ],
+          [
+            3108,
+            1355
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "修むることも、先づ聞くことに本",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2897,
+            54
+          ],
+          [
+            2897,
+            1348
+          ],
+          [
+            2974,
+            54
+          ],
+          [
+            2974,
+            1348
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "づかねばならぬことを示させられ",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2762,
+            0
+          ],
+          [
+            2762,
+            1337
+          ],
+          [
+            2847,
+            0
+          ],
+          [
+            2847,
+            1337
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "た。私共は我が思を措いて、先づ",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2634,
+            0
+          ],
+          [
+            2634,
+            1343
+          ],
+          [
+            2712,
+            0
+          ],
+          [
+            2712,
+            1343
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "『此『大經』の仰せを聞かねばならぬ",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2497,
+            49
+          ],
+          [
+            2497,
+            1347
+          ],
+          [
+            2582,
+            49
+          ],
+          [
+            2582,
+            1347
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "私共の御親は、 默つて御いでにな",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2377,
+            0
+          ],
+          [
+            2377,
+            1315
+          ],
+          [
+            2450,
+            0
+          ],
+          [
+            2450,
+            1315
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "らぬ。現に今語らせられてある。",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2240,
+            0
+          ],
+          [
+            2240,
+            1354
+          ],
+          [
+            2325,
+            0
+          ],
+          [
+            2325,
+            1354
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一私共は先つ其語らせたまふ所を聞",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2118,
+            50
+          ],
+          [
+            2118,
+            1301
+          ],
+          [
+            2196,
+            50
+          ],
+          [
+            2196,
+            1301
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "かねばならぬ。(大正十二、八、九、正午)",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1874,
+            242
+          ],
+          [
+            1874,
+            998
+          ],
+          [
+            1978,
+            242
+          ],
+          [
+            1978,
+            998
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "かりずまゐ",
+        "isTextline": "true",
+        "confidence": 0.783,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1753,
+            704
+          ],
+          [
+            1753,
+            1291
+          ],
+          [
+            1817,
+            704
+          ],
+          [
+            1817,
+            1291
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "佐々木義之",
+        "isTextline": "true",
+        "confidence": 0.688,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1451,
+            82
+          ],
+          [
+            1451,
+            1345
+          ],
+          [
+            1536,
+            82
+          ],
+          [
+            1536,
+            1345
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "「未來の淨土を望むことは要らぬ",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1326,
+            0
+          ],
+          [
+            1326,
+            1347
+          ],
+          [
+            1407,
+            0
+          ],
+          [
+            1407,
+            1347
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "「俺は此世をもつと善くしたいのだ",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1193,
+            46
+          ],
+          [
+            1193,
+            1343
+          ],
+          [
+            1275,
+            46
+          ],
+          [
+            1275,
+            1343
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "こゝに愛の生活を營めば、此世が",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1059,
+            0
+          ],
+          [
+            1059,
+            1344
+          ],
+          [
+            1146,
+            0
+          ],
+          [
+            1146,
+            1344
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "「即ち淨土ではないか」、と或る友が",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            930,
+            0
+          ],
+          [
+            930,
+            1352
+          ],
+          [
+            1013,
+            0
+          ],
+          [
+            1013,
+            1352
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "「申しました。至極尤もであります。",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            49
+          ],
+          [
+            801,
+            1355
+          ],
+          [
+            884,
+            49
+          ],
+          [
+            884,
+            1355
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "此世をもつと住みよくしたい、も",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            665,
+            55
+          ],
+          [
+            665,
+            1350
+          ],
+          [
+            751,
+            55
+          ],
+          [
+            751,
+            1350
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "つと完全にしたい、出來るなら此",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            539,
+            0
+          ],
+          [
+            539,
+            1344
+          ],
+          [
+            619,
+            0
+          ],
+          [
+            619,
+            1344
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一世を直ちに淨土であらせたい、と",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            411,
+            0
+          ],
+          [
+            411,
+            1339
+          ],
+          [
+            488,
+            0
+          ],
+          [
+            488,
+            1339
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "「は何人も願はしい希望でありませ",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            0
+          ],
+          [
+            270,
+            1342
+          ],
+          [
+            361,
+            0
+          ],
+          [
+            361,
+            1342
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一う。私共は實際幸福な生活に居る",
+        "isTextline": "true",
+        "confidence": 0.801,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            146,
+            0
+          ],
+          [
+            146,
+            1351
+          ],
+          [
+            230,
+            0
+          ],
+          [
+            230,
+            1351
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "「時、よく「淨土のようだ」と申し",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            1351
+          ],
+          [
+            99,
+            39
+          ],
+          [
+            99,
+            1351
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ます。若し「淨土」を、單に形容詞",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3859,
+    "img_height": 1404,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.003.c.jpg",
+    "img_name": "f_001.003.c.jpg"
+  }
+}

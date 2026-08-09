@@ -1,0 +1,896 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3603,
+            238
+          ],
+          [
+            3603,
+            1023
+          ],
+          [
+            3705,
+            238
+          ],
+          [
+            3705,
+            1023
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "病に臥して",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3496,
+            789
+          ],
+          [
+            3496,
+            1243
+          ],
+          [
+            3545,
+            789
+          ],
+          [
+            3545,
+            1243
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "よしゆき",
+        "isTextline": "true",
+        "confidence": 0.673,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3383,
+            397
+          ],
+          [
+            3383,
+            452
+          ],
+          [
+            3442,
+            397
+          ],
+          [
+            3442,
+            452
+          ]
+        ],
+        "id": 2,
+        "isVertical": "false",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.481,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3056,
+            391
+          ],
+          [
+            3056,
+            452
+          ],
+          [
+            3118,
+            391
+          ],
+          [
+            3118,
+            452
+          ]
+        ],
+        "id": 3,
+        "isVertical": "false",
+        "text": "01",
+        "isTextline": "true",
+        "confidence": 0.491,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3252,
+            198
+          ],
+          [
+            3252,
+            1368
+          ],
+          [
+            3316,
+            198
+          ],
+          [
+            3316,
+            1368
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "泣かんにも涙なかりき我がむねの影くろ",
+        "isTextline": "true",
+        "confidence": 0.927,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3146,
+            201
+          ],
+          [
+            3146,
+            855
+          ],
+          [
+            3208,
+            201
+          ],
+          [
+            3208,
+            855
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ぐろとうつりいでし時",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2924,
+            201
+          ],
+          [
+            2924,
+            1374
+          ],
+          [
+            2986,
+            201
+          ],
+          [
+            2986,
+            1374
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "土用に入りてにはかにあつし三日目の夕",
+        "isTextline": "true",
+        "confidence": 0.921,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2818,
+            199
+          ],
+          [
+            2818,
+            918
+          ],
+          [
+            2877,
+            199
+          ],
+          [
+            2877,
+            918
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "方不意に血をはきにけり",
+        "isTextline": "true",
+        "confidence": 0.914,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2707,
+            205
+          ],
+          [
+            2707,
+            1377
+          ],
+          [
+            2770,
+            205
+          ],
+          [
+            2770,
+            1377
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "このからだすて離れよかも御ほとけの光",
+        "isTextline": "true",
+        "confidence": 0.932,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2599,
+            202
+          ],
+          [
+            2599,
+            908
+          ],
+          [
+            2658,
+            202
+          ],
+          [
+            2658,
+            908
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "のくにへゆきむまれかも",
+        "isTextline": "true",
+        "confidence": 0.938,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2488,
+            201
+          ],
+          [
+            2488,
+            1370
+          ],
+          [
+            2549,
+            201
+          ],
+          [
+            2549,
+            1370
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "うまゐせぬ枕にちかくごゐさぎのするど",
+        "isTextline": "true",
+        "confidence": 0.944,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2382,
+            200
+          ],
+          [
+            2382,
+            908
+          ],
+          [
+            2439,
+            200
+          ],
+          [
+            2439,
+            908
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "くなきすぎてゆきにけり",
+        "isTextline": "true",
+        "confidence": 0.92,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2272,
+            203
+          ],
+          [
+            2272,
+            1378
+          ],
+          [
+            2333,
+            203
+          ],
+          [
+            2333,
+            1378
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ごゐさぎの音もきこえずなりにけり血を",
+        "isTextline": "true",
+        "confidence": 0.934,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2142,
+            199
+          ],
+          [
+            2142,
+            911
+          ],
+          [
+            2201,
+            199
+          ],
+          [
+            2201,
+            911
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "はきし夜の靜かなるかな",
+        "isTextline": "true",
+        "confidence": 0.927,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2030,
+            197
+          ],
+          [
+            2030,
+            1376
+          ],
+          [
+            2092,
+            197
+          ],
+          [
+            2092,
+            1376
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "みひらけば妻はまだいねでかたはらに息",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1921,
+            203
+          ],
+          [
+            1921,
+            911
+          ],
+          [
+            1982,
+            203
+          ],
+          [
+            1982,
+            911
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "つくわれを見守りてをり",
+        "isTextline": "true",
+        "confidence": 0.929,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1813,
+            192
+          ],
+          [
+            1813,
+            1376
+          ],
+          [
+            1876,
+            192
+          ],
+          [
+            1876,
+            1376
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "夜いきれのあつきがなかにおもふかなわ",
+        "isTextline": "true",
+        "confidence": 0.932,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1704,
+            199
+          ],
+          [
+            1704,
+            920
+          ],
+          [
+            1766,
+            199
+          ],
+          [
+            1766,
+            920
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "れみづからのおもき業因",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1594,
+            199
+          ],
+          [
+            1594,
+            1374
+          ],
+          [
+            1660,
+            199
+          ],
+          [
+            1660,
+            1374
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "我が手くびしかとゝらへて此妻はこゑに",
+        "isTextline": "true",
+        "confidence": 0.929,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1486,
+            208
+          ],
+          [
+            1486,
+            919
+          ],
+          [
+            1548,
+            208
+          ],
+          [
+            1548,
+            919
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "いだして御なとなへをり",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1375,
+            194
+          ],
+          [
+            1375,
+            1375
+          ],
+          [
+            1439,
+            194
+          ],
+          [
+            1439,
+            1375
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "若不生者のちかひかしこし妻と我と眞夜",
+        "isTextline": "true",
+        "confidence": 0.928,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1268,
+            201
+          ],
+          [
+            1268,
+            902
+          ],
+          [
+            1331,
+            201
+          ],
+          [
+            1331,
+            902
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "のしゞまに御名を讃へつ",
+        "isTextline": "true",
+        "confidence": 0.853,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1158,
+            198
+          ],
+          [
+            1158,
+            1359
+          ],
+          [
+            1224,
+            198
+          ],
+          [
+            1224,
+            1359
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "しらじらと夜はあけにけりうまゐせぬ一",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1048,
+            194
+          ],
+          [
+            1048,
+            1312
+          ],
+          [
+            1112,
+            194
+          ],
+          [
+            1112,
+            1312
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "夜のあとの此あかりはも(去年の夏)",
+        "isTextline": "true",
+        "confidence": 0.932,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            965,
+            391
+          ],
+          [
+            965,
+            451
+          ],
+          [
+            1023,
+            391
+          ],
+          [
+            1023,
+            451
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "四一",
+        "isTextline": "true",
+        "confidence": 0.475,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            197
+          ],
+          [
+            852,
+            1375
+          ],
+          [
+            914,
+            197
+          ],
+          [
+            914,
+            1375
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "まくらべに波の音きゝひもすがら仰むき",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            746,
+            197
+          ],
+          [
+            746,
+            910
+          ],
+          [
+            807,
+            197
+          ],
+          [
+            807,
+            910
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "にねて今日も身ぢろがず",
+        "isTextline": "true",
+        "confidence": 0.922,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            195
+          ],
+          [
+            632,
+            1371
+          ],
+          [
+            697,
+            195
+          ],
+          [
+            697,
+            1371
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "われ死すもやまひいゆるも彌陀ぶつの大",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            526,
+            190
+          ],
+          [
+            526,
+            770
+          ],
+          [
+            587,
+            190
+          ],
+          [
+            587,
+            770
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "願業力命のまにまに",
+        "isTextline": "true",
+        "confidence": 0.921,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            417,
+            204
+          ],
+          [
+            417,
+            1361
+          ],
+          [
+            478,
+            204
+          ],
+          [
+            478,
+            1361
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "いさゝかの傷心やめよ彌陀ぶつの大きか",
+        "isTextline": "true",
+        "confidence": 0.931,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            316,
+            193
+          ],
+          [
+            316,
+            850
+          ],
+          [
+            374,
+            193
+          ],
+          [
+            374,
+            850
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "なしみわがためにこそ",
+        "isTextline": "true",
+        "confidence": 0.937,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            227,
+            387
+          ],
+          [
+            227,
+            448
+          ],
+          [
+            287,
+            387
+          ],
+          [
+            287,
+            448
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.712,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            92,
+            202
+          ],
+          [
+            92,
+            1368
+          ],
+          [
+            153,
+            202
+          ],
+          [
+            153,
+            1368
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "おそろしきゆめに驚きなきぬれてめざめ",
+        "isTextline": "true",
+        "confidence": 0.928,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2,
+            197
+          ],
+          [
+            2,
+            910
+          ],
+          [
+            48,
+            197
+          ],
+          [
+            48,
+            910
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "し夜半も御名をとなふる",
+        "isTextline": "true",
+        "confidence": 0.721,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3834,
+    "img_height": 1391,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.005.c.jpg",
+    "img_name": "jpg.005.c.jpg"
+  }
+}

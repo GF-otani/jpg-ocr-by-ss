@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3691,
+            1
+          ],
+          [
+            3691,
+            1300
+          ],
+          [
+            3774,
+            1
+          ],
+          [
+            3774,
+            1300
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "まふ。固より諸經皆尊い。けれど",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3557,
+            3
+          ],
+          [
+            3557,
+            1296
+          ],
+          [
+            3640,
+            3
+          ],
+          [
+            3640,
+            1296
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "も我が大御親の御心と御わざとは",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3424,
+            0
+          ],
+          [
+            3424,
+            1305
+          ],
+          [
+            3504,
+            0
+          ],
+          [
+            3504,
+            1305
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "斯經によらねば明かに知ることは",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3296,
+            0
+          ],
+          [
+            3296,
+            1306
+          ],
+          [
+            3375,
+            0
+          ],
+          [
+            3375,
+            1306
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "できぬ。此義において、斯經こそ",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3159,
+            0
+          ],
+          [
+            3159,
+            1308
+          ],
+          [
+            3246,
+            0
+          ],
+          [
+            3246,
+            1308
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "正しく諸經の本であり、 中心であ",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3032,
+            0
+          ],
+          [
+            3032,
+            1309
+          ],
+          [
+            3112,
+            0
+          ],
+          [
+            3112,
+            1309
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "る。隨つて私共にとつて、眞實唯",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2894,
+            0
+          ],
+          [
+            2894,
+            1317
+          ],
+          [
+            2981,
+            0
+          ],
+          [
+            2981,
+            1317
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一の常經である。是れこそ佛寶",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2765,
+            0
+          ],
+          [
+            2765,
+            1316
+          ],
+          [
+            2849,
+            0
+          ],
+          [
+            2849,
+            1316
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "(Buddha) より出でゝ僧寳(Sang-",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2628,
+            0
+          ],
+          [
+            2628,
+            1318
+          ],
+          [
+            2716,
+            0
+          ],
+          [
+            2716,
+            1318
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "(Dhar-",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2510,
+            8
+          ],
+          [
+            2510,
+            471
+          ],
+          [
+            2580,
+            8
+          ],
+          [
+            2580,
+            471
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "である。",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2366,
+            95
+          ],
+          [
+            2366,
+            1304
+          ],
+          [
+            2450,
+            95
+          ],
+          [
+            2450,
+            1304
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "私共は此現實の第一依處にむか",
+        "isTextline": "true",
+        "confidence": 0.914,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2241,
+            0
+          ],
+          [
+            2241,
+            1305
+          ],
+          [
+            2321,
+            0
+          ],
+          [
+            2321,
+            1305
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "はねばならぬ。今斯法が示されて",
+        "isTextline": "true",
+        "confidence": 0.602,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2110,
+            1
+          ],
+          [
+            2110,
+            1311
+          ],
+          [
+            2191,
+            1
+          ],
+          [
+            2191,
+            1311
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ある。第二の靈鷲山の會座は、遠",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1984,
+            0
+          ],
+          [
+            1984,
+            1318
+          ],
+          [
+            2064,
+            0
+          ],
+          [
+            2064,
+            1318
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "くではない、茲である。(九、二一、夜",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1868,
+            0
+          ],
+          [
+            1868,
+            1311
+          ],
+          [
+            1934,
+            0
+          ],
+          [
+            1934,
+            1311
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "七時、清水より東京に向ふ高麗丸の船室にて)",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1635,
+            244
+          ],
+          [
+            1635,
+            804
+          ],
+          [
+            1732,
+            244
+          ],
+          [
+            1732,
+            804
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "潮の音",
+        "isTextline": "true",
+        "confidence": 0.936,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1529,
+            799
+          ],
+          [
+            1529,
+            1250
+          ],
+          [
+            1576,
+            799
+          ],
+          [
+            1576,
+            1250
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "よしゆき",
+        "isTextline": "true",
+        "confidence": 0.367,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1413,
+            287
+          ],
+          [
+            1413,
+            728
+          ],
+          [
+            1466,
+            287
+          ],
+          [
+            1466,
+            728
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "こそのあき",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1257,
+            89
+          ],
+          [
+            1257,
+            1250
+          ],
+          [
+            1322,
+            89
+          ],
+          [
+            1322,
+            1250
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "うまゐせぬに明けちかみかもまだくらき",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1149,
+            86
+          ],
+          [
+            1149,
+            793
+          ],
+          [
+            1210,
+            86
+          ],
+          [
+            1210,
+            793
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "竹島あたり鴉なくきこゆ",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1031,
+            89
+          ],
+          [
+            1031,
+            1250
+          ],
+          [
+            1098,
+            89
+          ],
+          [
+            1098,
+            1250
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "狹庭べの其くまぐまのはたすゝきほにで",
+        "isTextline": "true",
+        "confidence": 0.924,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            929,
+            94
+          ],
+          [
+            929,
+            794
+          ],
+          [
+            986,
+            94
+          ],
+          [
+            986,
+            794
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "にけりとねながらにきく",
+        "isTextline": "true",
+        "confidence": 0.925,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            806,
+            90
+          ],
+          [
+            806,
+            1247
+          ],
+          [
+            870,
+            90
+          ],
+          [
+            870,
+            1247
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "もろてのべ鏡にうつしひさびさにみやる",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            92
+          ],
+          [
+            694,
+            797
+          ],
+          [
+            760,
+            92
+          ],
+          [
+            760,
+            797
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "海の面うすがすみせり",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            94
+          ],
+          [
+            575,
+            1260
+          ],
+          [
+            641,
+            94
+          ],
+          [
+            641,
+            1260
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "うみごしの三がねやまのいたゞきに目は",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            468,
+            95
+          ],
+          [
+            468,
+            801
+          ],
+          [
+            529,
+            95
+          ],
+          [
+            529,
+            801
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "てりながら雨もよひせり",
+        "isTextline": "true",
+        "confidence": 0.912,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            357,
+            98
+          ],
+          [
+            357,
+            1248
+          ],
+          [
+            421,
+            98
+          ],
+          [
+            421,
+            1248
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "うちみやるはしだがさきの尖端にいさよ",
+        "isTextline": "true",
+        "confidence": 0.925,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            251,
+            98
+          ],
+          [
+            251,
+            795
+          ],
+          [
+            311,
+            98
+          ],
+          [
+            311,
+            795
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ふくものあしはやみかも",
+        "isTextline": "true",
+        "confidence": 0.926,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            128,
+            94
+          ],
+          [
+            128,
+            1254
+          ],
+          [
+            193,
+            94
+          ],
+          [
+            193,
+            1254
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "なみがしらしろくたちそめ紺青のうみを",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            26,
+            98
+          ],
+          [
+            26,
+            794
+          ],
+          [
+            83,
+            98
+          ],
+          [
+            83,
+            794
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "おほひてあらしせまりく",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3832,
+    "img_height": 1372,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.002.h.jpg",
+    "img_name": "f_002.002.h.jpg"
+  }
+}

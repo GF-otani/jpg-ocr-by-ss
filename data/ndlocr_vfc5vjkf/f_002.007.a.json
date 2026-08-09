@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3634,
+            17
+          ],
+          [
+            3634,
+            1360
+          ],
+          [
+            3716,
+            17
+          ],
+          [
+            3716,
+            1360
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "つて風雨は盆々強さを加へた。上",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3504,
+            0
+          ],
+          [
+            3504,
+            1354
+          ],
+          [
+            3589,
+            0
+          ],
+          [
+            3589,
+            1354
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "野の森、日比谷の園、燒け錆びた",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3376,
+            0
+          ],
+          [
+            3376,
+            1360
+          ],
+          [
+            3460,
+            0
+          ],
+          [
+            3460,
+            1360
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "亞鉛の片にて葺ける犬小屋のやう",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3243,
+            0
+          ],
+          [
+            3243,
+            1362
+          ],
+          [
+            3329,
+            0
+          ],
+          [
+            3329,
+            1362
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "な假住居にゐる我が同胞の身の上",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3119,
+            48
+          ],
+          [
+            3119,
+            1333
+          ],
+          [
+            3198,
+            48
+          ],
+          [
+            3198,
+            1333
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "が如何であらうかと案じつゝも、",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2985,
+            0
+          ],
+          [
+            2985,
+            1361
+          ],
+          [
+            3071,
+            0
+          ],
+          [
+            3071,
+            1361
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "私は自分を庇ひつゝ、村上家の清",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2855,
+            0
+          ],
+          [
+            2855,
+            1362
+          ],
+          [
+            2939,
+            0
+          ],
+          [
+            2939,
+            1362
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "らかな室の溫かな褥の上に休んだ",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2728,
+            0
+          ],
+          [
+            2728,
+            1354
+          ],
+          [
+            2808,
+            0
+          ],
+          [
+            2808,
+            1354
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一誠にすまぬことである。アシシの",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2593,
+            62
+          ],
+          [
+            2593,
+            1361
+          ],
+          [
+            2679,
+            62
+          ],
+          [
+            2679,
+            1361
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "フランシスは、如何なる屈辱のま",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2465,
+            70
+          ],
+          [
+            2465,
+            1360
+          ],
+          [
+            2547,
+            70
+          ],
+          [
+            2547,
+            1360
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "へにも、御尤であるといふて頭を",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2335,
+            0
+          ],
+          [
+            2335,
+            1361
+          ],
+          [
+            2420,
+            0
+          ],
+          [
+            2420,
+            1361
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "さげた。鼎よ爾は如何なる苦毒を",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2205,
+            53
+          ],
+          [
+            2205,
+            1349
+          ],
+          [
+            2286,
+            53
+          ],
+          [
+            2286,
+            1349
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "も甘んじて受くべき身であること",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2083,
+            9
+          ],
+          [
+            2083,
+            782
+          ],
+          [
+            2159,
+            9
+          ],
+          [
+            2159,
+            782
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "を忘れてはならぬ。",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1946,
+            71
+          ],
+          [
+            1946,
+            1324
+          ],
+          [
+            2031,
+            71
+          ],
+          [
+            2031,
+            1324
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "廿五日、空はからつと晴れた。",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1814,
+            0
+          ],
+          [
+            1814,
+            1363
+          ],
+          [
+            1905,
+            0
+          ],
+          [
+            1905,
+            1363
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "巢鴨から上野に出で、竹の臺の森",
+        "isTextline": "true",
+        "confidence": 0.826,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1688,
+            31
+          ],
+          [
+            1688,
+            1360
+          ],
+          [
+            1772,
+            31
+          ],
+          [
+            1772,
+            1360
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "を經て櫻木町の知人を訪うた。森",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1552,
+            0
+          ],
+          [
+            1552,
+            1359
+          ],
+          [
+            1637,
+            0
+          ],
+          [
+            1637,
+            1359
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "の樹蔭には、バラツクの村が出來",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            46
+          ],
+          [
+            1428,
+            1354
+          ],
+          [
+            1512,
+            46
+          ],
+          [
+            1512,
+            1354
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "てゐた。昨夜の雨で濡れたのであ",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1295,
+            26
+          ],
+          [
+            1295,
+            1351
+          ],
+          [
+            1383,
+            26
+          ],
+          [
+            1383,
+            1351
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "らう。何處にも、破布團や繻絆や",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1165,
+            20
+          ],
+          [
+            1165,
+            1356
+          ],
+          [
+            1250,
+            20
+          ],
+          [
+            1250,
+            1356
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "破筵や、色々のものが一面に干し",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1037,
+            24
+          ],
+          [
+            1037,
+            1353
+          ],
+          [
+            1122,
+            24
+          ],
+          [
+            1122,
+            1353
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "てあつた。昨夜の難澁が思ひやら",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            909,
+            0
+          ],
+          [
+            909,
+            1355
+          ],
+          [
+            993,
+            0
+          ],
+          [
+            993,
+            1355
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "れた。假小屋の薄暗い奧にすくむ",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            778,
+            21
+          ],
+          [
+            778,
+            1352
+          ],
+          [
+            863,
+            21
+          ],
+          [
+            863,
+            1352
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "でゐる人の青白い顏を見ては、不",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            0
+          ],
+          [
+            652,
+            1350
+          ],
+          [
+            737,
+            0
+          ],
+          [
+            737,
+            1350
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "實の私でも涙を催さずにゐられな",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            535,
+            46
+          ],
+          [
+            535,
+            338
+          ],
+          [
+            609,
+            46
+          ],
+          [
+            609,
+            338
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "かつた。",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            393,
+            78
+          ],
+          [
+            393,
+            1343
+          ],
+          [
+            480,
+            78
+          ],
+          [
+            480,
+            1343
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "下谷から淺草に向つて、寺々の",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            260,
+            0
+          ],
+          [
+            260,
+            1340
+          ],
+          [
+            348,
+            0
+          ],
+          [
+            348,
+            1340
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "跡を訪うた。阪東報恩寺の祖影に",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            0
+          ],
+          [
+            139,
+            1339
+          ],
+          [
+            218,
+            0
+          ],
+          [
+            218,
+            1339
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "は障があらせられなかつたとのこ",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            6,
+            42
+          ],
+          [
+            6,
+            1342
+          ],
+          [
+            95,
+            42
+          ],
+          [
+            95,
+            1342
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "と。祖聖御親筆の『御本書』も燒け",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3758,
+    "img_height": 1392,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.007.a.jpg",
+    "img_name": "f_002.007.a.jpg"
+  }
+}

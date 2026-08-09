@@ -1,0 +1,1973 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>jpg</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <orgName ref="sample" />
+        </publisher>
+        <pubPlace>The Internet</pubPlace>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>著者名</author>
+          <title>書名</title>
+          <pubPlace>出版地</pubPlace>
+          <publisher>出版社</publisher>
+          <date>出版年</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="jpg.001.a" facs="jpg/001Midorigo01.jpg" ulx="0" uly="0" lrx="4507" lry="6250">
+      <zone xml:id="jpg.001.a.001" ulx="3891" uly="658" lrx="3963" lry="1543" />
+      <zone xml:id="jpg.001.a.002" ulx="3743" uly="653" lrx="3813" lry="1544" />
+      <zone xml:id="jpg.001.a.003" ulx="3592" uly="659" lrx="3664" lry="1544" />
+      <zone xml:id="jpg.001.a.004" ulx="3441" uly="658" lrx="3518" lry="1542" />
+      <zone xml:id="jpg.001.a.005" ulx="3290" uly="1169" lrx="3360" lry="1563" />
+      <zone xml:id="jpg.001.a.006" ulx="1432" uly="1086" lrx="3027" lry="1442" />
+      <zone xml:id="jpg.001.a.007" ulx="1521" uly="1540" lrx="2879" lry="1650" />
+      <zone xml:id="jpg.001.a.008" ulx="996" uly="640" lrx="1059" lry="1523" />
+      <zone xml:id="jpg.001.a.009" ulx="847" uly="640" lrx="912" lry="1522" />
+      <zone xml:id="jpg.001.a.010" ulx="699" uly="637" lrx="763" lry="1525" />
+      <zone xml:id="jpg.001.a.011" ulx="553" uly="637" lrx="617" lry="1521" />
+      <zone xml:id="jpg.001.a.012" ulx="401" uly="1094" lrx="466" lry="1562" />
+    </surface>
+    <surface xml:id="jpg.001.b" facs="jpg/001Midorigo01.jpg" ulx="0" uly="0" lrx="4507" lry="6250">
+      <zone xml:id="jpg.001.b.001" ulx="3854" uly="2116" lrx="3931" lry="2452" />
+      <zone xml:id="jpg.001.b.002" ulx="3701" uly="1890" lrx="3766" lry="2436" />
+      <zone xml:id="jpg.001.b.003" ulx="3593" uly="1890" lrx="3659" lry="3095" />
+      <zone xml:id="jpg.001.b.004" ulx="3488" uly="1892" lrx="3555" lry="3091" />
+      <zone xml:id="jpg.001.b.005" ulx="3380" uly="1890" lrx="3446" lry="3093" />
+      <zone xml:id="jpg.001.b.006" ulx="3276" uly="1834" lrx="3343" lry="3098" />
+      <zone xml:id="jpg.001.b.007" ulx="3166" uly="1886" lrx="3232" lry="3090" />
+      <zone xml:id="jpg.001.b.008" ulx="3061" uly="1886" lrx="3125" lry="2824" />
+      <zone xml:id="jpg.001.b.009" ulx="2955" uly="1876" lrx="3021" lry="2626" />
+      <zone xml:id="jpg.001.b.010" ulx="2634" uly="2070" lrx="2742" lry="2522" />
+      <zone xml:id="jpg.001.b.011" ulx="2488" uly="1928" lrx="2561" lry="2668" />
+      <zone xml:id="jpg.001.b.012" ulx="2353" uly="1934" lrx="2428" lry="3150" />
+      <zone xml:id="jpg.001.b.013" ulx="2224" uly="1835" lrx="2299" lry="3149" />
+      <zone xml:id="jpg.001.b.014" ulx="2092" uly="1822" lrx="2168" lry="3148" />
+      <zone xml:id="jpg.001.b.015" ulx="1964" uly="1822" lrx="2043" lry="3155" />
+      <zone xml:id="jpg.001.b.016" ulx="1828" uly="1822" lrx="1912" lry="3144" />
+      <zone xml:id="jpg.001.b.017" ulx="1706" uly="1822" lrx="1780" lry="3022" />
+      <zone xml:id="jpg.001.b.018" ulx="1568" uly="1924" lrx="1653" lry="3144" />
+      <zone xml:id="jpg.001.b.019" ulx="1440" uly="1837" lrx="1525" lry="3139" />
+      <zone xml:id="jpg.001.b.020" ulx="1304" uly="1822" lrx="1388" lry="3141" />
+      <zone xml:id="jpg.001.b.021" ulx="1173" uly="1822" lrx="1261" lry="3147" />
+      <zone xml:id="jpg.001.b.022" ulx="1049" uly="1822" lrx="1126" lry="3144" />
+      <zone xml:id="jpg.001.b.023" ulx="916" uly="1822" lrx="995" lry="3145" />
+      <zone xml:id="jpg.001.b.024" ulx="790" uly="1822" lrx="872" lry="3146" />
+      <zone xml:id="jpg.001.b.025" ulx="650" uly="1822" lrx="734" lry="3148" />
+      <zone xml:id="jpg.001.b.026" ulx="528" uly="1822" lrx="606" lry="3139" />
+      <zone xml:id="jpg.001.b.027" ulx="393" uly="1822" lrx="478" lry="3104" />
+      <zone xml:id="jpg.001.b.028" ulx="270" uly="1823" lrx="349" lry="2926" />
+    </surface>
+    <surface xml:id="jpg.001.c" facs="jpg/001Midorigo01.jpg" ulx="0" uly="0" lrx="4507" lry="6250">
+      <zone xml:id="jpg.001.c.001" ulx="3912" uly="3311" lrx="3992" lry="4526" />
+      <zone xml:id="jpg.001.c.002" ulx="3780" uly="3192" lrx="3866" lry="4528" />
+      <zone xml:id="jpg.001.c.003" ulx="3653" uly="3196" lrx="3733" lry="4522" />
+      <zone xml:id="jpg.001.c.004" ulx="3522" uly="3214" lrx="3601" lry="4520" />
+      <zone xml:id="jpg.001.c.005" ulx="3393" uly="3192" lrx="3474" lry="4490" />
+      <zone xml:id="jpg.001.c.006" ulx="3259" uly="3192" lrx="3342" lry="4527" />
+      <zone xml:id="jpg.001.c.007" ulx="3128" uly="3205" lrx="3216" lry="4524" />
+      <zone xml:id="jpg.001.c.008" ulx="2998" uly="3192" lrx="3079" lry="4514" />
+      <zone xml:id="jpg.001.c.009" ulx="2873" uly="3192" lrx="2952" lry="4521" />
+      <zone xml:id="jpg.001.c.010" ulx="2738" uly="3215" lrx="2822" lry="4517" />
+      <zone xml:id="jpg.001.c.011" ulx="2605" uly="3192" lrx="2688" lry="4520" />
+      <zone xml:id="jpg.001.c.012" ulx="2477" uly="3192" lrx="2556" lry="4475" />
+      <zone xml:id="jpg.001.c.013" ulx="2342" uly="3192" lrx="2424" lry="4512" />
+      <zone xml:id="jpg.001.c.014" ulx="2218" uly="3210" lrx="2295" lry="4511" />
+      <zone xml:id="jpg.001.c.015" ulx="2084" uly="3192" lrx="2165" lry="4522" />
+      <zone xml:id="jpg.001.c.016" ulx="1958" uly="3192" lrx="2033" lry="4524" />
+      <zone xml:id="jpg.001.c.017" ulx="1826" uly="3193" lrx="1910" lry="4512" />
+      <zone xml:id="jpg.001.c.018" ulx="1699" uly="3192" lrx="1775" lry="4483" />
+      <zone xml:id="jpg.001.c.019" ulx="1567" uly="3192" lrx="1645" lry="4510" />
+      <zone xml:id="jpg.001.c.020" ulx="1430" uly="3192" lrx="1518" lry="4511" />
+      <zone xml:id="jpg.001.c.021" ulx="1300" uly="3192" lrx="1385" lry="4516" />
+      <zone xml:id="jpg.001.c.022" ulx="1177" uly="3192" lrx="1253" lry="4303" />
+      <zone xml:id="jpg.001.c.023" ulx="1042" uly="3290" lrx="1121" lry="4511" />
+      <zone xml:id="jpg.001.c.024" ulx="913" uly="3192" lrx="991" lry="4504" />
+      <zone xml:id="jpg.001.c.025" ulx="787" uly="3192" lrx="861" lry="4509" />
+      <zone xml:id="jpg.001.c.026" ulx="650" uly="3192" lrx="731" lry="4507" />
+      <zone xml:id="jpg.001.c.027" ulx="519" uly="3192" lrx="600" lry="4513" />
+      <zone xml:id="jpg.001.c.028" ulx="394" uly="3192" lrx="471" lry="4505" />
+      <zone xml:id="jpg.001.c.029" ulx="271" uly="3194" lrx="343" lry="4512" />
+    </surface>
+    <surface xml:id="jpg.001.d" facs="jpg/001Midorigo01.jpg" ulx="0" uly="0" lrx="4507" lry="6250">
+      <zone xml:id="jpg.001.d.001" ulx="3911" uly="4555" lrx="3995" lry="5884" />
+      <zone xml:id="jpg.001.d.002" ulx="3784" uly="4555" lrx="3864" lry="5886" />
+      <zone xml:id="jpg.001.d.003" ulx="3651" uly="4555" lrx="3734" lry="5882" />
+      <zone xml:id="jpg.001.d.004" ulx="3522" uly="4576" lrx="3604" lry="5886" />
+      <zone xml:id="jpg.001.d.005" ulx="3391" uly="4555" lrx="3474" lry="5878" />
+      <zone xml:id="jpg.001.d.006" ulx="3263" uly="4555" lrx="3344" lry="5850" />
+      <zone xml:id="jpg.001.d.007" ulx="3137" uly="4673" lrx="3212" lry="5405" />
+      <zone xml:id="jpg.001.d.008" ulx="2908" uly="4809" lrx="3013" lry="5427" />
+      <zone xml:id="jpg.001.d.009" ulx="2732" uly="4675" lrx="2818" lry="5872" />
+      <zone xml:id="jpg.001.d.010" ulx="2603" uly="4586" lrx="2686" lry="5874" />
+      <zone xml:id="jpg.001.d.011" ulx="2472" uly="4555" lrx="2554" lry="5886" />
+      <zone xml:id="jpg.001.d.012" ulx="2352" uly="4588" lrx="2423" lry="5141" />
+      <zone xml:id="jpg.001.d.013" ulx="2213" uly="4614" lrx="2293" lry="5873" />
+      <zone xml:id="jpg.001.d.014" ulx="2086" uly="4555" lrx="2164" lry="5879" />
+      <zone xml:id="jpg.001.d.015" ulx="1957" uly="4555" lrx="2036" lry="5838" />
+      <zone xml:id="jpg.001.d.016" ulx="1822" uly="4555" lrx="1907" lry="5881" />
+      <zone xml:id="jpg.001.d.017" ulx="1693" uly="4555" lrx="1776" lry="5873" />
+      <zone xml:id="jpg.001.d.018" ulx="1563" uly="4555" lrx="1648" lry="5869" />
+      <zone xml:id="jpg.001.d.019" ulx="1441" uly="4582" lrx="1512" lry="4874" />
+      <zone xml:id="jpg.001.d.020" ulx="1299" uly="4658" lrx="1385" lry="5874" />
+      <zone xml:id="jpg.001.d.021" ulx="1169" uly="4555" lrx="1262" lry="5863" />
+      <zone xml:id="jpg.001.d.022" ulx="1041" uly="4555" lrx="1122" lry="5871" />
+      <zone xml:id="jpg.001.d.023" ulx="911" uly="4555" lrx="995" lry="5863" />
+      <zone xml:id="jpg.001.d.024" ulx="777" uly="4555" lrx="863" lry="5882" />
+      <zone xml:id="jpg.001.d.025" ulx="651" uly="4555" lrx="739" lry="5869" />
+      <zone xml:id="jpg.001.d.026" ulx="519" uly="4555" lrx="605" lry="5865" />
+      <zone xml:id="jpg.001.d.027" ulx="389" uly="4555" lrx="472" lry="5865" />
+      <zone xml:id="jpg.001.d.028" ulx="271" uly="4574" lrx="341" lry="5567" />
+    </surface>
+    <surface xml:id="jpg.002.e" facs="jpg/001Midorigo02.jpg" ulx="0" uly="0" lrx="4520" lry="6256">
+      <zone xml:id="jpg.002.e.001" ulx="4055" uly="632" lrx="4186" lry="1598" />
+      <zone xml:id="jpg.002.e.002" ulx="3928" uly="1185" lrx="3990" lry="1647" />
+      <zone xml:id="jpg.002.e.003" ulx="3788" uly="601" lrx="3859" lry="1716" />
+      <zone xml:id="jpg.002.e.004" ulx="3681" uly="533" lrx="3759" lry="1724" />
+      <zone xml:id="jpg.002.e.005" ulx="3484" uly="629" lrx="3598" lry="1617" />
+      <zone xml:id="jpg.002.e.006" ulx="3308" uly="568" lrx="3394" lry="1791" />
+      <zone xml:id="jpg.002.e.007" ulx="3192" uly="493" lrx="3260" lry="783" />
+      <zone xml:id="jpg.002.e.008" ulx="3051" uly="579" lrx="3137" lry="1802" />
+      <zone xml:id="jpg.002.e.009" ulx="2925" uly="504" lrx="3006" lry="1804" />
+      <zone xml:id="jpg.002.e.010" ulx="2790" uly="504" lrx="2875" lry="1813" />
+      <zone xml:id="jpg.002.e.011" ulx="2661" uly="506" lrx="2745" lry="1812" />
+      <zone xml:id="jpg.002.e.012" ulx="2530" uly="512" lrx="2610" lry="1810" />
+      <zone xml:id="jpg.002.e.013" ulx="2391" uly="508" lrx="2486" lry="1815" />
+      <zone xml:id="jpg.002.e.014" ulx="2266" uly="515" lrx="2357" lry="1814" />
+      <zone xml:id="jpg.002.e.015" ulx="2140" uly="512" lrx="2220" lry="1777" />
+      <zone xml:id="jpg.002.e.016" ulx="2000" uly="513" lrx="2093" lry="1816" />
+      <zone xml:id="jpg.002.e.017" ulx="1874" uly="523" lrx="1963" lry="1815" />
+      <zone xml:id="jpg.002.e.018" ulx="1743" uly="521" lrx="1828" lry="1815" />
+      <zone xml:id="jpg.002.e.019" ulx="1613" uly="521" lrx="1698" lry="1815" />
+      <zone xml:id="jpg.002.e.020" ulx="1480" uly="535" lrx="1567" lry="1815" />
+      <zone xml:id="jpg.002.e.021" ulx="1350" uly="538" lrx="1436" lry="1816" />
+      <zone xml:id="jpg.002.e.022" ulx="1220" uly="512" lrx="1305" lry="1787" />
+      <zone xml:id="jpg.002.e.023" ulx="1095" uly="542" lrx="1173" lry="1816" />
+      <zone xml:id="jpg.002.e.024" ulx="960" uly="538" lrx="1045" lry="1813" />
+      <zone xml:id="jpg.002.e.025" ulx="835" uly="541" lrx="919" lry="1788" />
+      <zone xml:id="jpg.002.e.026" ulx="702" uly="533" lrx="781" lry="1814" />
+      <zone xml:id="jpg.002.e.027" ulx="574" uly="550" lrx="658" lry="1816" />
+      <zone xml:id="jpg.002.e.028" ulx="443" uly="537" lrx="528" lry="1817" />
+    </surface>
+    <surface xml:id="jpg.002.f" facs="jpg/001Midorigo02.jpg" ulx="0" uly="0" lrx="4520" lry="6256">
+      <zone xml:id="jpg.002.f.001" ulx="4128" uly="1833" lrx="4212" lry="3151" />
+      <zone xml:id="jpg.002.f.002" ulx="3995" uly="1824" lrx="4078" lry="3153" />
+      <zone xml:id="jpg.002.f.003" ulx="3862" uly="1824" lrx="3946" lry="3116" />
+      <zone xml:id="jpg.002.f.004" ulx="3732" uly="1824" lrx="3813" lry="3158" />
+      <zone xml:id="jpg.002.f.005" ulx="3593" uly="1858" lrx="3677" lry="3180" />
+      <zone xml:id="jpg.002.f.006" ulx="3468" uly="1862" lrx="3542" lry="2159" />
+      <zone xml:id="jpg.002.f.007" ulx="3327" uly="1890" lrx="3412" lry="3175" />
+      <zone xml:id="jpg.002.f.008" ulx="3198" uly="1850" lrx="3283" lry="3179" />
+      <zone xml:id="jpg.002.f.009" ulx="3068" uly="1824" lrx="3151" lry="3181" />
+      <zone xml:id="jpg.002.f.010" ulx="2937" uly="1824" lrx="3020" lry="3188" />
+      <zone xml:id="jpg.002.f.011" ulx="2803" uly="1881" lrx="2890" lry="3189" />
+      <zone xml:id="jpg.002.f.012" ulx="2673" uly="1824" lrx="2757" lry="3193" />
+      <zone xml:id="jpg.002.f.013" ulx="2541" uly="1824" lrx="2627" lry="3162" />
+      <zone xml:id="jpg.002.f.014" ulx="2409" uly="1882" lrx="2495" lry="3194" />
+      <zone xml:id="jpg.002.f.015" ulx="2280" uly="1882" lrx="2361" lry="3199" />
+      <zone xml:id="jpg.002.f.016" ulx="2147" uly="1887" lrx="2235" lry="3198" />
+      <zone xml:id="jpg.002.f.017" ulx="2014" uly="1894" lrx="2099" lry="3190" />
+      <zone xml:id="jpg.002.f.018" ulx="1887" uly="1891" lrx="1968" lry="3189" />
+      <zone xml:id="jpg.002.f.019" ulx="1757" uly="1874" lrx="1838" lry="3202" />
+      <zone xml:id="jpg.002.f.020" ulx="1628" uly="1884" lrx="1708" lry="3196" />
+      <zone xml:id="jpg.002.f.021" ulx="1489" uly="1890" lrx="1575" lry="3182" />
+      <zone xml:id="jpg.002.f.022" ulx="1363" uly="1824" lrx="1451" lry="3201" />
+      <zone xml:id="jpg.002.f.023" ulx="1229" uly="1902" lrx="1310" lry="3202" />
+      <zone xml:id="jpg.002.f.024" ulx="1099" uly="1905" lrx="1184" lry="3201" />
+      <zone xml:id="jpg.002.f.025" ulx="968" uly="1886" lrx="1051" lry="3200" />
+      <zone xml:id="jpg.002.f.026" ulx="842" uly="1908" lrx="920" lry="3199" />
+      <zone xml:id="jpg.002.f.027" ulx="710" uly="1915" lrx="798" lry="3199" />
+      <zone xml:id="jpg.002.f.028" ulx="579" uly="1914" lrx="662" lry="3202" />
+      <zone xml:id="jpg.002.f.029" ulx="450" uly="1909" lrx="531" lry="3204" />
+    </surface>
+    <surface xml:id="jpg.002.g" facs="jpg/001Midorigo02.jpg" ulx="0" uly="0" lrx="4520" lry="6256">
+      <zone xml:id="jpg.002.g.001" ulx="4135" uly="3203" lrx="4225" lry="4534" />
+      <zone xml:id="jpg.002.g.002" ulx="4007" uly="3181" lrx="4093" lry="4541" />
+      <zone xml:id="jpg.002.g.003" ulx="3873" uly="3181" lrx="3961" lry="4540" />
+      <zone xml:id="jpg.002.g.004" ulx="3737" uly="3235" lrx="3828" lry="4544" />
+      <zone xml:id="jpg.002.g.005" ulx="3605" uly="3238" lrx="3691" lry="4509" />
+      <zone xml:id="jpg.002.g.006" ulx="3470" uly="3181" lrx="3559" lry="4553" />
+      <zone xml:id="jpg.002.g.007" ulx="3338" uly="3181" lrx="3427" lry="4524" />
+      <zone xml:id="jpg.002.g.008" ulx="3205" uly="3226" lrx="3291" lry="4552" />
+      <zone xml:id="jpg.002.g.009" ulx="3075" uly="3259" lrx="3162" lry="4558" />
+      <zone xml:id="jpg.002.g.010" ulx="2944" uly="3253" lrx="3031" lry="4561" />
+      <zone xml:id="jpg.002.g.011" ulx="2810" uly="3258" lrx="2901" lry="4563" />
+      <zone xml:id="jpg.002.g.012" ulx="2677" uly="3264" lrx="2769" lry="4560" />
+      <zone xml:id="jpg.002.g.013" ulx="2550" uly="3261" lrx="2639" lry="4564" />
+      <zone xml:id="jpg.002.g.014" ulx="2414" uly="3265" lrx="2509" lry="4566" />
+      <zone xml:id="jpg.002.g.015" ulx="2286" uly="3265" lrx="2374" lry="4562" />
+      <zone xml:id="jpg.002.g.016" ulx="2151" uly="3247" lrx="2245" lry="4566" />
+      <zone xml:id="jpg.002.g.017" ulx="2019" uly="3241" lrx="2113" lry="4564" />
+      <zone xml:id="jpg.002.g.018" ulx="1891" uly="3268" lrx="1978" lry="4175" />
+      <zone xml:id="jpg.002.g.019" ulx="1759" uly="3363" lrx="1852" lry="4566" />
+      <zone xml:id="jpg.002.g.020" ulx="1625" uly="3261" lrx="1717" lry="4566" />
+      <zone xml:id="jpg.002.g.021" ulx="1500" uly="3277" lrx="1572" lry="3382" />
+      <zone xml:id="jpg.002.g.022" ulx="1368" uly="3354" lrx="1457" lry="4565" />
+      <zone xml:id="jpg.002.g.023" ulx="1236" uly="3276" lrx="1332" lry="4564" />
+      <zone xml:id="jpg.002.g.024" ulx="1109" uly="3282" lrx="1196" lry="4566" />
+      <zone xml:id="jpg.002.g.025" ulx="972" uly="3283" lrx="1069" lry="4567" />
+      <zone xml:id="jpg.002.g.026" ulx="846" uly="3286" lrx="935" lry="4564" />
+      <zone xml:id="jpg.002.g.027" ulx="711" uly="3258" lrx="805" lry="4564" />
+      <zone xml:id="jpg.002.g.028" ulx="587" uly="3286" lrx="681" lry="4568" />
+      <zone xml:id="jpg.002.g.029" ulx="456" uly="3275" lrx="545" lry="4567" />
+    </surface>
+    <surface xml:id="jpg.002.h" facs="jpg/001Midorigo02.jpg" ulx="0" uly="0" lrx="4520" lry="6256">
+      <zone xml:id="jpg.002.h.001" ulx="4137" uly="4559" lrx="4230" lry="5892" />
+      <zone xml:id="jpg.002.h.002" ulx="4008" uly="4559" lrx="4099" lry="5896" />
+      <zone xml:id="jpg.002.h.003" ulx="3877" uly="4559" lrx="3962" lry="5857" />
+      <zone xml:id="jpg.002.h.004" ulx="3745" uly="4594" lrx="3830" lry="5858" />
+      <zone xml:id="jpg.002.h.005" ulx="3608" uly="4559" lrx="3699" lry="5906" />
+      <zone xml:id="jpg.002.h.006" ulx="3479" uly="4559" lrx="3566" lry="5904" />
+      <zone xml:id="jpg.002.h.007" ulx="3347" uly="4559" lrx="3434" lry="5909" />
+      <zone xml:id="jpg.002.h.008" ulx="3213" uly="4621" lrx="3299" lry="5908" />
+      <zone xml:id="jpg.002.h.009" ulx="3086" uly="4559" lrx="3173" lry="5916" />
+      <zone xml:id="jpg.002.h.010" ulx="2954" uly="4559" lrx="3039" lry="5914" />
+      <zone xml:id="jpg.002.h.011" ulx="2825" uly="4629" lrx="2906" lry="5919" />
+      <zone xml:id="jpg.002.h.012" ulx="2690" uly="4631" lrx="2777" lry="5914" />
+      <zone xml:id="jpg.002.h.013" ulx="2563" uly="4621" lrx="2646" lry="5919" />
+      <zone xml:id="jpg.002.h.014" ulx="2430" uly="4619" lrx="2514" lry="5923" />
+      <zone xml:id="jpg.002.h.015" ulx="2301" uly="4621" lrx="2385" lry="5913" />
+      <zone xml:id="jpg.002.h.016" ulx="2168" uly="4559" lrx="2251" lry="5914" />
+      <zone xml:id="jpg.002.h.017" ulx="2037" uly="4610" lrx="2121" lry="5923" />
+      <zone xml:id="jpg.002.h.018" ulx="1907" uly="4640" lrx="1990" lry="5914" />
+      <zone xml:id="jpg.002.h.019" ulx="1774" uly="4641" lrx="1862" lry="5919" />
+      <zone xml:id="jpg.002.h.020" ulx="1641" uly="4645" lrx="1728" lry="5924" />
+      <zone xml:id="jpg.002.h.021" ulx="1513" uly="4640" lrx="1594" lry="5927" />
+      <zone xml:id="jpg.002.h.022" ulx="1381" uly="4622" lrx="1464" lry="5919" />
+      <zone xml:id="jpg.002.h.023" ulx="1250" uly="4649" lrx="1336" lry="5929" />
+      <zone xml:id="jpg.002.h.024" ulx="1119" uly="4640" lrx="1201" lry="5920" />
+      <zone xml:id="jpg.002.h.025" ulx="988" uly="4625" lrx="1075" lry="5922" />
+      <zone xml:id="jpg.002.h.026" ulx="860" uly="4634" lrx="940" lry="5925" />
+      <zone xml:id="jpg.002.h.027" ulx="726" uly="4645" lrx="812" lry="5924" />
+      <zone xml:id="jpg.002.h.028" ulx="599" uly="4642" lrx="681" lry="5929" />
+      <zone xml:id="jpg.002.h.029" ulx="467" uly="4634" lrx="548" lry="5938" />
+    </surface>
+    <surface xml:id="jpg.003.a" facs="jpg/001Midorigo03.jpg" ulx="0" uly="0" lrx="4516" lry="6244">
+      <zone xml:id="jpg.003.a.001" ulx="3944" uly="444" lrx="4027" lry="1810" />
+      <zone xml:id="jpg.003.a.002" ulx="3813" uly="444" lrx="3900" lry="1804" />
+      <zone xml:id="jpg.003.a.003" ulx="3683" uly="499" lrx="3769" lry="1809" />
+      <zone xml:id="jpg.003.a.004" ulx="3557" uly="444" lrx="3640" lry="1768" />
+      <zone xml:id="jpg.003.a.005" ulx="3427" uly="444" lrx="3510" lry="1800" />
+      <zone xml:id="jpg.003.a.006" ulx="3296" uly="493" lrx="3379" lry="1800" />
+      <zone xml:id="jpg.003.a.007" ulx="3162" uly="496" lrx="3248" lry="1816" />
+      <zone xml:id="jpg.003.a.008" ulx="3035" uly="444" lrx="3115" lry="1806" />
+      <zone xml:id="jpg.003.a.009" ulx="2905" uly="478" lrx="2990" lry="1799" />
+      <zone xml:id="jpg.003.a.010" ulx="2768" uly="492" lrx="2857" lry="1800" />
+      <zone xml:id="jpg.003.a.011" ulx="2638" uly="444" lrx="2725" lry="1813" />
+      <zone xml:id="jpg.003.a.012" ulx="2511" uly="466" lrx="2596" lry="1807" />
+      <zone xml:id="jpg.003.a.013" ulx="2375" uly="496" lrx="2463" lry="1815" />
+      <zone xml:id="jpg.003.a.014" ulx="2249" uly="449" lrx="2330" lry="1499" />
+      <zone xml:id="jpg.003.a.015" ulx="2117" uly="522" lrx="2200" lry="1803" />
+      <zone xml:id="jpg.003.a.016" ulx="1988" uly="494" lrx="2070" lry="1808" />
+      <zone xml:id="jpg.003.a.017" ulx="1859" uly="444" lrx="1939" lry="1764" />
+      <zone xml:id="jpg.003.a.018" ulx="1723" uly="495" lrx="1807" lry="1810" />
+      <zone xml:id="jpg.003.a.019" ulx="1592" uly="444" lrx="1678" lry="1802" />
+      <zone xml:id="jpg.003.a.020" ulx="1468" uly="444" lrx="1551" lry="1797" />
+      <zone xml:id="jpg.003.a.021" ulx="1328" uly="444" lrx="1417" lry="1805" />
+      <zone xml:id="jpg.003.a.022" ulx="1206" uly="444" lrx="1290" lry="1804" />
+      <zone xml:id="jpg.003.a.023" ulx="1071" uly="444" lrx="1158" lry="1807" />
+      <zone xml:id="jpg.003.a.024" ulx="936" uly="504" lrx="1024" lry="1796" />
+      <zone xml:id="jpg.003.a.025" ulx="805" uly="484" lrx="895" lry="1804" />
+      <zone xml:id="jpg.003.a.026" ulx="679" uly="444" lrx="762" lry="1760" />
+      <zone xml:id="jpg.003.a.027" ulx="549" uly="444" lrx="632" lry="1790" />
+      <zone xml:id="jpg.003.a.028" ulx="419" uly="486" lrx="502" lry="1798" />
+      <zone xml:id="jpg.003.a.029" ulx="286" uly="444" lrx="368" lry="1803" />
+    </surface>
+    <surface xml:id="jpg.003.b" facs="jpg/001Midorigo03.jpg" ulx="0" uly="0" lrx="4516" lry="6244">
+      <zone xml:id="jpg.003.b.001" ulx="3942" uly="1820" lrx="4026" lry="3163" />
+      <zone xml:id="jpg.003.b.002" ulx="3810" uly="1820" lrx="3896" lry="3169" />
+      <zone xml:id="jpg.003.b.003" ulx="3682" uly="1872" lrx="3766" lry="3177" />
+      <zone xml:id="jpg.003.b.004" ulx="3551" uly="1820" lrx="3639" lry="3177" />
+      <zone xml:id="jpg.003.b.005" ulx="3424" uly="1820" lrx="3507" lry="3170" />
+      <zone xml:id="jpg.003.b.006" ulx="3292" uly="1873" lrx="3373" lry="3166" />
+      <zone xml:id="jpg.003.b.007" ulx="3159" uly="1869" lrx="3243" lry="3175" />
+      <zone xml:id="jpg.003.b.008" ulx="3033" uly="1820" lrx="3117" lry="3171" />
+      <zone xml:id="jpg.003.b.009" ulx="2901" uly="1820" lrx="2986" lry="3174" />
+      <zone xml:id="jpg.003.b.010" ulx="2766" uly="1820" lrx="2849" lry="3168" />
+      <zone xml:id="jpg.003.b.011" ulx="2639" uly="1820" lrx="2723" lry="3173" />
+      <zone xml:id="jpg.003.b.012" ulx="2507" uly="1820" lrx="2592" lry="3178" />
+      <zone xml:id="jpg.003.b.013" ulx="2376" uly="1864" lrx="2457" lry="3168" />
+      <zone xml:id="jpg.003.b.014" ulx="2243" uly="1820" lrx="2327" lry="3165" />
+      <zone xml:id="jpg.003.b.015" ulx="2113" uly="1820" lrx="2195" lry="3130" />
+      <zone xml:id="jpg.003.b.016" ulx="1981" uly="1872" lrx="2063" lry="3168" />
+      <zone xml:id="jpg.003.b.017" ulx="1855" uly="1875" lrx="1931" lry="3174" />
+      <zone xml:id="jpg.003.b.018" ulx="1720" uly="1820" lrx="1807" lry="3171" />
+      <zone xml:id="jpg.003.b.019" ulx="1593" uly="1855" lrx="1672" lry="3165" />
+      <zone xml:id="jpg.003.b.020" ulx="1460" uly="1820" lrx="1543" lry="3169" />
+      <zone xml:id="jpg.003.b.021" ulx="1331" uly="1820" lrx="1409" lry="3174" />
+      <zone xml:id="jpg.003.b.022" ulx="1196" uly="1820" lrx="1278" lry="3167" />
+      <zone xml:id="jpg.003.b.023" ulx="1070" uly="1866" lrx="1151" lry="3165" />
+      <zone xml:id="jpg.003.b.024" ulx="930" uly="1856" lrx="1017" lry="3165" />
+      <zone xml:id="jpg.003.b.025" ulx="807" uly="1820" lrx="885" lry="2780" />
+      <zone xml:id="jpg.003.b.026" ulx="670" uly="1864" lrx="758" lry="3173" />
+      <zone xml:id="jpg.003.b.027" ulx="541" uly="1820" lrx="627" lry="3160" />
+      <zone xml:id="jpg.003.b.028" ulx="411" uly="1820" lrx="495" lry="3165" />
+      <zone xml:id="jpg.003.b.029" ulx="284" uly="1860" lrx="366" lry="3162" />
+    </surface>
+    <surface xml:id="jpg.003.c" facs="jpg/001Midorigo03.jpg" ulx="0" uly="0" lrx="4516" lry="6244">
+      <zone xml:id="jpg.003.c.001" ulx="3937" uly="3189" lrx="4018" lry="4536" />
+      <zone xml:id="jpg.003.c.002" ulx="3805" uly="3189" lrx="3886" lry="4536" />
+      <zone xml:id="jpg.003.c.003" ulx="3671" uly="3248" lrx="3756" lry="4537" />
+      <zone xml:id="jpg.003.c.004" ulx="3548" uly="3189" lrx="3624" lry="4530" />
+      <zone xml:id="jpg.003.c.005" ulx="3413" uly="3189" lrx="3499" lry="4536" />
+      <zone xml:id="jpg.003.c.006" ulx="3284" uly="3189" lrx="3365" lry="4545" />
+      <zone xml:id="jpg.003.c.007" ulx="3154" uly="3245" lrx="3232" lry="4535" />
+      <zone xml:id="jpg.003.c.008" ulx="3020" uly="3189" lrx="3105" lry="4527" />
+      <zone xml:id="jpg.003.c.009" ulx="2892" uly="3189" lrx="2972" lry="4531" />
+      <zone xml:id="jpg.003.c.010" ulx="2756" uly="3238" lrx="2839" lry="4537" />
+      <zone xml:id="jpg.003.c.011" ulx="2634" uly="3189" lrx="2707" lry="4503" />
+      <zone xml:id="jpg.003.c.012" ulx="2499" uly="3189" lrx="2581" lry="4545" />
+      <zone xml:id="jpg.003.c.013" ulx="2377" uly="3236" lrx="2454" lry="4490" />
+      <zone xml:id="jpg.003.c.014" ulx="2133" uly="3432" lrx="2225" lry="4187" />
+      <zone xml:id="jpg.003.c.015" ulx="2011" uly="3892" lrx="2074" lry="4482" />
+      <zone xml:id="jpg.003.c.016" ulx="1709" uly="3264" lrx="1794" lry="4533" />
+      <zone xml:id="jpg.003.c.017" ulx="1585" uly="3189" lrx="1664" lry="4538" />
+      <zone xml:id="jpg.003.c.018" ulx="1452" uly="3224" lrx="1535" lry="4532" />
+      <zone xml:id="jpg.003.c.019" ulx="1316" uly="3189" lrx="1402" lry="4534" />
+      <zone xml:id="jpg.003.c.020" ulx="1191" uly="3189" lrx="1272" lry="4539" />
+      <zone xml:id="jpg.003.c.021" ulx="1062" uly="3238" lrx="1140" lry="4544" />
+      <zone xml:id="jpg.003.c.022" ulx="924" uly="3240" lrx="1012" lry="4542" />
+      <zone xml:id="jpg.003.c.023" ulx="797" uly="3189" lrx="878" lry="4534" />
+      <zone xml:id="jpg.003.c.024" ulx="670" uly="3189" lrx="745" lry="4532" />
+      <zone xml:id="jpg.003.c.025" ulx="532" uly="3222" lrx="617" lry="4530" />
+      <zone xml:id="jpg.003.c.026" ulx="408" uly="3189" lrx="486" lry="4539" />
+      <zone xml:id="jpg.003.c.027" ulx="276" uly="3227" lrx="357" lry="4542" />
+    </surface>
+    <surface xml:id="jpg.003.d" facs="jpg/001Midorigo03.jpg" ulx="0" uly="0" lrx="4516" lry="6244">
+      <zone xml:id="jpg.003.d.001" ulx="3938" uly="4551" lrx="4019" lry="5874" />
+      <zone xml:id="jpg.003.d.002" ulx="3804" uly="4551" lrx="3888" lry="5879" />
+      <zone xml:id="jpg.003.d.003" ulx="3670" uly="4608" lrx="3755" lry="5887" />
+      <zone xml:id="jpg.003.d.004" ulx="3540" uly="4611" lrx="3627" lry="5884" />
+      <zone xml:id="jpg.003.d.005" ulx="3416" uly="4551" lrx="3499" lry="5891" />
+      <zone xml:id="jpg.003.d.006" ulx="3285" uly="4601" lrx="3366" lry="5882" />
+      <zone xml:id="jpg.003.d.007" ulx="3151" uly="4606" lrx="3236" lry="5888" />
+      <zone xml:id="jpg.003.d.008" ulx="3026" uly="4551" lrx="3105" lry="5675" />
+      <zone xml:id="jpg.003.d.009" ulx="2890" uly="4675" lrx="2974" lry="5887" />
+      <zone xml:id="jpg.003.d.010" ulx="2761" uly="4605" lrx="2843" lry="5886" />
+      <zone xml:id="jpg.003.d.011" ulx="2630" uly="4551" lrx="2712" lry="5887" />
+      <zone xml:id="jpg.003.d.012" ulx="2499" uly="4551" lrx="2584" lry="5893" />
+      <zone xml:id="jpg.003.d.013" ulx="2361" uly="4596" lrx="2451" lry="5891" />
+      <zone xml:id="jpg.003.d.014" ulx="2233" uly="4601" lrx="2317" lry="5899" />
+      <zone xml:id="jpg.003.d.015" ulx="2105" uly="4581" lrx="2190" lry="5891" />
+      <zone xml:id="jpg.003.d.016" ulx="1966" uly="4570" lrx="2060" lry="5885" />
+      <zone xml:id="jpg.003.d.017" ulx="1840" uly="4569" lrx="1923" lry="5893" />
+      <zone xml:id="jpg.003.d.018" ulx="1709" uly="4598" lrx="1795" lry="5890" />
+      <zone xml:id="jpg.003.d.019" ulx="1591" uly="4609" lrx="1664" lry="4986" />
+      <zone xml:id="jpg.003.d.020" ulx="1449" uly="4627" lrx="1535" lry="5891" />
+      <zone xml:id="jpg.003.d.021" ulx="1323" uly="4551" lrx="1405" lry="5891" />
+      <zone xml:id="jpg.003.d.022" ulx="1189" uly="4551" lrx="1278" lry="5898" />
+      <zone xml:id="jpg.003.d.023" ulx="1059" uly="4591" lrx="1144" lry="5887" />
+      <zone xml:id="jpg.003.d.024" ulx="925" uly="4551" lrx="1012" lry="5887" />
+      <zone xml:id="jpg.003.d.025" ulx="798" uly="4551" lrx="884" lry="5884" />
+      <zone xml:id="jpg.003.d.026" ulx="666" uly="4551" lrx="749" lry="5853" />
+      <zone xml:id="jpg.003.d.027" ulx="535" uly="4588" lrx="620" lry="5881" />
+      <zone xml:id="jpg.003.d.028" ulx="413" uly="4602" lrx="487" lry="4982" />
+      <zone xml:id="jpg.003.d.029" ulx="278" uly="4682" lrx="361" lry="5889" />
+    </surface>
+    <surface xml:id="jpg.004.e" facs="jpg/001Midorigo04.jpg" ulx="0" uly="0" lrx="4507" lry="6251">
+      <zone xml:id="jpg.004.e.001" ulx="4115" uly="466" lrx="4210" lry="1802" />
+      <zone xml:id="jpg.004.e.002" ulx="3987" uly="466" lrx="4072" lry="1811" />
+      <zone xml:id="jpg.004.e.003" ulx="3849" uly="490" lrx="3948" lry="1826" />
+      <zone xml:id="jpg.004.e.004" ulx="3720" uly="502" lrx="3803" lry="1821" />
+      <zone xml:id="jpg.004.e.005" ulx="3583" uly="466" lrx="3676" lry="1829" />
+      <zone xml:id="jpg.004.e.006" ulx="3456" uly="466" lrx="3545" lry="1823" />
+      <zone xml:id="jpg.004.e.007" ulx="3322" uly="535" lrx="3414" lry="1833" />
+      <zone xml:id="jpg.004.e.008" ulx="3193" uly="517" lrx="3278" lry="1796" />
+      <zone xml:id="jpg.004.e.009" ulx="3063" uly="466" lrx="3147" lry="1825" />
+      <zone xml:id="jpg.004.e.010" ulx="2932" uly="525" lrx="3018" lry="1835" />
+      <zone xml:id="jpg.004.e.011" ulx="2797" uly="466" lrx="2886" lry="1842" />
+      <zone xml:id="jpg.004.e.012" ulx="2666" uly="466" lrx="2758" lry="1837" />
+      <zone xml:id="jpg.004.e.013" ulx="2537" uly="466" lrx="2628" lry="1845" />
+      <zone xml:id="jpg.004.e.014" ulx="2402" uly="531" lrx="2489" lry="1846" />
+      <zone xml:id="jpg.004.e.015" ulx="2276" uly="531" lrx="2367" lry="1846" />
+      <zone xml:id="jpg.004.e.016" ulx="2140" uly="532" lrx="2227" lry="1847" />
+      <zone xml:id="jpg.004.e.017" ulx="2011" uly="527" lrx="2098" lry="1847" />
+      <zone xml:id="jpg.004.e.018" ulx="1882" uly="529" lrx="1968" lry="1842" />
+      <zone xml:id="jpg.004.e.019" ulx="1750" uly="466" lrx="1834" lry="1811" />
+      <zone xml:id="jpg.004.e.020" ulx="1619" uly="617" lrx="1704" lry="1848" />
+      <zone xml:id="jpg.004.e.021" ulx="1490" uly="537" lrx="1575" lry="1844" />
+      <zone xml:id="jpg.004.e.022" ulx="1360" uly="511" lrx="1445" lry="1850" />
+      <zone xml:id="jpg.004.e.023" ulx="1229" uly="497" lrx="1316" lry="1850" />
+      <zone xml:id="jpg.004.e.024" ulx="1100" uly="543" lrx="1186" lry="1853" />
+      <zone xml:id="jpg.004.e.025" ulx="970" uly="551" lrx="1056" lry="1842" />
+      <zone xml:id="jpg.004.e.026" ulx="836" uly="528" lrx="925" lry="1843" />
+      <zone xml:id="jpg.004.e.027" ulx="706" uly="541" lrx="797" lry="1848" />
+      <zone xml:id="jpg.004.e.028" ulx="580" uly="569" lrx="670" lry="1846" />
+      <zone xml:id="jpg.004.e.029" ulx="454" uly="552" lrx="539" lry="1823" />
+    </surface>
+    <surface xml:id="jpg.004.f" facs="jpg/001Midorigo04.jpg" ulx="0" uly="0" lrx="4507" lry="6251">
+      <zone xml:id="jpg.004.f.001" ulx="4138" uly="1865" lrx="4219" lry="3187" />
+      <zone xml:id="jpg.004.f.002" ulx="4009" uly="1865" lrx="4091" lry="3211" />
+      <zone xml:id="jpg.004.f.003" ulx="3871" uly="1865" lrx="3959" lry="3210" />
+      <zone xml:id="jpg.004.f.004" ulx="3735" uly="1865" lrx="3823" lry="3201" />
+      <zone xml:id="jpg.004.f.005" ulx="3604" uly="1865" lrx="3693" lry="3208" />
+      <zone xml:id="jpg.004.f.006" ulx="3478" uly="1894" lrx="3558" lry="3074" />
+      <zone xml:id="jpg.004.f.007" ulx="3341" uly="1975" lrx="3423" lry="3207" />
+      <zone xml:id="jpg.004.f.008" ulx="3214" uly="1865" lrx="3297" lry="3214" />
+      <zone xml:id="jpg.004.f.009" ulx="3078" uly="1865" lrx="3161" lry="3218" />
+      <zone xml:id="jpg.004.f.010" ulx="2952" uly="1899" lrx="3030" lry="3171" />
+      <zone xml:id="jpg.004.f.011" ulx="2816" uly="1865" lrx="2900" lry="3210" />
+      <zone xml:id="jpg.004.f.012" ulx="2686" uly="1865" lrx="2767" lry="3177" />
+      <zone xml:id="jpg.004.f.013" ulx="2552" uly="1888" lrx="2639" lry="3218" />
+      <zone xml:id="jpg.004.f.014" ulx="2422" uly="1865" lrx="2507" lry="3220" />
+      <zone xml:id="jpg.004.f.015" ulx="2289" uly="1865" lrx="2374" lry="3224" />
+      <zone xml:id="jpg.004.f.016" ulx="2158" uly="1910" lrx="2241" lry="3213" />
+      <zone xml:id="jpg.004.f.017" ulx="2028" uly="1913" lrx="2111" lry="3220" />
+      <zone xml:id="jpg.004.f.018" ulx="1899" uly="1865" lrx="1982" lry="3222" />
+      <zone xml:id="jpg.004.f.019" ulx="1765" uly="1905" lrx="1849" lry="3219" />
+      <zone xml:id="jpg.004.f.020" ulx="1644" uly="1865" lrx="1718" lry="3008" />
+      <zone xml:id="jpg.004.f.021" ulx="1506" uly="1936" lrx="1589" lry="3221" />
+      <zone xml:id="jpg.004.f.022" ulx="1372" uly="1865" lrx="1456" lry="3222" />
+      <zone xml:id="jpg.004.f.023" ulx="1245" uly="1921" lrx="1327" lry="3220" />
+      <zone xml:id="jpg.004.f.024" ulx="1115" uly="1865" lrx="1204" lry="3222" />
+      <zone xml:id="jpg.004.f.025" ulx="982" uly="1865" lrx="1068" lry="3219" />
+      <zone xml:id="jpg.004.f.026" ulx="851" uly="1916" lrx="936" lry="3220" />
+      <zone xml:id="jpg.004.f.027" ulx="723" uly="1865" lrx="808" lry="3222" />
+      <zone xml:id="jpg.004.f.028" ulx="594" uly="1865" lrx="677" lry="3222" />
+      <zone xml:id="jpg.004.f.029" ulx="465" uly="1930" lrx="544" lry="3220" />
+    </surface>
+    <surface xml:id="jpg.004.g" facs="jpg/001Midorigo04.jpg" ulx="0" uly="0" lrx="4507" lry="6251">
+      <zone xml:id="jpg.004.g.001" ulx="4148" uly="3252" lrx="4217" lry="3552" />
+      <zone xml:id="jpg.004.g.002" ulx="3869" uly="3339" lrx="3954" lry="4567" />
+      <zone xml:id="jpg.004.g.003" ulx="3739" uly="3235" lrx="3823" lry="4577" />
+      <zone xml:id="jpg.004.g.004" ulx="3608" uly="3263" lrx="3686" lry="4579" />
+      <zone xml:id="jpg.004.g.005" ulx="3477" uly="3266" lrx="3562" lry="4575" />
+      <zone xml:id="jpg.004.g.006" ulx="3340" uly="3235" lrx="3428" lry="4591" />
+      <zone xml:id="jpg.004.g.007" ulx="3207" uly="3235" lrx="3294" lry="4578" />
+      <zone xml:id="jpg.004.g.008" ulx="3080" uly="3281" lrx="3159" lry="4545" />
+      <zone xml:id="jpg.004.g.009" ulx="2946" uly="3276" lrx="3029" lry="4581" />
+      <zone xml:id="jpg.004.g.010" ulx="2812" uly="3279" lrx="2898" lry="4584" />
+      <zone xml:id="jpg.004.g.011" ulx="2682" uly="3291" lrx="2763" lry="4581" />
+      <zone xml:id="jpg.004.g.012" ulx="2560" uly="3289" lrx="2633" lry="3932" />
+      <zone xml:id="jpg.004.g.013" ulx="2417" uly="3366" lrx="2502" lry="4593" />
+      <zone xml:id="jpg.004.g.014" ulx="2287" uly="3235" lrx="2380" lry="4593" />
+      <zone xml:id="jpg.004.g.015" ulx="2157" uly="3283" lrx="2238" lry="4594" />
+      <zone xml:id="jpg.004.g.016" ulx="2030" uly="3278" lrx="2107" lry="4583" />
+      <zone xml:id="jpg.004.g.017" ulx="1893" uly="3235" lrx="1981" lry="4561" />
+      <zone xml:id="jpg.004.g.018" ulx="1765" uly="3235" lrx="1848" lry="4587" />
+      <zone xml:id="jpg.004.g.019" ulx="1634" uly="3285" lrx="1720" lry="4592" />
+      <zone xml:id="jpg.004.g.020" ulx="1504" uly="3281" lrx="1589" lry="4589" />
+      <zone xml:id="jpg.004.g.021" ulx="1374" uly="3235" lrx="1458" lry="4587" />
+      <zone xml:id="jpg.004.g.022" ulx="1248" uly="3283" lrx="1325" lry="4579" />
+      <zone xml:id="jpg.004.g.023" ulx="1118" uly="3235" lrx="1198" lry="4580" />
+      <zone xml:id="jpg.004.g.024" ulx="982" uly="3298" lrx="1069" lry="4593" />
+      <zone xml:id="jpg.004.g.025" ulx="855" uly="3263" lrx="932" lry="4575" />
+      <zone xml:id="jpg.004.g.026" ulx="731" uly="3285" lrx="801" lry="3670" />
+      <zone xml:id="jpg.004.g.027" ulx="596" uly="3358" lrx="679" lry="4593" />
+      <zone xml:id="jpg.004.g.028" ulx="466" uly="3282" lrx="545" lry="4589" />
+    </surface>
+    <surface xml:id="jpg.004.h" facs="jpg/001Midorigo04.jpg" ulx="0" uly="0" lrx="4507" lry="6251">
+      <zone xml:id="jpg.004.h.001" ulx="4141" uly="4598" lrx="4225" lry="5940" />
+      <zone xml:id="jpg.004.h.002" ulx="4009" uly="4646" lrx="4094" lry="5932" />
+      <zone xml:id="jpg.004.h.003" ulx="3876" uly="4598" lrx="3965" lry="5942" />
+      <zone xml:id="jpg.004.h.004" ulx="3742" uly="4672" lrx="3828" lry="5876" />
+      <zone xml:id="jpg.004.h.005" ulx="3609" uly="4598" lrx="3699" lry="5946" />
+      <zone xml:id="jpg.004.h.006" ulx="3478" uly="4650" lrx="3565" lry="5945" />
+      <zone xml:id="jpg.004.h.007" ulx="3346" uly="4662" lrx="3433" lry="5938" />
+      <zone xml:id="jpg.004.h.008" ulx="3218" uly="4598" lrx="3299" lry="5919" />
+      <zone xml:id="jpg.004.h.009" ulx="3081" uly="4732" lrx="3163" lry="5945" />
+      <zone xml:id="jpg.004.h.010" ulx="2952" uly="4648" lrx="3036" lry="5922" />
+      <zone xml:id="jpg.004.h.011" ulx="2818" uly="4598" lrx="2906" lry="5951" />
+      <zone xml:id="jpg.004.h.012" ulx="2687" uly="4661" lrx="2767" lry="5950" />
+      <zone xml:id="jpg.004.h.013" ulx="2555" uly="4626" lrx="2640" lry="5946" />
+      <zone xml:id="jpg.004.h.014" ulx="2425" uly="4651" lrx="2508" lry="5949" />
+      <zone xml:id="jpg.004.h.015" ulx="2292" uly="4665" lrx="2379" lry="5920" />
+      <zone xml:id="jpg.004.h.016" ulx="2162" uly="4662" lrx="2244" lry="5949" />
+      <zone xml:id="jpg.004.h.017" ulx="2032" uly="4659" lrx="2116" lry="5952" />
+      <zone xml:id="jpg.004.h.018" ulx="1900" uly="4652" lrx="1984" lry="5945" />
+      <zone xml:id="jpg.004.h.019" ulx="1767" uly="4598" lrx="1850" lry="5942" />
+      <zone xml:id="jpg.004.h.020" ulx="1638" uly="4654" lrx="1722" lry="5943" />
+      <zone xml:id="jpg.004.h.021" ulx="1506" uly="4627" lrx="1591" lry="5951" />
+      <zone xml:id="jpg.004.h.022" ulx="1384" uly="4656" lrx="1458" lry="5461" />
+      <zone xml:id="jpg.004.h.023" ulx="1248" uly="4708" lrx="1332" lry="5946" />
+      <zone xml:id="jpg.004.h.024" ulx="1120" uly="4656" lrx="1202" lry="5948" />
+      <zone xml:id="jpg.004.h.025" ulx="988" uly="4654" lrx="1070" lry="5947" />
+      <zone xml:id="jpg.004.h.026" ulx="857" uly="4598" lrx="938" lry="5947" />
+      <zone xml:id="jpg.004.h.027" ulx="724" uly="4633" lrx="810" lry="5946" />
+      <zone xml:id="jpg.004.h.028" ulx="598" uly="4654" lrx="675" lry="5946" />
+      <zone xml:id="jpg.004.h.029" ulx="472" uly="4651" lrx="549" lry="5958" />
+    </surface>
+    <surface xml:id="jpg.005.a" facs="jpg/001Midorigo05.jpg" ulx="0" uly="0" lrx="4519" lry="6249">
+      <zone xml:id="jpg.005.a.001" ulx="3926" uly="501" lrx="4011" lry="1821" />
+      <zone xml:id="jpg.005.a.002" ulx="3795" uly="524" lrx="3879" lry="1816" />
+      <zone xml:id="jpg.005.a.003" ulx="3660" uly="523" lrx="3749" lry="1826" />
+      <zone xml:id="jpg.005.a.004" ulx="3539" uly="522" lrx="3619" lry="1816" />
+      <zone xml:id="jpg.005.a.005" ulx="3407" uly="497" lrx="3493" lry="1826" />
+      <zone xml:id="jpg.005.a.006" ulx="3280" uly="531" lrx="3362" lry="1823" />
+      <zone xml:id="jpg.005.a.007" ulx="3157" uly="522" lrx="3231" lry="1817" />
+      <zone xml:id="jpg.005.a.008" ulx="3019" uly="502" lrx="3102" lry="1823" />
+      <zone xml:id="jpg.005.a.009" ulx="2886" uly="450" lrx="2972" lry="1820" />
+      <zone xml:id="jpg.005.a.010" ulx="2751" uly="519" lrx="2840" lry="1831" />
+      <zone xml:id="jpg.005.a.011" ulx="2619" uly="508" lrx="2705" lry="1819" />
+      <zone xml:id="jpg.005.a.012" ulx="2491" uly="502" lrx="2579" lry="1818" />
+      <zone xml:id="jpg.005.a.013" ulx="2368" uly="523" lrx="2446" lry="1823" />
+      <zone xml:id="jpg.005.a.014" ulx="2229" uly="514" lrx="2318" lry="1825" />
+      <zone xml:id="jpg.005.a.015" ulx="2099" uly="513" lrx="2189" lry="1821" />
+      <zone xml:id="jpg.005.a.016" ulx="1973" uly="516" lrx="2053" lry="1818" />
+      <zone xml:id="jpg.005.a.017" ulx="1839" uly="494" lrx="1927" lry="1824" />
+      <zone xml:id="jpg.005.a.018" ulx="1710" uly="445" lrx="1797" lry="1818" />
+      <zone xml:id="jpg.005.a.019" ulx="1580" uly="469" lrx="1665" lry="1816" />
+      <zone xml:id="jpg.005.a.020" ulx="1445" uly="445" lrx="1538" lry="1825" />
+      <zone xml:id="jpg.005.a.021" ulx="1321" uly="517" lrx="1404" lry="1818" />
+      <zone xml:id="jpg.005.a.022" ulx="1186" uly="507" lrx="1276" lry="1815" />
+      <zone xml:id="jpg.005.a.023" ulx="1063" uly="445" lrx="1147" lry="1806" />
+      <zone xml:id="jpg.005.a.024" ulx="933" uly="451" lrx="1016" lry="1417" />
+      <zone xml:id="jpg.005.a.025" ulx="825" uly="770" lrx="906" lry="840" />
+      <zone xml:id="jpg.005.a.026" ulx="662" uly="561" lrx="755" lry="1803" />
+      <zone xml:id="jpg.005.a.027" ulx="538" uly="445" lrx="625" lry="1814" />
+      <zone xml:id="jpg.005.a.028" ulx="410" uly="498" lrx="497" lry="1771" />
+      <zone xml:id="jpg.005.a.029" ulx="275" uly="445" lrx="362" lry="1798" />
+    </surface>
+    <surface xml:id="jpg.005.b" facs="jpg/001Midorigo05.jpg" ulx="0" uly="0" lrx="4519" lry="6249">
+      <zone xml:id="jpg.005.b.001" ulx="3923" uly="1901" lrx="4000" lry="3191" />
+      <zone xml:id="jpg.005.b.002" ulx="3774" uly="1893" lrx="3857" lry="3193" />
+      <zone xml:id="jpg.005.b.003" ulx="3632" uly="1896" lrx="3717" lry="3200" />
+      <zone xml:id="jpg.005.b.004" ulx="3495" uly="1899" lrx="3579" lry="3190" />
+      <zone xml:id="jpg.005.b.005" ulx="3352" uly="1897" lrx="3436" lry="3196" />
+      <zone xml:id="jpg.005.b.006" ulx="3209" uly="1896" lrx="3294" lry="3189" />
+      <zone xml:id="jpg.005.b.007" ulx="3067" uly="1877" lrx="3153" lry="3186" />
+      <zone xml:id="jpg.005.b.008" ulx="2921" uly="1872" lrx="3008" lry="3198" />
+      <zone xml:id="jpg.005.b.009" ulx="2800" uly="1884" lrx="2879" lry="2800" />
+      <zone xml:id="jpg.005.b.010" ulx="2650" uly="1977" lrx="2732" lry="3192" />
+      <zone xml:id="jpg.005.b.011" ulx="2506" uly="1886" lrx="2589" lry="3194" />
+      <zone xml:id="jpg.005.b.012" ulx="2362" uly="1897" lrx="2447" lry="3191" />
+      <zone xml:id="jpg.005.b.013" ulx="2220" uly="1872" lrx="2305" lry="3191" />
+      <zone xml:id="jpg.005.b.014" ulx="2077" uly="1889" lrx="2165" lry="3183" />
+      <zone xml:id="jpg.005.b.015" ulx="1950" uly="1871" lrx="2033" lry="3175" />
+      <zone xml:id="jpg.005.b.016" ulx="1804" uly="1905" lrx="1888" lry="3195" />
+      <zone xml:id="jpg.005.b.017" ulx="1665" uly="1899" lrx="1749" lry="3183" />
+      <zone xml:id="jpg.005.b.018" ulx="1521" uly="1882" lrx="1605" lry="3182" />
+      <zone xml:id="jpg.005.b.019" ulx="1377" uly="1822" lrx="1467" lry="3172" />
+      <zone xml:id="jpg.005.b.020" ulx="1241" uly="1822" lrx="1322" lry="3190" />
+      <zone xml:id="jpg.005.b.021" ulx="1095" uly="1884" lrx="1182" lry="3180" />
+      <zone xml:id="jpg.005.b.022" ulx="958" uly="1822" lrx="1040" lry="3184" />
+      <zone xml:id="jpg.005.b.023" ulx="812" uly="1869" lrx="898" lry="3181" />
+      <zone xml:id="jpg.005.b.024" ulx="685" uly="1890" lrx="766" lry="3183" />
+      <zone xml:id="jpg.005.b.025" ulx="557" uly="1845" lrx="638" lry="3178" />
+      <zone xml:id="jpg.005.b.026" ulx="424" uly="1822" lrx="509" lry="3181" />
+      <zone xml:id="jpg.005.b.027" ulx="281" uly="1877" lrx="396" lry="2251" />
+      <zone xml:id="jpg.005.b.028" ulx="276" uly="2236" lrx="397" lry="2259" />
+      <zone xml:id="jpg.005.b.029" ulx="335" uly="2264" lrx="398" lry="2805" />
+      <zone xml:id="jpg.005.b.030" ulx="269" uly="2264" lrx="332" lry="2652" />
+      <zone xml:id="jpg.005.b.031" ulx="270" uly="2823" lrx="398" lry="2850" />
+    </surface>
+    <surface xml:id="jpg.005.c" facs="jpg/001Midorigo05.jpg" ulx="0" uly="0" lrx="4519" lry="6249">
+      <zone xml:id="jpg.005.c.001" ulx="3875" uly="3430" lrx="3977" lry="4215" />
+      <zone xml:id="jpg.005.c.002" ulx="3768" uly="3981" lrx="3817" lry="4435" />
+      <zone xml:id="jpg.005.c.003" ulx="3655" uly="3589" lrx="3714" lry="3644" />
+      <zone xml:id="jpg.005.c.004" ulx="3328" uly="3583" lrx="3390" lry="3644" />
+      <zone xml:id="jpg.005.c.005" ulx="3524" uly="3390" lrx="3588" lry="4560" />
+      <zone xml:id="jpg.005.c.006" ulx="3418" uly="3393" lrx="3480" lry="4047" />
+      <zone xml:id="jpg.005.c.007" ulx="3196" uly="3393" lrx="3258" lry="4566" />
+      <zone xml:id="jpg.005.c.008" ulx="3090" uly="3391" lrx="3149" lry="4110" />
+      <zone xml:id="jpg.005.c.009" ulx="2979" uly="3397" lrx="3042" lry="4569" />
+      <zone xml:id="jpg.005.c.010" ulx="2871" uly="3394" lrx="2930" lry="4100" />
+      <zone xml:id="jpg.005.c.011" ulx="2760" uly="3393" lrx="2821" lry="4562" />
+      <zone xml:id="jpg.005.c.012" ulx="2654" uly="3392" lrx="2711" lry="4100" />
+      <zone xml:id="jpg.005.c.013" ulx="2544" uly="3395" lrx="2605" lry="4570" />
+      <zone xml:id="jpg.005.c.014" ulx="2414" uly="3391" lrx="2473" lry="4103" />
+      <zone xml:id="jpg.005.c.015" ulx="2302" uly="3389" lrx="2364" lry="4568" />
+      <zone xml:id="jpg.005.c.016" ulx="2193" uly="3395" lrx="2254" lry="4103" />
+      <zone xml:id="jpg.005.c.017" ulx="2085" uly="3384" lrx="2148" lry="4568" />
+      <zone xml:id="jpg.005.c.018" ulx="1976" uly="3391" lrx="2038" lry="4112" />
+      <zone xml:id="jpg.005.c.019" ulx="1866" uly="3391" lrx="1932" lry="4566" />
+      <zone xml:id="jpg.005.c.020" ulx="1758" uly="3400" lrx="1820" lry="4111" />
+      <zone xml:id="jpg.005.c.021" ulx="1647" uly="3386" lrx="1711" lry="4567" />
+      <zone xml:id="jpg.005.c.022" ulx="1540" uly="3393" lrx="1603" lry="4094" />
+      <zone xml:id="jpg.005.c.023" ulx="1430" uly="3390" lrx="1496" lry="4551" />
+      <zone xml:id="jpg.005.c.024" ulx="1320" uly="3386" lrx="1384" lry="4504" />
+      <zone xml:id="jpg.005.c.025" ulx="1237" uly="3583" lrx="1295" lry="3643" />
+      <zone xml:id="jpg.005.c.026" ulx="1124" uly="3389" lrx="1186" lry="4567" />
+      <zone xml:id="jpg.005.c.027" ulx="1018" uly="3389" lrx="1079" lry="4102" />
+      <zone xml:id="jpg.005.c.028" ulx="904" uly="3387" lrx="969" lry="4563" />
+      <zone xml:id="jpg.005.c.029" ulx="798" uly="3382" lrx="859" lry="3962" />
+      <zone xml:id="jpg.005.c.030" ulx="689" uly="3396" lrx="750" lry="4553" />
+      <zone xml:id="jpg.005.c.031" ulx="588" uly="3385" lrx="646" lry="4042" />
+      <zone xml:id="jpg.005.c.032" ulx="499" uly="3579" lrx="559" lry="3640" />
+      <zone xml:id="jpg.005.c.033" ulx="364" uly="3394" lrx="425" lry="4560" />
+      <zone xml:id="jpg.005.c.034" ulx="274" uly="3389" lrx="320" lry="4102" />
+    </surface>
+    <surface xml:id="jpg.005.d" facs="jpg/001Midorigo05.jpg" ulx="0" uly="0" lrx="4519" lry="6249">
+      <zone xml:id="jpg.005.d.001" ulx="3855" uly="4803" lrx="3974" lry="5705" />
+      <zone xml:id="jpg.005.d.002" ulx="3658" uly="4808" lrx="3786" lry="5185" />
+      <zone xml:id="jpg.005.d.003" ulx="3567" uly="5407" lrx="3634" lry="5868" />
+      <zone xml:id="jpg.005.d.004" ulx="3417" uly="4734" lrx="3502" lry="5926" />
+      <zone xml:id="jpg.005.d.005" ulx="3288" uly="4634" lrx="3371" lry="5915" />
+      <zone xml:id="jpg.005.d.006" ulx="3157" uly="4614" lrx="3239" lry="5914" />
+      <zone xml:id="jpg.005.d.007" ulx="3032" uly="4554" lrx="3109" lry="5879" />
+      <zone xml:id="jpg.005.d.008" ulx="2892" uly="4594" lrx="2980" lry="5917" />
+      <zone xml:id="jpg.005.d.009" ulx="2764" uly="4636" lrx="2844" lry="5919" />
+      <zone xml:id="jpg.005.d.010" ulx="2633" uly="4628" lrx="2715" lry="5917" />
+      <zone xml:id="jpg.005.d.011" ulx="2504" uly="4624" lrx="2584" lry="5538" />
+      <zone xml:id="jpg.005.d.012" ulx="2367" uly="4714" lrx="2451" lry="5914" />
+      <zone xml:id="jpg.005.d.013" ulx="2238" uly="4642" lrx="2322" lry="5926" />
+      <zone xml:id="jpg.005.d.014" ulx="2109" uly="4636" lrx="2188" lry="5913" />
+      <zone xml:id="jpg.005.d.015" ulx="1983" uly="4645" lrx="2062" lry="5890" />
+      <zone xml:id="jpg.005.d.016" ulx="1845" uly="4594" lrx="1929" lry="5928" />
+      <zone xml:id="jpg.005.d.017" ulx="1715" uly="4636" lrx="1799" lry="5909" />
+      <zone xml:id="jpg.005.d.018" ulx="1587" uly="4637" lrx="1669" lry="5919" />
+      <zone xml:id="jpg.005.d.019" ulx="1458" uly="4574" lrx="1539" lry="5914" />
+      <zone xml:id="jpg.005.d.020" ulx="1324" uly="4618" lrx="1407" lry="5918" />
+      <zone xml:id="jpg.005.d.021" ulx="1194" uly="4641" lrx="1273" lry="5924" />
+      <zone xml:id="jpg.005.d.022" ulx="1063" uly="4637" lrx="1147" lry="5924" />
+      <zone xml:id="jpg.005.d.023" ulx="911" uly="4626" lrx="996" lry="5925" />
+      <zone xml:id="jpg.005.d.024" ulx="784" uly="4628" lrx="863" lry="5879" />
+      <zone xml:id="jpg.005.d.025" ulx="651" uly="4554" lrx="734" lry="5910" />
+      <zone xml:id="jpg.005.d.026" ulx="520" uly="4554" lrx="604" lry="5920" />
+      <zone xml:id="jpg.005.d.027" ulx="396" uly="4627" lrx="472" lry="5619" />
+      <zone xml:id="jpg.005.d.028" ulx="272" uly="4716" lrx="343" lry="5935" />
+    </surface>
+    <surface xml:id="jpg.006.e" facs="jpg/001Midorigo06.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.006.e.001" ulx="4150" uly="417" lrx="4233" lry="1756" />
+      <zone xml:id="jpg.006.e.002" ulx="4019" uly="417" lrx="4106" lry="1761" />
+      <zone xml:id="jpg.006.e.003" ulx="3888" uly="443" lrx="3969" lry="1757" />
+      <zone xml:id="jpg.006.e.004" ulx="3749" uly="417" lrx="3841" lry="1749" />
+      <zone xml:id="jpg.006.e.005" ulx="3623" uly="417" lrx="3706" lry="1769" />
+      <zone xml:id="jpg.006.e.006" ulx="3492" uly="436" lrx="3575" lry="1772" />
+      <zone xml:id="jpg.006.e.007" ulx="3360" uly="417" lrx="3449" lry="1774" />
+      <zone xml:id="jpg.006.e.008" ulx="3224" uly="417" lrx="3309" lry="1769" />
+      <zone xml:id="jpg.006.e.009" ulx="3096" uly="472" lrx="3181" lry="1775" />
+      <zone xml:id="jpg.006.e.010" ulx="2963" uly="464" lrx="3051" lry="1771" />
+      <zone xml:id="jpg.006.e.011" ulx="2828" uly="417" lrx="2917" lry="1772" />
+      <zone xml:id="jpg.006.e.012" ulx="2697" uly="448" lrx="2783" lry="1776" />
+      <zone xml:id="jpg.006.e.013" ulx="2571" uly="417" lrx="2652" lry="1775" />
+      <zone xml:id="jpg.006.e.014" ulx="2435" uly="563" lrx="2523" lry="1784" />
+      <zone xml:id="jpg.006.e.015" ulx="2311" uly="480" lrx="2391" lry="1775" />
+      <zone xml:id="jpg.006.e.016" ulx="2175" uly="486" lrx="2259" lry="1788" />
+      <zone xml:id="jpg.006.e.017" ulx="2047" uly="417" lrx="2134" lry="1784" />
+      <zone xml:id="jpg.006.e.018" ulx="1915" uly="434" lrx="1997" lry="1779" />
+      <zone xml:id="jpg.006.e.019" ulx="1783" uly="469" lrx="1866" lry="1781" />
+      <zone xml:id="jpg.006.e.020" ulx="1655" uly="417" lrx="1738" lry="1781" />
+      <zone xml:id="jpg.006.e.021" ulx="1520" uly="417" lrx="1610" lry="1786" />
+      <zone xml:id="jpg.006.e.022" ulx="1390" uly="483" lrx="1478" lry="1795" />
+      <zone xml:id="jpg.006.e.023" ulx="1260" uly="417" lrx="1344" lry="1794" />
+      <zone xml:id="jpg.006.e.024" ulx="1132" uly="417" lrx="1212" lry="1799" />
+      <zone xml:id="jpg.006.e.025" ulx="1001" uly="462" lrx="1084" lry="1795" />
+      <zone xml:id="jpg.006.e.026" ulx="867" uly="417" lrx="954" lry="1805" />
+      <zone xml:id="jpg.006.e.027" ulx="736" uly="498" lrx="819" lry="1800" />
+      <zone xml:id="jpg.006.e.028" ulx="607" uly="491" lrx="691" lry="1803" />
+      <zone xml:id="jpg.006.e.029" ulx="469" uly="489" lrx="554" lry="1804" />
+    </surface>
+    <surface xml:id="jpg.006.f" facs="jpg/001Midorigo06.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.006.f.001" ulx="4158" uly="1823" lrx="4246" lry="3137" />
+      <zone xml:id="jpg.006.f.002" ulx="4025" uly="1823" lrx="4107" lry="3142" />
+      <zone xml:id="jpg.006.f.003" ulx="3898" uly="1823" lrx="3979" lry="3149" />
+      <zone xml:id="jpg.006.f.004" ulx="3761" uly="1823" lrx="3844" lry="3140" />
+      <zone xml:id="jpg.006.f.005" ulx="3631" uly="1823" lrx="3715" lry="3147" />
+      <zone xml:id="jpg.006.f.006" ulx="3499" uly="1823" lrx="3585" lry="3141" />
+      <zone xml:id="jpg.006.f.007" ulx="3366" uly="1823" lrx="3450" lry="3150" />
+      <zone xml:id="jpg.006.f.008" ulx="3235" uly="1823" lrx="3313" lry="3142" />
+      <zone xml:id="jpg.006.f.009" ulx="3108" uly="1824" lrx="3187" lry="3109" />
+      <zone xml:id="jpg.006.f.010" ulx="2965" uly="1823" lrx="3051" lry="3148" />
+      <zone xml:id="jpg.006.f.011" ulx="2839" uly="1823" lrx="2921" lry="3156" />
+      <zone xml:id="jpg.006.f.012" ulx="2704" uly="1823" lrx="2785" lry="3152" />
+      <zone xml:id="jpg.006.f.013" ulx="2575" uly="1833" lrx="2659" lry="3114" />
+      <zone xml:id="jpg.006.f.014" ulx="2445" uly="1823" lrx="2529" lry="3033" />
+      <zone xml:id="jpg.006.f.015" ulx="2331" uly="1951" lrx="2397" lry="3120" />
+      <zone xml:id="jpg.006.f.016" ulx="2221" uly="1916" lrx="2289" lry="3161" />
+      <zone xml:id="jpg.006.f.017" ulx="2112" uly="1919" lrx="2181" lry="3162" />
+      <zone xml:id="jpg.006.f.018" ulx="2005" uly="1920" lrx="2072" lry="3163" />
+      <zone xml:id="jpg.006.f.019" ulx="1896" uly="1917" lrx="1963" lry="3166" />
+      <zone xml:id="jpg.006.f.020" ulx="1793" uly="1918" lrx="1847" lry="2150" />
+      <zone xml:id="jpg.006.f.021" ulx="1677" uly="1985" lrx="1744" lry="3169" />
+      <zone xml:id="jpg.006.f.022" ulx="1567" uly="1922" lrx="1637" lry="3167" />
+      <zone xml:id="jpg.006.f.023" ulx="1460" uly="1926" lrx="1527" lry="3167" />
+      <zone xml:id="jpg.006.f.024" ulx="1351" uly="1936" lrx="1416" lry="3170" />
+      <zone xml:id="jpg.006.f.025" ulx="1245" uly="1933" lrx="1309" lry="3167" />
+      <zone xml:id="jpg.006.f.026" ulx="1135" uly="1932" lrx="1199" lry="3174" />
+      <zone xml:id="jpg.006.f.027" ulx="1025" uly="1930" lrx="1094" lry="3173" />
+      <zone xml:id="jpg.006.f.028" ulx="914" uly="1940" lrx="980" lry="3142" />
+      <zone xml:id="jpg.006.f.029" ulx="806" uly="1936" lrx="872" lry="3174" />
+      <zone xml:id="jpg.006.f.030" ulx="698" uly="1935" lrx="763" lry="3171" />
+      <zone xml:id="jpg.006.f.031" ulx="589" uly="1938" lrx="654" lry="3176" />
+      <zone xml:id="jpg.006.f.032" ulx="480" uly="1936" lrx="542" lry="3178" />
+    </surface>
+    <surface xml:id="jpg.006.g" facs="jpg/001Midorigo06.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.006.g.001" ulx="4181" uly="3277" lrx="4248" lry="4510" />
+      <zone xml:id="jpg.006.g.002" ulx="4074" uly="3266" lrx="4139" lry="4508" />
+      <zone xml:id="jpg.006.g.003" ulx="3949" uly="3269" lrx="4023" lry="4515" />
+      <zone xml:id="jpg.006.g.004" ulx="3841" uly="3269" lrx="3908" lry="4513" />
+      <zone xml:id="jpg.006.g.005" ulx="3727" uly="3277" lrx="3795" lry="4519" />
+      <zone xml:id="jpg.006.g.006" ulx="3618" uly="3284" lrx="3687" lry="4477" />
+      <zone xml:id="jpg.006.g.007" ulx="3496" uly="3279" lrx="3565" lry="4523" />
+      <zone xml:id="jpg.006.g.008" ulx="3372" uly="3279" lrx="3444" lry="4523" />
+      <zone xml:id="jpg.006.g.009" ulx="3254" uly="3282" lrx="3326" lry="4524" />
+      <zone xml:id="jpg.006.g.010" ulx="3121" uly="3281" lrx="3182" lry="3540" />
+      <zone xml:id="jpg.006.g.011" ulx="3002" uly="3341" lrx="3067" lry="4527" />
+      <zone xml:id="jpg.006.g.012" ulx="2881" uly="3287" lrx="2947" lry="4531" />
+      <zone xml:id="jpg.006.g.013" ulx="2757" uly="3292" lrx="2827" lry="4525" />
+      <zone xml:id="jpg.006.g.014" ulx="2651" uly="3289" lrx="2718" lry="4529" />
+      <zone xml:id="jpg.006.g.015" ulx="2543" uly="3287" lrx="2610" lry="4532" />
+      <zone xml:id="jpg.006.g.016" ulx="2433" uly="3290" lrx="2501" lry="4534" />
+      <zone xml:id="jpg.006.g.017" ulx="2324" uly="3288" lrx="2393" lry="4533" />
+      <zone xml:id="jpg.006.g.018" ulx="2215" uly="3296" lrx="2282" lry="4531" />
+      <zone xml:id="jpg.006.g.019" ulx="2109" uly="3295" lrx="2175" lry="4534" />
+      <zone xml:id="jpg.006.g.020" ulx="1988" uly="3294" lrx="2057" lry="4531" />
+      <zone xml:id="jpg.006.g.021" ulx="1879" uly="3292" lrx="1943" lry="3812" />
+      <zone xml:id="jpg.006.g.022" ulx="1721" uly="3317" lrx="1798" lry="4539" />
+      <zone xml:id="jpg.006.g.023" ulx="1582" uly="3216" lrx="1662" lry="4530" />
+      <zone xml:id="jpg.006.g.024" ulx="1437" uly="3180" lrx="1519" lry="4532" />
+      <zone xml:id="jpg.006.g.025" ulx="1299" uly="3235" lrx="1378" lry="4534" />
+      <zone xml:id="jpg.006.g.026" ulx="1160" uly="3180" lrx="1239" lry="4533" />
+      <zone xml:id="jpg.006.g.027" ulx="1019" uly="3180" lrx="1095" lry="4538" />
+      <zone xml:id="jpg.006.g.028" ulx="876" uly="3245" lrx="956" lry="4541" />
+      <zone xml:id="jpg.006.g.029" ulx="735" uly="3243" lrx="814" lry="4537" />
+      <zone xml:id="jpg.006.g.030" ulx="596" uly="3180" lrx="678" lry="4495" />
+      <zone xml:id="jpg.006.g.031" ulx="481" uly="3243" lrx="546" lry="4081" />
+    </surface>
+    <surface xml:id="jpg.006.h" facs="jpg/001Midorigo06.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.006.h.001" ulx="4097" uly="4746" lrx="4220" lry="5268" />
+      <zone xml:id="jpg.006.h.002" ulx="4011" uly="5357" lrx="4069" lry="5806" />
+      <zone xml:id="jpg.006.h.003" ulx="3901" uly="4704" lrx="3965" lry="5808" />
+      <zone xml:id="jpg.006.h.004" ulx="3812" uly="4710" lrx="3878" lry="5813" />
+      <zone xml:id="jpg.006.h.005" ulx="3705" uly="4928" lrx="3769" lry="4938" />
+      <zone xml:id="jpg.006.h.006" ulx="3527" uly="4672" lrx="3609" lry="5876" />
+      <zone xml:id="jpg.006.h.007" ulx="3397" uly="4558" lrx="3479" lry="5873" />
+      <zone xml:id="jpg.006.h.008" ulx="3267" uly="4558" lrx="3348" lry="5868" />
+      <zone xml:id="jpg.006.h.009" ulx="3134" uly="4577" lrx="3215" lry="5871" />
+      <zone xml:id="jpg.006.h.010" ulx="3006" uly="4574" lrx="3080" lry="5318" />
+      <zone xml:id="jpg.006.h.011" ulx="2864" uly="4675" lrx="2948" lry="5876" />
+      <zone xml:id="jpg.006.h.012" ulx="2734" uly="4603" lrx="2819" lry="5876" />
+      <zone xml:id="jpg.006.h.013" ulx="2608" uly="4558" lrx="2690" lry="5884" />
+      <zone xml:id="jpg.006.h.014" ulx="2479" uly="4558" lrx="2559" lry="5890" />
+      <zone xml:id="jpg.006.h.015" ulx="2347" uly="4558" lrx="2431" lry="5874" />
+      <zone xml:id="jpg.006.h.016" ulx="2213" uly="4589" lrx="2297" lry="5846" />
+      <zone xml:id="jpg.006.h.017" ulx="2084" uly="4558" lrx="2172" lry="5884" />
+      <zone xml:id="jpg.006.h.018" ulx="1956" uly="4558" lrx="2040" lry="5887" />
+      <zone xml:id="jpg.006.h.019" ulx="1821" uly="4558" lrx="1906" lry="5890" />
+      <zone xml:id="jpg.006.h.020" ulx="1694" uly="4558" lrx="1783" lry="5890" />
+      <zone xml:id="jpg.006.h.021" ulx="1561" uly="4558" lrx="1649" lry="5890" />
+      <zone xml:id="jpg.006.h.022" ulx="1432" uly="4608" lrx="1512" lry="5890" />
+      <zone xml:id="jpg.006.h.023" ulx="1298" uly="4630" lrx="1389" lry="5884" />
+      <zone xml:id="jpg.006.h.024" ulx="1171" uly="4581" lrx="1251" lry="5329" />
+      <zone xml:id="jpg.006.h.025" ulx="1015" uly="4678" lrx="1101" lry="5895" />
+      <zone xml:id="jpg.006.h.026" ulx="884" uly="4612" lrx="966" lry="5895" />
+      <zone xml:id="jpg.006.h.027" ulx="755" uly="4558" lrx="838" lry="5898" />
+      <zone xml:id="jpg.006.h.028" ulx="621" uly="4558" lrx="704" lry="5853" />
+      <zone xml:id="jpg.006.h.029" ulx="487" uly="4597" lrx="570" lry="5885" />
+    </surface>
+    <surface xml:id="jpg.007.a" facs="jpg/001Midorigo07.jpg" ulx="0" uly="0" lrx="4519" lry="6252">
+      <zone xml:id="jpg.007.a.001" ulx="3933" uly="445" lrx="4016" lry="1800" />
+      <zone xml:id="jpg.007.a.002" ulx="3803" uly="445" lrx="3887" lry="1804" />
+      <zone xml:id="jpg.007.a.003" ulx="3675" uly="507" lrx="3756" lry="1797" />
+      <zone xml:id="jpg.007.a.004" ulx="3541" uly="502" lrx="3626" lry="1806" />
+      <zone xml:id="jpg.007.a.005" ulx="3413" uly="445" lrx="3504" lry="1808" />
+      <zone xml:id="jpg.007.a.006" ulx="3282" uly="513" lrx="3371" lry="1809" />
+      <zone xml:id="jpg.007.a.007" ulx="3152" uly="505" lrx="3237" lry="1807" />
+      <zone xml:id="jpg.007.a.008" ulx="3022" uly="445" lrx="3110" lry="1808" />
+      <zone xml:id="jpg.007.a.009" ulx="2891" uly="506" lrx="2972" lry="1700" />
+      <zone xml:id="jpg.007.a.010" ulx="2754" uly="582" lrx="2840" lry="1806" />
+      <zone xml:id="jpg.007.a.011" ulx="2627" uly="445" lrx="2709" lry="1768" />
+      <zone xml:id="jpg.007.a.012" ulx="2490" uly="495" lrx="2580" lry="1801" />
+      <zone xml:id="jpg.007.a.013" ulx="2362" uly="489" lrx="2449" lry="1810" />
+      <zone xml:id="jpg.007.a.014" ulx="2229" uly="509" lrx="2316" lry="1815" />
+      <zone xml:id="jpg.007.a.015" ulx="2104" uly="445" lrx="2184" lry="1769" />
+      <zone xml:id="jpg.007.a.016" ulx="1971" uly="502" lrx="2056" lry="1817" />
+      <zone xml:id="jpg.007.a.017" ulx="1838" uly="485" lrx="1926" lry="1809" />
+      <zone xml:id="jpg.007.a.018" ulx="1712" uly="445" lrx="1798" lry="1815" />
+      <zone xml:id="jpg.007.a.019" ulx="1580" uly="503" lrx="1667" lry="1808" />
+      <zone xml:id="jpg.007.a.020" ulx="1452" uly="445" lrx="1536" lry="1773" />
+      <zone xml:id="jpg.007.a.021" ulx="1319" uly="445" lrx="1406" lry="1796" />
+      <zone xml:id="jpg.007.a.022" ulx="1186" uly="509" lrx="1274" lry="1815" />
+      <zone xml:id="jpg.007.a.023" ulx="1057" uly="497" lrx="1144" lry="1803" />
+      <zone xml:id="jpg.007.a.024" ulx="925" uly="445" lrx="1016" lry="1815" />
+      <zone xml:id="jpg.007.a.025" ulx="799" uly="502" lrx="879" lry="1805" />
+      <zone xml:id="jpg.007.a.026" ulx="665" uly="496" lrx="752" lry="1808" />
+      <zone xml:id="jpg.007.a.027" ulx="537" uly="445" lrx="620" lry="1808" />
+      <zone xml:id="jpg.007.a.028" ulx="406" uly="445" lrx="489" lry="1812" />
+      <zone xml:id="jpg.007.a.029" ulx="276" uly="510" lrx="361" lry="1813" />
+    </surface>
+    <surface xml:id="jpg.007.b" facs="jpg/001Midorigo07.jpg" ulx="0" uly="0" lrx="4519" lry="6252">
+      <zone xml:id="jpg.007.b.001" ulx="3932" uly="1823" lrx="4016" lry="3168" />
+      <zone xml:id="jpg.007.b.002" ulx="3801" uly="1925" lrx="3888" lry="3130" />
+      <zone xml:id="jpg.007.b.003" ulx="3671" uly="1823" lrx="3754" lry="3177" />
+      <zone xml:id="jpg.007.b.004" ulx="3541" uly="1823" lrx="3629" lry="3176" />
+      <zone xml:id="jpg.007.b.005" ulx="3416" uly="1823" lrx="3497" lry="3171" />
+      <zone xml:id="jpg.007.b.006" ulx="3279" uly="1823" lrx="3364" lry="3165" />
+      <zone xml:id="jpg.007.b.007" ulx="3158" uly="1875" lrx="3232" lry="2607" />
+      <zone xml:id="jpg.007.b.008" ulx="3039" uly="2203" lrx="3101" lry="2247" />
+      <zone xml:id="jpg.007.b.009" ulx="2885" uly="1901" lrx="2968" lry="3133" />
+      <zone xml:id="jpg.007.b.010" ulx="2750" uly="1844" lrx="2838" lry="3176" />
+      <zone xml:id="jpg.007.b.011" ulx="2621" uly="1823" lrx="2707" lry="3180" />
+      <zone xml:id="jpg.007.b.012" ulx="2490" uly="1823" lrx="2580" lry="3169" />
+      <zone xml:id="jpg.007.b.013" ulx="2358" uly="1886" lrx="2442" lry="3168" />
+      <zone xml:id="jpg.007.b.014" ulx="2241" uly="1866" lrx="2312" lry="2523" />
+      <zone xml:id="jpg.007.b.015" ulx="2097" uly="1958" lrx="2185" lry="3180" />
+      <zone xml:id="jpg.007.b.016" ulx="1974" uly="1823" lrx="2055" lry="3172" />
+      <zone xml:id="jpg.007.b.017" ulx="1839" uly="1860" lrx="1926" lry="3180" />
+      <zone xml:id="jpg.007.b.018" ulx="1710" uly="1823" lrx="1795" lry="3174" />
+      <zone xml:id="jpg.007.b.019" ulx="1581" uly="1824" lrx="1662" lry="3176" />
+      <zone xml:id="jpg.007.b.020" ulx="1444" uly="1876" lrx="1532" lry="3182" />
+      <zone xml:id="jpg.007.b.021" ulx="1322" uly="1823" lrx="1398" lry="3142" />
+      <zone xml:id="jpg.007.b.022" ulx="1188" uly="1823" lrx="1270" lry="3183" />
+      <zone xml:id="jpg.007.b.023" ulx="1056" uly="1880" lrx="1141" lry="3182" />
+      <zone xml:id="jpg.007.b.024" ulx="925" uly="1880" lrx="1006" lry="3183" />
+      <zone xml:id="jpg.007.b.025" ulx="796" uly="1874" lrx="882" lry="3184" />
+      <zone xml:id="jpg.007.b.026" ulx="664" uly="1885" lrx="748" lry="3182" />
+      <zone xml:id="jpg.007.b.027" ulx="534" uly="1886" lrx="617" lry="3186" />
+      <zone xml:id="jpg.007.b.028" ulx="403" uly="1823" lrx="489" lry="3180" />
+      <zone xml:id="jpg.007.b.029" ulx="276" uly="1880" lrx="354" lry="3174" />
+    </surface>
+    <surface xml:id="jpg.007.c" facs="jpg/001Midorigo07.jpg" ulx="0" uly="0" lrx="4519" lry="6252">
+      <zone xml:id="jpg.007.c.001" ulx="3937" uly="3193" lrx="4018" lry="4522" />
+      <zone xml:id="jpg.007.c.002" ulx="3808" uly="3193" lrx="3888" lry="4542" />
+      <zone xml:id="jpg.007.c.003" ulx="3681" uly="3263" lrx="3752" lry="4537" />
+      <zone xml:id="jpg.007.c.004" ulx="3574" uly="3309" lrx="3644" lry="4541" />
+      <zone xml:id="jpg.007.c.005" ulx="3465" uly="3309" lrx="3537" lry="4522" />
+      <zone xml:id="jpg.007.c.006" ulx="3361" uly="3305" lrx="3428" lry="4543" />
+      <zone xml:id="jpg.007.c.007" ulx="3251" uly="3302" lrx="3315" lry="4544" />
+      <zone xml:id="jpg.007.c.008" ulx="3141" uly="3303" lrx="3211" lry="4544" />
+      <zone xml:id="jpg.007.c.009" ulx="3031" uly="3306" lrx="3104" lry="4544" />
+      <zone xml:id="jpg.007.c.010" ulx="2922" uly="3309" lrx="2991" lry="4543" />
+      <zone xml:id="jpg.007.c.011" ulx="2810" uly="3307" lrx="2882" lry="4544" />
+      <zone xml:id="jpg.007.c.012" ulx="2699" uly="3306" lrx="2772" lry="4547" />
+      <zone xml:id="jpg.007.c.013" ulx="2597" uly="3309" lrx="2662" lry="4547" />
+      <zone xml:id="jpg.007.c.014" ulx="2484" uly="3304" lrx="2551" lry="4544" />
+      <zone xml:id="jpg.007.c.015" ulx="2382" uly="3309" lrx="2439" lry="3438" />
+      <zone xml:id="jpg.007.c.016" ulx="2223" uly="3283" lrx="2308" lry="4535" />
+      <zone xml:id="jpg.007.c.017" ulx="2096" uly="3259" lrx="2182" lry="4547" />
+      <zone xml:id="jpg.007.c.018" ulx="1966" uly="3193" lrx="2049" lry="4539" />
+      <zone xml:id="jpg.007.c.019" ulx="1839" uly="3248" lrx="1922" lry="4536" />
+      <zone xml:id="jpg.007.c.020" ulx="1708" uly="3193" lrx="1793" lry="4508" />
+      <zone xml:id="jpg.007.c.021" ulx="1578" uly="3267" lrx="1665" lry="4542" />
+      <zone xml:id="jpg.007.c.022" ulx="1446" uly="3219" lrx="1534" lry="4551" />
+      <zone xml:id="jpg.007.c.023" ulx="1316" uly="3244" lrx="1398" lry="4544" />
+      <zone xml:id="jpg.007.c.024" ulx="1182" uly="3193" lrx="1277" lry="4551" />
+      <zone xml:id="jpg.007.c.025" ulx="1049" uly="3193" lrx="1139" lry="4547" />
+      <zone xml:id="jpg.007.c.026" ulx="925" uly="3219" lrx="1009" lry="4550" />
+      <zone xml:id="jpg.007.c.027" ulx="792" uly="3193" lrx="882" lry="4554" />
+      <zone xml:id="jpg.007.c.028" ulx="662" uly="3193" lrx="747" lry="4560" />
+      <zone xml:id="jpg.007.c.029" ulx="530" uly="3260" lrx="618" lry="4546" />
+      <zone xml:id="jpg.007.c.030" ulx="403" uly="3193" lrx="486" lry="4556" />
+      <zone xml:id="jpg.007.c.031" ulx="278" uly="3249" lrx="355" lry="4159" />
+    </surface>
+    <surface xml:id="jpg.007.d" facs="jpg/001Midorigo07.jpg" ulx="0" uly="0" lrx="4519" lry="6252">
+      <zone xml:id="jpg.007.d.001" ulx="3956" uly="4691" lrx="4023" lry="5882" />
+      <zone xml:id="jpg.007.d.002" ulx="3846" uly="4666" lrx="3917" lry="5891" />
+      <zone xml:id="jpg.007.d.003" ulx="3726" uly="4670" lrx="3794" lry="5889" />
+      <zone xml:id="jpg.007.d.004" ulx="3618" uly="4666" lrx="3687" lry="5890" />
+      <zone xml:id="jpg.007.d.005" ulx="3515" uly="4673" lrx="3579" lry="5891" />
+      <zone xml:id="jpg.007.d.006" ulx="3406" uly="4662" lrx="3472" lry="5886" />
+      <zone xml:id="jpg.007.d.007" ulx="3285" uly="4668" lrx="3350" lry="5889" />
+      <zone xml:id="jpg.007.d.008" ulx="3173" uly="4673" lrx="3241" lry="5845" />
+      <zone xml:id="jpg.007.d.009" ulx="3066" uly="4669" lrx="3137" lry="5887" />
+      <zone xml:id="jpg.007.d.010" ulx="2958" uly="4671" lrx="3027" lry="5893" />
+      <zone xml:id="jpg.007.d.011" ulx="2847" uly="4666" lrx="2917" lry="5895" />
+      <zone xml:id="jpg.007.d.012" ulx="2735" uly="4669" lrx="2806" lry="5894" />
+      <zone xml:id="jpg.007.d.013" ulx="2629" uly="4672" lrx="2695" lry="5895" />
+      <zone xml:id="jpg.007.d.014" ulx="2517" uly="4664" lrx="2585" lry="5446" />
+      <zone xml:id="jpg.007.d.015" ulx="2366" uly="4692" lrx="2451" lry="5898" />
+      <zone xml:id="jpg.007.d.016" ulx="2233" uly="4557" lrx="2320" lry="5888" />
+      <zone xml:id="jpg.007.d.017" ulx="2107" uly="4557" lrx="2190" lry="5877" />
+      <zone xml:id="jpg.007.d.018" ulx="1979" uly="4557" lrx="2059" lry="5887" />
+      <zone xml:id="jpg.007.d.019" ulx="1844" uly="4599" lrx="1927" lry="5886" />
+      <zone xml:id="jpg.007.d.020" ulx="1716" uly="4594" lrx="1798" lry="5887" />
+      <zone xml:id="jpg.007.d.021" ulx="1585" uly="4557" lrx="1672" lry="5890" />
+      <zone xml:id="jpg.007.d.022" ulx="1455" uly="4595" lrx="1538" lry="5893" />
+      <zone xml:id="jpg.007.d.023" ulx="1321" uly="4606" lrx="1407" lry="5888" />
+      <zone xml:id="jpg.007.d.024" ulx="1189" uly="4557" lrx="1278" lry="5893" />
+      <zone xml:id="jpg.007.d.025" ulx="1062" uly="4696" lrx="1149" lry="5899" />
+      <zone xml:id="jpg.007.d.026" ulx="930" uly="4610" lrx="1014" lry="5897" />
+      <zone xml:id="jpg.007.d.027" ulx="796" uly="4557" lrx="888" lry="5891" />
+      <zone xml:id="jpg.007.d.028" ulx="674" uly="4557" lrx="759" lry="5858" />
+      <zone xml:id="jpg.007.d.029" ulx="539" uly="4612" lrx="623" lry="5895" />
+      <zone xml:id="jpg.007.d.030" ulx="410" uly="4557" lrx="491" lry="5895" />
+      <zone xml:id="jpg.007.d.031" ulx="279" uly="4607" lrx="362" lry="5860" />
+    </surface>
+    <surface xml:id="jpg.008.e" facs="jpg/001Midorigo08.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.008.e.001" ulx="4145" uly="417" lrx="4232" lry="1814" />
+      <zone xml:id="jpg.008.e.002" ulx="3990" uly="499" lrx="4124" lry="1768" />
+      <zone xml:id="jpg.008.e.003" ulx="3995" uly="1756" lrx="4121" lry="1793" />
+      <zone xml:id="jpg.008.e.004" ulx="3754" uly="672" lrx="3876" lry="1505" />
+      <zone xml:id="jpg.008.e.005" ulx="3648" uly="1285" lrx="3707" lry="1747" />
+      <zone xml:id="jpg.008.e.006" ulx="3475" uly="790" lrx="3553" lry="1407" />
+      <zone xml:id="jpg.008.e.007" ulx="3362" uly="495" lrx="3426" lry="1807" />
+      <zone xml:id="jpg.008.e.008" ulx="3271" uly="501" lrx="3336" lry="1796" />
+      <zone xml:id="jpg.008.e.009" ulx="3183" uly="500" lrx="3249" lry="1812" />
+      <zone xml:id="jpg.008.e.010" ulx="3095" uly="498" lrx="3160" lry="1814" />
+      <zone xml:id="jpg.008.e.011" ulx="3007" uly="487" lrx="3072" lry="1812" />
+      <zone xml:id="jpg.008.e.012" ulx="2920" uly="502" lrx="2983" lry="1812" />
+      <zone xml:id="jpg.008.e.013" ulx="2830" uly="508" lrx="2895" lry="1810" />
+      <zone xml:id="jpg.008.e.014" ulx="2741" uly="508" lrx="2807" lry="1814" />
+      <zone xml:id="jpg.008.e.015" ulx="2657" uly="503" lrx="2720" lry="1812" />
+      <zone xml:id="jpg.008.e.016" ulx="2569" uly="510" lrx="2634" lry="1813" />
+      <zone xml:id="jpg.008.e.017" ulx="2481" uly="508" lrx="2546" lry="1814" />
+      <zone xml:id="jpg.008.e.018" ulx="2394" uly="511" lrx="2459" lry="1808" />
+      <zone xml:id="jpg.008.e.019" ulx="2306" uly="506" lrx="2370" lry="1259" />
+      <zone xml:id="jpg.008.e.020" ulx="2160" uly="592" lrx="2237" lry="1811" />
+      <zone xml:id="jpg.008.e.021" ulx="2030" uly="518" lrx="2107" lry="1781" />
+      <zone xml:id="jpg.008.e.022" ulx="1895" uly="506" lrx="1980" lry="1815" />
+      <zone xml:id="jpg.008.e.023" ulx="1771" uly="509" lrx="1845" lry="1711" />
+      <zone xml:id="jpg.008.e.024" ulx="1637" uly="592" lrx="1718" lry="1814" />
+      <zone xml:id="jpg.008.e.025" ulx="1503" uly="511" lrx="1586" lry="1815" />
+      <zone xml:id="jpg.008.e.026" ulx="1376" uly="508" lrx="1455" lry="1815" />
+      <zone xml:id="jpg.008.e.027" ulx="1244" uly="510" lrx="1322" lry="1814" />
+      <zone xml:id="jpg.008.e.028" ulx="1114" uly="512" lrx="1194" lry="1815" />
+      <zone xml:id="jpg.008.e.029" ulx="980" uly="519" lrx="1062" lry="1814" />
+      <zone xml:id="jpg.008.e.030" ulx="853" uly="517" lrx="933" lry="1812" />
+      <zone xml:id="jpg.008.e.031" ulx="723" uly="522" lrx="807" lry="1816" />
+      <zone xml:id="jpg.008.e.032" ulx="595" uly="473" lrx="678" lry="1817" />
+      <zone xml:id="jpg.008.e.033" ulx="467" uly="523" lrx="549" lry="1815" />
+    </surface>
+    <surface xml:id="jpg.008.f" facs="jpg/001Midorigo08.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.008.f.001" ulx="4153" uly="1823" lrx="4244" lry="3189" />
+      <zone xml:id="jpg.008.f.002" ulx="4019" uly="1823" lrx="4103" lry="3184" />
+      <zone xml:id="jpg.008.f.003" ulx="3882" uly="1871" lrx="3969" lry="3181" />
+      <zone xml:id="jpg.008.f.004" ulx="3759" uly="1876" lrx="3836" lry="2348" />
+      <zone xml:id="jpg.008.f.005" ulx="3619" uly="1960" lrx="3704" lry="3181" />
+      <zone xml:id="jpg.008.f.006" ulx="3488" uly="1823" lrx="3573" lry="3181" />
+      <zone xml:id="jpg.008.f.007" ulx="3360" uly="1880" lrx="3438" lry="3183" />
+      <zone xml:id="jpg.008.f.008" ulx="3225" uly="1823" lrx="3309" lry="3195" />
+      <zone xml:id="jpg.008.f.009" ulx="3093" uly="1823" lrx="3174" lry="3192" />
+      <zone xml:id="jpg.008.f.010" ulx="2965" uly="1866" lrx="3044" lry="3169" />
+      <zone xml:id="jpg.008.f.011" ulx="2826" uly="1878" lrx="2908" lry="3182" />
+      <zone xml:id="jpg.008.f.012" ulx="2699" uly="1894" lrx="2778" lry="3190" />
+      <zone xml:id="jpg.008.f.013" ulx="2569" uly="1889" lrx="2648" lry="3195" />
+      <zone xml:id="jpg.008.f.014" ulx="2436" uly="1887" lrx="2518" lry="3199" />
+      <zone xml:id="jpg.008.f.015" ulx="2301" uly="1897" lrx="2383" lry="3194" />
+      <zone xml:id="jpg.008.f.016" ulx="2174" uly="1876" lrx="2257" lry="3198" />
+      <zone xml:id="jpg.008.f.017" ulx="2043" uly="1856" lrx="2126" lry="3196" />
+      <zone xml:id="jpg.008.f.018" ulx="1908" uly="1823" lrx="1997" lry="3191" />
+      <zone xml:id="jpg.008.f.019" ulx="1787" uly="1891" lrx="1862" lry="2364" />
+      <zone xml:id="jpg.008.f.020" ulx="1641" uly="1989" lrx="1725" lry="3197" />
+      <zone xml:id="jpg.008.f.021" ulx="1508" uly="1899" lrx="1595" lry="3198" />
+      <zone xml:id="jpg.008.f.022" ulx="1379" uly="1823" lrx="1462" lry="3193" />
+      <zone xml:id="jpg.008.f.023" ulx="1249" uly="1893" lrx="1330" lry="3171" />
+      <zone xml:id="jpg.008.f.024" ulx="1116" uly="1878" lrx="1199" lry="3187" />
+      <zone xml:id="jpg.008.f.025" ulx="984" uly="1823" lrx="1071" lry="3185" />
+      <zone xml:id="jpg.008.f.026" ulx="856" uly="1898" lrx="940" lry="3197" />
+      <zone xml:id="jpg.008.f.027" ulx="726" uly="1881" lrx="808" lry="3199" />
+      <zone xml:id="jpg.008.f.028" ulx="600" uly="1890" lrx="682" lry="3194" />
+      <zone xml:id="jpg.008.f.029" ulx="464" uly="1896" lrx="549" lry="3199" />
+    </surface>
+    <surface xml:id="jpg.008.g" facs="jpg/001Midorigo08.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.008.g.001" ulx="4158" uly="3261" lrx="4245" lry="4526" />
+      <zone xml:id="jpg.008.g.002" ulx="4028" uly="3180" lrx="4109" lry="4562" />
+      <zone xml:id="jpg.008.g.003" ulx="3893" uly="3258" lrx="3975" lry="4559" />
+      <zone xml:id="jpg.008.g.004" ulx="3759" uly="3254" lrx="3840" lry="4564" />
+      <zone xml:id="jpg.008.g.005" ulx="3624" uly="3266" lrx="3713" lry="4563" />
+      <zone xml:id="jpg.008.g.006" ulx="3495" uly="3274" lrx="3578" lry="4560" />
+      <zone xml:id="jpg.008.g.007" ulx="3361" uly="3263" lrx="3446" lry="4562" />
+      <zone xml:id="jpg.008.g.008" ulx="3229" uly="3256" lrx="3312" lry="4559" />
+      <zone xml:id="jpg.008.g.009" ulx="3099" uly="3246" lrx="3180" lry="4562" />
+      <zone xml:id="jpg.008.g.010" ulx="2968" uly="3256" lrx="3052" lry="4564" />
+      <zone xml:id="jpg.008.g.011" ulx="2835" uly="3267" lrx="2916" lry="4561" />
+      <zone xml:id="jpg.008.g.012" ulx="2714" uly="3273" lrx="2788" lry="3730" />
+      <zone xml:id="jpg.008.g.013" ulx="2570" uly="3347" lrx="2658" lry="4562" />
+      <zone xml:id="jpg.008.g.014" ulx="2442" uly="3261" lrx="2528" lry="4562" />
+      <zone xml:id="jpg.008.g.015" ulx="2318" uly="3243" lrx="2399" lry="4565" />
+      <zone xml:id="jpg.008.g.016" ulx="2184" uly="3262" lrx="2269" lry="4562" />
+      <zone xml:id="jpg.008.g.017" ulx="2055" uly="3249" lrx="2138" lry="4564" />
+      <zone xml:id="jpg.008.g.018" ulx="1924" uly="3251" lrx="2005" lry="4561" />
+      <zone xml:id="jpg.008.g.019" ulx="1794" uly="3253" lrx="1874" lry="4561" />
+      <zone xml:id="jpg.008.g.020" ulx="1662" uly="3266" lrx="1744" lry="4561" />
+      <zone xml:id="jpg.008.g.021" ulx="1530" uly="3253" lrx="1615" lry="4563" />
+      <zone xml:id="jpg.008.g.022" ulx="1396" uly="3258" lrx="1479" lry="4562" />
+      <zone xml:id="jpg.008.g.023" ulx="1271" uly="3266" lrx="1347" lry="4560" />
+      <zone xml:id="jpg.008.g.024" ulx="1029" uly="3437" lrx="1112" lry="4174" />
+      <zone xml:id="jpg.008.g.025" ulx="865" uly="3332" lrx="930" lry="4562" />
+      <zone xml:id="jpg.008.g.026" ulx="738" uly="3265" lrx="805" lry="4565" />
+      <zone xml:id="jpg.008.g.027" ulx="605" uly="3270" lrx="677" lry="4557" />
+      <zone xml:id="jpg.008.g.028" ulx="476" uly="3266" lrx="543" lry="4560" />
+    </surface>
+    <surface xml:id="jpg.008.h" facs="jpg/001Midorigo08.jpg" ulx="0" uly="0" lrx="4518" lry="6254">
+      <zone xml:id="jpg.008.h.001" ulx="4173" uly="4558" lrx="4242" lry="5926" />
+      <zone xml:id="jpg.008.h.002" ulx="4043" uly="4636" lrx="4106" lry="5929" />
+      <zone xml:id="jpg.008.h.003" ulx="3979" uly="4623" lrx="4022" lry="5876" />
+      <zone xml:id="jpg.008.h.004" ulx="3910" uly="4629" lrx="3976" lry="5924" />
+      <zone xml:id="jpg.008.h.005" ulx="3778" uly="4644" lrx="3846" lry="5930" />
+      <zone xml:id="jpg.008.h.006" ulx="3649" uly="4644" lrx="3711" lry="5175" />
+      <zone xml:id="jpg.008.h.007" ulx="3493" uly="4696" lrx="3558" lry="5926" />
+      <zone xml:id="jpg.008.h.008" ulx="3429" uly="4758" lrx="3472" lry="5902" />
+      <zone xml:id="jpg.008.h.009" ulx="3361" uly="4634" lrx="3424" lry="5932" />
+      <zone xml:id="jpg.008.h.010" ulx="3228" uly="4590" lrx="3294" lry="5927" />
+      <zone xml:id="jpg.008.h.011" ulx="3165" uly="4634" lrx="3206" lry="5718" />
+      <zone xml:id="jpg.008.h.012" ulx="3097" uly="4625" lrx="3160" lry="5932" />
+      <zone xml:id="jpg.008.h.013" ulx="2965" uly="4638" lrx="3028" lry="5924" />
+      <zone xml:id="jpg.008.h.014" ulx="2900" uly="4635" lrx="2945" lry="5438" />
+      <zone xml:id="jpg.008.h.015" ulx="2833" uly="4637" lrx="2896" lry="5710" />
+      <zone xml:id="jpg.008.h.016" ulx="2767" uly="4683" lrx="2808" lry="5850" />
+      <zone xml:id="jpg.008.h.017" ulx="2700" uly="4702" lrx="2766" lry="5901" />
+      <zone xml:id="jpg.008.h.018" ulx="2572" uly="4637" lrx="2635" lry="5871" />
+      <zone xml:id="jpg.008.h.019" ulx="2472" uly="4704" lrx="2534" lry="5380" />
+      <zone xml:id="jpg.008.h.020" ulx="2374" uly="4770" lrx="2435" lry="5643" />
+      <zone xml:id="jpg.008.h.021" ulx="2286" uly="5096" lrx="2348" lry="5643" />
+      <zone xml:id="jpg.008.h.022" ulx="2198" uly="4766" lrx="2261" lry="5903" />
+      <zone xml:id="jpg.008.h.023" ulx="2104" uly="4701" lrx="2164" lry="5372" />
+      <zone xml:id="jpg.008.h.024" ulx="2002" uly="4767" lrx="2064" lry="5770" />
+      <zone xml:id="jpg.008.h.025" ulx="1915" uly="5093" lrx="1976" lry="5773" />
+      <zone xml:id="jpg.008.h.026" ulx="1826" uly="5093" lrx="1887" lry="5768" />
+      <zone xml:id="jpg.008.h.027" ulx="1739" uly="5094" lrx="1799" lry="5769" />
+      <zone xml:id="jpg.008.h.028" ulx="1651" uly="5092" lrx="1711" lry="5769" />
+      <zone xml:id="jpg.008.h.029" ulx="1565" uly="5090" lrx="1624" lry="5764" />
+      <zone xml:id="jpg.008.h.030" ulx="1475" uly="4766" lrx="1537" lry="5441" />
+      <zone xml:id="jpg.008.h.031" ulx="1227" uly="4665" lrx="1290" lry="5927" />
+      <zone xml:id="jpg.008.h.032" ulx="1161" uly="4809" lrx="1204" lry="5935" />
+      <zone xml:id="jpg.008.h.033" ulx="1094" uly="4707" lrx="1158" lry="5937" />
+      <zone xml:id="jpg.008.h.034" ulx="1031" uly="4702" lrx="1069" lry="5440" />
+      <zone xml:id="jpg.008.h.035" ulx="964" uly="4707" lrx="1027" lry="5510" />
+      <zone xml:id="jpg.008.h.036" ulx="833" uly="4729" lrx="896" lry="5931" />
+      <zone xml:id="jpg.008.h.037" ulx="705" uly="4768" lrx="769" lry="5933" />
+      <zone xml:id="jpg.008.h.038" ulx="624" uly="4771" lrx="677" lry="4922" />
+      <zone xml:id="jpg.008.h.039" ulx="483" uly="4725" lrx="549" lry="5773" />
+      <zone xml:id="jpg.008.h.040" ulx="479" uly="4592" lrx="4302" lry="5935" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="body">
+      <pb facs="#jpg.001" />
+        <lb n="jpg.001.a.001" facs="#jpg.001.a.001" />如來爲一切、常作慈父母。
+        <lb n="jpg.001.a.002" facs="#jpg.001.a.002" />當知諸衆生、皆是如來子。
+        <lb n="jpg.001.a.003" facs="#jpg.001.a.003" />世尊大慈悲、爲衆修苦行。
+        <lb n="jpg.001.a.004" facs="#jpg.001.a.004" />如火著鬼魅、狂亂多所爲。
+        <lb n="jpg.001.a.005" facs="#jpg.001.a.005" />『涅槃經』
+        <lb n="jpg.001.a.006" facs="#jpg.001.a.006" />こりどみ
+        <lb n="jpg.001.a.007" facs="#jpg.001.a.007" />號壹第卷壹第
+        <lb n="jpg.001.a.008" facs="#jpg.001.a.008" />子の母をおもふがごとくにて、
+        <lb n="jpg.001.a.009" facs="#jpg.001.a.009" />衆生、佛を憶すれば、
+        <lb n="jpg.001.a.010" facs="#jpg.001.a.010" />現前當來とほからず、
+        <lb n="jpg.001.a.011" facs="#jpg.001.a.011" />如來を拜見うたがはす、
+        <lb n="jpg.001.a.012" facs="#jpg.001.a.012" />『淨土和讃』
+        <lb n="jpg.001.b.001" facs="#jpg.001.b.001" />目次
+        <lb n="jpg.001.b.002" facs="#jpg.001.b.002" />■歸敬◎愛の陶冶
+        <lb n="jpg.001.b.003" facs="#jpg.001.b.003" />■『大經』の本義(一)多田鼎
+        <lb n="jpg.001.b.004" facs="#jpg.001.b.004" />一かりずまゐ佐々木義之丞
+        <lb n="jpg.001.b.005" facs="#jpg.001.b.005" />■病に臥してよしゆき
+        <lb n="jpg.001.b.006" facs="#jpg.001.b.006" />■海外にてあへる三婦人佐々木月樵
+        <lb n="jpg.001.b.007" facs="#jpg.001.b.007" />■花束多田鼎
+        <lb n="jpg.001.b.008" facs="#jpg.001.b.008" />■扉を開いて(一)同
+        <lb n="jpg.001.b.009" facs="#jpg.001.b.009" />■傳燈會の性質◎注意
+        <lb n="jpg.001.b.010" facs="#jpg.001.b.010" />歸敬
+        <lb n="jpg.001.b.011" facs="#jpg.001.b.011" />なむ、あみだぶつ。
+        <lb n="jpg.001.b.012" facs="#jpg.001.b.012" />私は永く愚かな日をかさねてま
+        <lb n="jpg.001.b.013" facs="#jpg.001.b.013" />ゐりました。既にあなたのしろし
+        <lb n="jpg.001.b.014" facs="#jpg.001.b.014" />めすやうに、内に泥のやうな思を
+        <lb n="jpg.001.b.015" facs="#jpg.001.b.015" />かゝへつゝ、惱みの炎をもやしな
+        <lb n="jpg.001.b.016" facs="#jpg.001.b.016" />がら、外には激しい轉變の波にゆ
+        <lb n="jpg.001.b.017" facs="#jpg.001.b.017" />られて狂ひつゞけてきました。
+        <lb n="jpg.001.b.018" facs="#jpg.001.b.018" />其あひだ、私は幾たびも、あな
+        <lb n="jpg.001.b.019" facs="#jpg.001.b.019" />たをたづねました。けれども盲の
+        <lb n="jpg.001.b.020" facs="#jpg.001.b.020" />私は、どこにも、あなたの御光を
+        <lb n="jpg.001.b.021" facs="#jpg.001.b.021" />拜むことができず、あなたの御手
+        <lb n="jpg.001.b.022" facs="#jpg.001.b.022" />にも觸れることができませなんだ
+        <lb n="jpg.001.b.023" facs="#jpg.001.b.023" />折々は、是こそあなたの御すがた
+        <lb n="jpg.001.b.024" facs="#jpg.001.b.024" />ぞと、飛び立つ程に喜んだことも
+        <lb n="jpg.001.b.025" facs="#jpg.001.b.025" />ありましたが、其掴へた者は、皆
+        <lb n="jpg.001.b.026" facs="#jpg.001.b.026" />私の幻でありました。つひには
+        <lb n="jpg.001.b.027" facs="#jpg.001.b.027" />私は、底もしられぬ暗におちて、
+        <lb n="jpg.001.b.028" facs="#jpg.001.b.028" />たゞもだえにもだえました。
+        <lb n="jpg.001.c.001" facs="#jpg.001.c.001" />然るに何といふ仕合者でありま
+        <lb n="jpg.001.c.002" facs="#jpg.001.c.002" />せうか。私は思ひがけなくも、佛
+        <lb n="jpg.001.c.003" facs="#jpg.001.c.003" />祖の御教にあうて、初めて、あな
+        <lb n="jpg.001.c.004" facs="#jpg.001.c.004" />たの王本願の思召をうけたまはり
+        <lb n="jpg.001.c.005" facs="#jpg.001.c.005" />ました。私はあなたの大御心と、
+        <lb n="jpg.001.c.006" facs="#jpg.001.c.006" />其によつて私のために、久遠の大
+        <lb n="jpg.001.c.007" facs="#jpg.001.c.007" />御誠をしぼつて、只今御つくし下
+        <lb n="jpg.001.c.008" facs="#jpg.001.c.008" />さるゝ御囘向の大御業とを知らせ
+        <lb n="jpg.001.c.009" facs="#jpg.001.c.009" />ていたゞきました。まことに「な
+        <lb n="jpg.001.c.010" facs="#jpg.001.c.010" />む、あみだぶつ」の大御名、是があ
+        <lb n="jpg.001.c.011" facs="#jpg.001.c.011" />なたの救の御乳であつて、この大
+        <lb n="jpg.001.c.012" facs="#jpg.001.c.012" />御誠一つをあたへて、あなたは、
+        <lb n="jpg.001.c.013" facs="#jpg.001.c.013" />この汚れた私の上に、その御掟の
+        <lb n="jpg.001.c.014" facs="#jpg.001.c.014" />衣をきせつゝ、その御光にをさめ
+        <lb n="jpg.001.c.015" facs="#jpg.001.c.015" />て、此上もなき尊いあなたの大御
+        <lb n="jpg.001.c.016" facs="#jpg.001.c.016" />位にすゝませて下さるのでありま
+        <lb n="jpg.001.c.017" facs="#jpg.001.c.017" />した。一たび之を承はつてみれば
+        <lb n="jpg.001.c.018" facs="#jpg.001.c.018" />今は何も申すことはありませぬ。
+        <lb n="jpg.001.c.019" facs="#jpg.001.c.019" />たゞ、あなたの仰せのまゝに、この
+        <lb n="jpg.001.c.020" facs="#jpg.001.c.020" />大御誡をうけつゝ、御掟を大切に
+        <lb n="jpg.001.c.021" facs="#jpg.001.c.021" />して、御光のなかに、日々の御奉
+        <lb n="jpg.001.c.022" facs="#jpg.001.c.022" />公をすゝめさせて頂きます。
+        <lb n="jpg.001.c.023" facs="#jpg.001.c.023" />私の業によつて成れる此世にを
+        <lb n="jpg.001.c.024" facs="#jpg.001.c.024" />る間は、私は私の苦をのがれるこ
+        <lb n="jpg.001.c.025" facs="#jpg.001.c.025" />とはできませぬ。けれども、あなた
+        <lb n="jpg.001.c.026" facs="#jpg.001.c.026" />の大御光が、上から私を被はせら
+        <lb n="jpg.001.c.027" facs="#jpg.001.c.027" />れます。あなたの大御名が近く私
+        <lb n="jpg.001.c.028" facs="#jpg.001.c.028" />にきこえます。さうしてあなたの
+        <lb n="jpg.001.c.029" facs="#jpg.001.c.029" />御淨土が、前に私をむかへて下さ
+        <lb n="jpg.001.d.001" facs="#jpg.001.d.001" />れます。私は何とぞ私の我儘な思
+        <lb n="jpg.001.d.002" facs="#jpg.001.d.002" />一に鞭を加へて勤めつゝ、他にも此
+        <lb n="jpg.001.d.003" facs="#jpg.001.d.003" />「御めぐみをつたへて、御本願の正
+        <lb n="jpg.001.d.004" facs="#jpg.001.d.004" />法のもとに、斯國斯世、すべて安
+        <lb n="jpg.001.d.005" facs="#jpg.001.d.005" />らかに同胞共に永への榮にむかふ
+        <lb n="jpg.001.d.006" facs="#jpg.001.d.006" />やうにと念ぜずにをられませぬ。
+        <lb n="jpg.001.d.007" facs="#jpg.001.d.007" />なむ、あみだぶつ。
+        <lb n="jpg.001.d.008" facs="#jpg.001.d.008" />愛の陶冶
+        <lb n="jpg.001.d.009" facs="#jpg.001.d.009" />私共の愛は、天から降つたので
+        <lb n="jpg.001.d.010" facs="#jpg.001.d.010" />ない。人から來た。佛のさづけた
+        <lb n="jpg.001.d.011" facs="#jpg.001.d.011" />まへるものではない。私自らの業
+        <lb n="jpg.001.d.012" facs="#jpg.001.d.012" />のわざである。
+        <lb n="jpg.001.d.013" facs="#jpg.001.d.013" />私共は此愛の價を買ひすぎては
+        <lb n="jpg.001.d.014" facs="#jpg.001.d.014" />ならぬ。こゝに濁がある。恐ろし
+        <lb n="jpg.001.d.015" facs="#jpg.001.d.015" />き獸性が其内にかくれてゐる。
+        <lb n="jpg.001.d.016" facs="#jpg.001.d.016" />是から美しき人情や藝術文學が産
+        <lb n="jpg.001.d.017" facs="#jpg.001.d.017" />まれたけれども、又之によつて如
+        <lb n="jpg.001.d.018" facs="#jpg.001.d.018" />何程の血が流されたか測ることが
+        <lb n="jpg.001.d.019" facs="#jpg.001.d.019" />できぬ。
+        <lb n="jpg.001.d.020" facs="#jpg.001.d.020" />油斷をしてはならぬ。私共の持
+        <lb n="jpg.001.d.021" facs="#jpg.001.d.021" />ちあはせの愛が、實は本統に尊い
+        <lb n="jpg.001.d.022" facs="#jpg.001.d.022" />ものでないために、態々與へたま
+        <lb n="jpg.001.d.023" facs="#jpg.001.d.023" />ふ如來の大悲を受けて、其照臨の
+        <lb n="jpg.001.d.024" facs="#jpg.001.d.024" />もとで、私共は是非とも、我が愛
+        <lb n="jpg.001.d.025" facs="#jpg.001.d.025" />を督して、之に動かされず、之を
+        <lb n="jpg.001.d.026" facs="#jpg.001.d.026" />鍛え、之を淨め、これを導かねば
+        <lb n="jpg.001.d.027" facs="#jpg.001.d.027" />ならぬ。私共の愛は、佛の恕した
+        <lb n="jpg.001.d.028" facs="#jpg.001.d.028" />ふものでなければならぬ。
+      <pb facs="#jpg.002" />
+        <lb n="jpg.002.e.001" facs="#jpg.002.e.001" />『大經』の本義(一)
+        <lb n="jpg.002.e.002" facs="#jpg.002.e.002" />多田鼎
+        <lb n="jpg.002.e.003" facs="#jpg.002.e.003" />それ眞實の教をあらはさば、すなはち
+        <lb n="jpg.002.e.004" facs="#jpg.002.e.004" />『大無量壽經』是なり。-『本典』
+        <lb n="jpg.002.e.005" facs="#jpg.002.e.005" />一、佛の眞實の來現
+        <lb n="jpg.002.e.006" facs="#jpg.002.e.006" />私共は先づ第一に自分を大切に
+        <lb n="jpg.002.e.007" facs="#jpg.002.e.007" />したい。
+        <lb n="jpg.002.e.008" facs="#jpg.002.e.008" />此世にあつて、私共の務めねば
+        <lb n="jpg.002.e.009" facs="#jpg.002.e.009" />ならぬことは、極めて多い。兒と
+        <lb n="jpg.002.e.010" facs="#jpg.002.e.010" />なつては、親に篤くつかへねばな
+        <lb n="jpg.002.e.011" facs="#jpg.002.e.011" />らぬ。親となつては兒を懇にそだ
+        <lb n="jpg.002.e.012" facs="#jpg.002.e.012" />てねばならぬ。民となつては君に
+        <lb n="jpg.002.e.013" facs="#jpg.002.e.013" />順ひ、主となつては下をいつくし
+        <lb n="jpg.002.e.014" facs="#jpg.002.e.014" />み、夫となつては妻を愛し、妻と
+        <lb n="jpg.002.e.015" facs="#jpg.002.e.015" />なつては夫をたすけ、兄弟朋友、
+        <lb n="jpg.002.e.016" facs="#jpg.002.e.016" />國家、社會、一羽の鷄にも、一頭
+        <lb n="jpg.002.e.017" facs="#jpg.002.e.017" />の豚にも、自分一人としての役目
+        <lb n="jpg.002.e.018" facs="#jpg.002.e.018" />を疎かにしてはならぬ。私共の果
+        <lb n="jpg.002.e.019" facs="#jpg.002.e.019" />たすべき義務には、殆ど量がない。
+        <lb n="jpg.002.e.020" facs="#jpg.002.e.020" />このなかに、先づ第一に大切にせ
+        <lb n="jpg.002.e.021" facs="#jpg.002.e.021" />ねばならぬのは、自分に對する盖
+        <lb n="jpg.002.e.022" facs="#jpg.002.e.022" />務である。即ち自分を重んずる
+        <lb n="jpg.002.e.023" facs="#jpg.002.e.023" />とである。數多の役目を全うせね
+        <lb n="jpg.002.e.024" facs="#jpg.002.e.024" />ばならぬ役者たる此自分、此大な
+        <lb n="jpg.002.e.025" facs="#jpg.002.e.025" />る天地の間に二つとない此自分、
+        <lb n="jpg.002.e.026" facs="#jpg.002.e.026" />此自分を毀しては新たに自分を目
+        <lb n="jpg.002.e.027" facs="#jpg.002.e.027" />つけることのできぬ此自分。此白
+        <lb n="jpg.002.e.028" facs="#jpg.002.e.028" />分を粗末にしてはならぬ。此自分
+        <lb n="jpg.002.f.001" facs="#jpg.002.f.001" />を虐めてはならぬ。此自分を毀し
+        <lb n="jpg.002.f.002" facs="#jpg.002.f.002" />てはならぬ。此自分をば、夢のや
+        <lb n="jpg.002.f.003" facs="#jpg.002.f.003" />うな樂だけで醉はせてはならぬ。
+        <lb n="jpg.002.f.004" facs="#jpg.002.f.004" />これを覺めさせ、これを引き立て
+        <lb n="jpg.002.f.005" facs="#jpg.002.f.005" />て、永久の榮光に生まれさせねば
+        <lb n="jpg.002.f.006" facs="#jpg.002.f.006" />ならぬ。
+        <lb n="jpg.002.f.007" facs="#jpg.002.f.007" />尼了然の話は、いつも私の心を
+        <lb n="jpg.002.f.008" facs="#jpg.002.f.008" />鞭つてくれる。此人は二百年前の
+        <lb n="jpg.002.f.009" facs="#jpg.002.f.009" />一都の豐かな生活をすてゝ江戶に入
+        <lb n="jpg.002.f.010" facs="#jpg.002.f.010" />り、初めに鐵牛禪師をたづね、次
+        <lb n="jpg.002.f.011" facs="#jpg.002.f.011" />に白翁禪師にまみえたが、何れも
+        <lb n="jpg.002.f.012" facs="#jpg.002.f.012" />了然の風容の美いために、其を弟
+        <lb n="jpg.002.f.013" facs="#jpg.002.f.013" /> 子とすることを許されなかつた。
+        <lb n="jpg.002.f.014" facs="#jpg.002.f.014" />そこで了然は民家に入つて鐵をや
+        <lb n="jpg.002.f.015" facs="#jpg.002.f.015" />き、其をもつて顏を爛らせて、再
+        <lb n="jpg.002.f.016" facs="#jpg.002.f.016" />び白翁禪師に參つた。禪師は其志
+        <lb n="jpg.002.f.017" facs="#jpg.002.f.017" />の篤いのを見て、初めて其門に入
+        <lb n="jpg.002.f.018" facs="#jpg.002.f.018" />ることをゆるされた。「いけるよに
+        <lb n="jpg.002.f.019" facs="#jpg.002.f.019" />すてゝたくみやうからまし、つひ
+        <lb n="jpg.002.f.020" facs="#jpg.002.f.020" />のたきゞとおもはざりせば」とは、
+        <lb n="jpg.002.f.021" facs="#jpg.002.f.021" />其折の思をのべた一首であつた。
+        <lb n="jpg.002.f.022" facs="#jpg.002.f.022" />一何といふ勇さであらうか。私共は
+        <lb n="jpg.002.f.023" facs="#jpg.002.f.023" />何とぞ了然のやうに、自分を愛し
+        <lb n="jpg.002.f.024" facs="#jpg.002.f.024" />たい。赤尾の道宗は、師の蓮如ト
+        <lb n="jpg.002.f.025" facs="#jpg.002.f.025" />人に別れてから、自分の生活の融
+        <lb n="jpg.002.f.026" facs="#jpg.002.f.026" />まむことを恐れて、自身を警める
+        <lb n="jpg.002.f.027" facs="#jpg.002.f.027" />ために、自ら廿一個條の『思立』を
+        <lb n="jpg.002.f.028" facs="#jpg.002.f.028" />かき、其なかに幾度も、我心、我
+        <lb n="jpg.002.f.029" facs="#jpg.002.f.029" />心よと自分を呼び上げては、怠ら
+        <lb n="jpg.002.g.001" facs="#jpg.002.g.001" />ず悟らずに、佛祖の大法に眞向上
+        <lb n="jpg.002.g.002" facs="#jpg.002.g.002" />進むやうにと諭してゐる。道に心
+        <lb n="jpg.002.g.003" facs="#jpg.002.g.003" />『をかける者、誰か此『思立』を讀ん
+        <lb n="jpg.002.g.004" facs="#jpg.002.g.004" />で、道宗の志に泣かずにゐられや
+        <lb n="jpg.002.g.005" facs="#jpg.002.g.005" />うか。此志が即ち菩提心である。
+        <lb n="jpg.002.g.006" facs="#jpg.002.g.006" />三千年間の歴史の空に、星のやう
+        <lb n="jpg.002.g.007" facs="#jpg.002.g.007" />に輝いてゐる數多の尊い先進は、
+        <lb n="jpg.002.g.008" facs="#jpg.002.g.008" />かやうに皆先づ自分を大切になさ
+        <lb n="jpg.002.g.009" facs="#jpg.002.g.009" />つた。 さうして久遠此方、 絕間な
+        <lb n="jpg.002.g.010" facs="#jpg.002.g.010" />き育みを注がせらるゝ阿彌陀如來
+        <lb n="jpg.002.g.011" facs="#jpg.002.g.011" />の大御光に導かれて、 聖道の門
+        <lb n="jpg.002.g.012" facs="#jpg.002.g.012" />から淨土の道へと歩みつゝ、竟に
+        <lb n="jpg.002.g.013" facs="#jpg.002.g.013" />は如來の御まことをうけ、永い間
+        <lb n="jpg.002.g.014" facs="#jpg.002.g.014" />の重荷を下して、至上の覺にのぼ
+        <lb n="jpg.002.g.015" facs="#jpg.002.g.015" />らせられた。私共も今から斯道に
+        <lb n="jpg.002.g.016" facs="#jpg.002.g.016" />踏み出さねばならぬ。さうして是
+        <lb n="jpg.002.g.017" facs="#jpg.002.g.017" />非共此の本願の眞實一つにあはせ
+        <lb n="jpg.002.g.018" facs="#jpg.002.g.018" />ていたゞかねばならぬ。
+        <lb n="jpg.002.g.019" facs="#jpg.002.g.019" />この本願の大御誠は、只今、何
+        <lb n="jpg.002.g.020" facs="#jpg.002.g.020" />處に現れて下さつてあるであらう
+        <lb n="jpg.002.g.021" facs="#jpg.002.g.021" />か。
+        <lb n="jpg.002.g.022" facs="#jpg.002.g.022" />固より我が本佛の御身は、遙か
+        <lb n="jpg.002.g.023" facs="#jpg.002.g.023" />なる大覺の御淨土に在ますけれど
+        <lb n="jpg.002.g.024" facs="#jpg.002.g.024" />も、其大御心は、廣く十方の世界
+        <lb n="jpg.002.g.025" facs="#jpg.002.g.025" />に及ばせられてあると私共は承は
+        <lb n="jpg.002.g.026" facs="#jpg.002.g.026" />つてゐる。 只今
+        <lb n="jpg.002.g.027" facs="#jpg.002.g.027" />何處に私共のために現はれて下さ
+        <lb n="jpg.002.g.028" facs="#jpg.002.g.028" />つてあるであらうか。若し京都六
+        <lb n="jpg.002.g.029" facs="#jpg.002.g.029" />條の大堂に在すならば、私共は常
+        <lb n="jpg.002.h.001" facs="#jpg.002.h.001" />一に茲に詣でねばならぬ。若し私共
+        <lb n="jpg.002.h.002" facs="#jpg.002.h.002" />「各自の佛壇にいますならば、私共
+        <lb n="jpg.002.h.003" facs="#jpg.002.h.003" />一は絶間なく茲に額かねばならぬ。
+        <lb n="jpg.002.h.004" facs="#jpg.002.h.004" />敬虔なる越中高岡の學者智勇は、
+        <lb n="jpg.002.h.005" facs="#jpg.002.h.005" />「毎年の報恩講を其寺にて營むに當
+        <lb n="jpg.002.h.006" facs="#jpg.002.h.006" />一つて、いつも、其初日の曉に寺を
+        <lb n="jpg.002.h.007" facs="#jpg.002.h.007" />一出で、西の方なる倶利迦羅の峠ま
+        <lb n="jpg.002.h.008" facs="#jpg.002.h.008" />で登つて、其から歸つては第一日
+        <lb n="jpg.002.h.009" facs="#jpg.002.h.009" />一の法要を初められた。それは御淨
+        <lb n="jpg.002.h.010" facs="#jpg.002.h.010" />土から影向したまふ祖聖を迎ふる
+        <lb n="jpg.002.h.011" facs="#jpg.002.h.011" />ためであつたと聞いてゐる。私共
+        <lb n="jpg.002.h.012" facs="#jpg.002.h.012" />は如來御自身の大御靈を、どこに
+        <lb n="jpg.002.h.013" facs="#jpg.002.h.013" />むかへたらばよいであらうか。聖
+        <lb n="jpg.002.h.014" facs="#jpg.002.h.014" />道の學者は教へてゐる「佛の大御
+        <lb n="jpg.002.h.015" facs="#jpg.002.h.015" />心は天地の間に溢れてゐる。雲の
+        <lb n="jpg.002.h.016" facs="#jpg.002.h.016" />二姿、星のきらめき、溪の音、花の
+        <lb n="jpg.002.h.017" facs="#jpg.002.h.017" />色、皆そこに如來の御まことが輝
+        <lb n="jpg.002.h.018" facs="#jpg.002.h.018" />いてゐる」と。又或る聖者は教へて
+        <lb n="jpg.002.h.019" facs="#jpg.002.h.019" />ゐる、「爾の內なる心を觀よ、 そこ
+        <lb n="jpg.002.h.020" facs="#jpg.002.h.020" />に佛は來らせられてある」と。私共
+        <lb n="jpg.002.h.021" facs="#jpg.002.h.021" />は之を否むものではない。この教
+        <lb n="jpg.002.h.022" facs="#jpg.002.h.022" />のなかに、尊い思召が籠つてゐる
+        <lb n="jpg.002.h.023" facs="#jpg.002.h.023" />ことであらうと思ふ。けれども斯
+        <lb n="jpg.002.h.024" facs="#jpg.002.h.024" />く思へば思ふほど、私共は自分の
+        <lb n="jpg.002.h.025" facs="#jpg.002.h.025" />愚かさに驚かずにゐられぬ。仰い
+        <lb n="jpg.002.h.026" facs="#jpg.002.h.026" />で天をながめても、俯いて地をし
+        <lb n="jpg.002.h.027" facs="#jpg.002.h.027" />らべても、 私共は何も確かなもの
+        <lb n="jpg.002.h.028" facs="#jpg.002.h.028" />を見とめることができぬ。飜つて
+        <lb n="jpg.002.h.029" facs="#jpg.002.h.029" />我が內を省るとき、只々自分の胸
+      <pb facs="#jpg.003" />
+        <lb n="jpg.003.a.001" facs="#jpg.003.a.001" />一の暗きに驚き、數へきれぬ妄念妄
+        <lb n="jpg.003.a.002" facs="#jpg.003.a.002" />、想が魔のやうに暴れまはるのにあ
+        <lb n="jpg.003.a.003" facs="#jpg.003.a.003" />きるゝより外はない。 時には至大
+        <lb n="jpg.003.a.004" facs="#jpg.003.a.004" />「なる者が外にあるとは思うても、
+        <lb n="jpg.003.a.005" facs="#jpg.003.a.005" />一其が何者であるかわからぬ。時に
+        <lb n="jpg.003.a.006" facs="#jpg.003.a.006" />は麗はしき者を内に見つけること
+        <lb n="jpg.003.a.007" facs="#jpg.003.a.007" />はあつても、宛で水にゑがいた畵
+        <lb n="jpg.003.a.008" facs="#jpg.003.a.008" />一にすぎぬ。私共は、我が外にでも
+        <lb n="jpg.003.a.009" facs="#jpg.003.a.009" />我が内にでも、明かに佛にあふこ
+        <lb n="jpg.003.a.010" facs="#jpg.003.a.010" />とができぬ。斯くまで愚な私共に
+        <lb n="jpg.003.a.011" facs="#jpg.003.a.011" />一殊に向はせたまふ阿彌陀如來の御
+        <lb n="jpg.003.a.012" facs="#jpg.003.a.012" />本願の眞實の現れたまふ處を示し
+        <lb n="jpg.003.a.013" facs="#jpg.003.a.013" />たまふのが、我が祖聖親鸞の第一
+        <lb n="jpg.003.a.014" facs="#jpg.003.a.014" />一の御仕事であらせられた。
+        <lb n="jpg.003.a.015" facs="#jpg.003.a.015" />私共は耳をそばだてねばならぬ
+        <lb n="jpg.003.a.016" facs="#jpg.003.a.016" />我が祖聖は高く呼ばせたまふ。聞
+        <lb n="jpg.003.a.017" facs="#jpg.003.a.017" />一け。「それ眞實の教をあらはさば、
+        <lb n="jpg.003.a.018" facs="#jpg.003.a.018" />即ち『大無量壽經』是なり」。『大無
+        <lb n="jpg.003.a.019" facs="#jpg.003.a.019" />「量壽經』、斯經一部が、即ち如來の
+        <lb n="jpg.003.a.020" facs="#jpg.003.a.020" />一眞實の來り現れたまふ處である。
+        <lb n="jpg.003.a.021" facs="#jpg.003.a.021" />一茲に眞實といふは、如來の大御誠
+        <lb n="jpg.003.a.022" facs="#jpg.003.a.022" />一其者を示したまふのである。私共
+        <lb n="jpg.003.a.023" facs="#jpg.003.a.023" />一人間の眞實ではない。斯眞實が明
+        <lb n="jpg.003.a.024" facs="#jpg.003.a.024" />かに圓かに、又私共に受け易い
+        <lb n="jpg.003.a.025" facs="#jpg.003.a.025" />やうに現はれたまふのは、高く天
+        <lb n="jpg.003.a.026" facs="#jpg.003.a.026" />一の上でなく、廣く地の上でなく、
+        <lb n="jpg.003.a.027" facs="#jpg.003.a.027" />一深く我心の奧でなく、さればとて
+        <lb n="jpg.003.a.028" facs="#jpg.003.a.028" />又遠い昔の歷史の表でなく、高く
+        <lb n="jpg.003.a.029" facs="#jpg.003.a.029" />一遠い佛の御位から降つて、深く我
+        <lb n="jpg.003.b.001" facs="#jpg.003.b.001" />心に入り、廣く此世に流れむため
+        <lb n="jpg.003.b.002" facs="#jpg.003.b.002" />一に、先づ低く近く、只今此處にを
+        <lb n="jpg.003.b.003" facs="#jpg.003.b.003" />る此私共に敎へられ聞かしめたま
+        <lb n="jpg.003.b.004" facs="#jpg.003.b.004" />「ふ斯『大經』の上である。如來は其
+        <lb n="jpg.003.b.005" facs="#jpg.003.b.005" />御光にも、其御力にも、其御姿の
+        <lb n="jpg.003.b.006" facs="#jpg.003.b.006" />面にも、常に其御眞實をあらはさ
+        <lb n="jpg.003.b.007" facs="#jpg.003.b.007" />せたまふけれども、 煩惱に蔽はれ
+        <lb n="jpg.003.b.008" facs="#jpg.003.b.008" />てゐる此愚かな兒のために、今は
+        <lb n="jpg.003.b.009" facs="#jpg.003.b.009" />其全眞實をば、其本願の第十七の
+        <lb n="jpg.003.b.010" facs="#jpg.003.b.010" />「御誓によつて、其本願の御教たる
+        <lb n="jpg.003.b.011" facs="#jpg.003.b.011" />『大經』の上に、太陽を見るよりも
+        <lb n="jpg.003.b.012" facs="#jpg.003.b.012" />一明らかに示させられた。若し如來
+        <lb n="jpg.003.b.013" facs="#jpg.003.b.013" />の眞實が、外に現れたまふならば
+        <lb n="jpg.003.b.014" facs="#jpg.003.b.014" />「私共は常に外をさがさねばならぬ
+        <lb n="jpg.003.b.015" facs="#jpg.003.b.015" />「若し内に潜みたまふものならば、
+        <lb n="jpg.003.b.016" facs="#jpg.003.b.016" />私共は絶えまなく内をながめねば
+        <lb n="jpg.003.b.017" facs="#jpg.003.b.017" />ならぬ。けれども今はさうではな
+        <lb n="jpg.003.b.018" facs="#jpg.003.b.018" />一かつた。佛は其御敎を以て私共の
+        <lb n="jpg.003.b.019" facs="#jpg.003.b.019" />外から内に其御心を示して下さる
+        <lb n="jpg.003.b.020" facs="#jpg.003.b.020" />『大經』の御教は、月をさす指にた
+        <lb n="jpg.003.b.021" facs="#jpg.003.b.021" />一とへてはならぬ。月の光であつた。
+        <lb n="jpg.003.b.022" facs="#jpg.003.b.022" />一佛が御自分を私共に開き私共にさ
+        <lb n="jpg.003.b.023" facs="#jpg.003.b.023" />づけたまふために、此仰せを聞か
+        <lb n="jpg.003.b.024" facs="#jpg.003.b.024" />せたまふのであつた。今は私共は
+        <lb n="jpg.003.b.025" facs="#jpg.003.b.025" />たゞ聞く一つであつた。
+        <lb n="jpg.003.b.026" facs="#jpg.003.b.026" />『大經』の宗敎は、研究に本づく宗
+        <lb n="jpg.003.b.027" facs="#jpg.003.b.027" />一教でなく、修行を先とする宗教で
+        <lb n="jpg.003.b.028" facs="#jpg.003.b.028" />「なく、又内觀や祈祷の宗教でもな
+        <lb n="jpg.003.b.029" facs="#jpg.003.b.029" />く、一に聽聞の宗教であつた。か
+        <lb n="jpg.003.c.001" facs="#jpg.003.c.001" />「やうに定まつてあることは、私共
+        <lb n="jpg.003.c.002" facs="#jpg.003.c.002" />の都合からではなく、愚かな私共
+        <lb n="jpg.003.c.003" facs="#jpg.003.c.003" />の都合を案じて下さつた大悲の親
+        <lb n="jpg.003.c.004" facs="#jpg.003.c.004" />一の思召からであつた。釋尊親しく
+        <lb n="jpg.003.c.005" facs="#jpg.003.c.005" />『其『涅槃經』において、思ふことも
+        <lb n="jpg.003.c.006" facs="#jpg.003.c.006" />修むることも、先づ聞くことに本
+        <lb n="jpg.003.c.007" facs="#jpg.003.c.007" />づかねばならぬことを示させられ
+        <lb n="jpg.003.c.008" facs="#jpg.003.c.008" />た。私共は我が思を措いて、先づ
+        <lb n="jpg.003.c.009" facs="#jpg.003.c.009" />『此『大經』の仰せを聞かねばならぬ
+        <lb n="jpg.003.c.010" facs="#jpg.003.c.010" />私共の御親は、默つて御いでにな
+        <lb n="jpg.003.c.011" facs="#jpg.003.c.011" />らぬ。現に今語らせられてある。
+        <lb n="jpg.003.c.012" facs="#jpg.003.c.012" />私共は先つ其語らせたまふ所を聞
+        <lb n="jpg.003.c.013" facs="#jpg.003.c.013" />かねばならぬ。(大正十二、八、九、正午)
+        <lb n="jpg.003.c.014" facs="#jpg.003.c.014" />かりすまゐ
+        <lb n="jpg.003.c.015" facs="#jpg.003.c.015" />佐々木義之
+        <lb n="jpg.003.c.016" facs="#jpg.003.c.016" />「未來の淨土を望むことは要らぬ
+        <lb n="jpg.003.c.017" facs="#jpg.003.c.017" />「俺は此世をもつと善くしたいのだ
+        <lb n="jpg.003.c.018" facs="#jpg.003.c.018" />こゝに愛の生活を營めば、此世が
+        <lb n="jpg.003.c.019" facs="#jpg.003.c.019" />「即ち淨土ではないか」、と或る友が
+        <lb n="jpg.003.c.020" facs="#jpg.003.c.020" />申しました。至極尤もであります。
+        <lb n="jpg.003.c.021" facs="#jpg.003.c.021" />此世をもつと住みよくしたい、も
+        <lb n="jpg.003.c.022" facs="#jpg.003.c.022" />つと完全にしたい、出來るなら此
+        <lb n="jpg.003.c.023" facs="#jpg.003.c.023" />一世を直ちに淨土であらせたい、と
+        <lb n="jpg.003.c.024" facs="#jpg.003.c.024" />「は何人も願はしい希望でありませ
+        <lb n="jpg.003.c.025" facs="#jpg.003.c.025" />う。私共は實際幸福な生活に居る
+        <lb n="jpg.003.c.026" facs="#jpg.003.c.026" />「時、よく「淨土のようだ」と申し
+        <lb n="jpg.003.c.027" facs="#jpg.003.c.027" />ます。若し「淨土」を、單に形容詞
+        <lb n="jpg.003.d.001" facs="#jpg.003.d.001" />一として使ふのなら、それで好いか
+        <lb n="jpg.003.d.002" facs="#jpg.003.d.002" />も知れませぬが、併しそれは餘り
+        <lb n="jpg.003.d.003" facs="#jpg.003.d.003" />に如來の語の濫用ではありますま
+        <lb n="jpg.003.d.004" facs="#jpg.003.d.004" />いか。死や病を(現に私も病人で
+        <lb n="jpg.003.d.005" facs="#jpg.003.d.005" />ありますが)除くことの出來ぬ此
+        <lb n="jpg.003.d.006" facs="#jpg.003.d.006" />世が、このまゝ淨土だと云ふこと
+        <lb n="jpg.003.d.007" facs="#jpg.003.d.007" />は、餘りに如來の御心勞を撥無し
+        <lb n="jpg.003.d.008" facs="#jpg.003.d.008" />「た言と云はねばなりませぬ。
+        <lb n="jpg.003.d.009" facs="#jpg.003.d.009" />茲に若し掃き清められた大通り
+        <lb n="jpg.003.d.010" facs="#jpg.003.d.010" />の眞中を、禮裝美々しく着飾つて、
+        <lb n="jpg.003.d.011" facs="#jpg.003.d.011" />歩調を正し、威儀を整へて肅々と
+        <lb n="jpg.003.d.012" facs="#jpg.003.d.012" />一歩を運ぶ偉丈夫を見たならば、人
+        <lb n="jpg.003.d.013" facs="#jpg.003.d.013" />々は先づ畏敬の念を以て、此人を
+        <lb n="jpg.003.d.014" facs="#jpg.003.d.014" />仰ぐでありませう。併し若し近寄
+        <lb n="jpg.003.d.015" facs="#jpg.003.d.015" />つて、その行先を尋ねた時、「俺は
+        <lb n="jpg.003.d.016" facs="#jpg.003.d.016" />「行先を知らぬ。只歩く丈けだ。」と
+        <lb n="jpg.003.d.017" facs="#jpg.003.d.017" />答へたなら什うでせう。人々はそ
+        <lb n="jpg.003.d.018" facs="#jpg.003.d.018" />の正氣か否かをさへ疑ひはしない
+        <lb n="jpg.003.d.019" facs="#jpg.003.d.019" />でせうか。
+        <lb n="jpg.003.d.020" facs="#jpg.003.d.020" />一處が實は私共が大ていは行先を
+        <lb n="jpg.003.d.021" facs="#jpg.003.d.021" />「知らずに歩いて居るのです。それ
+        <lb n="jpg.003.d.022" facs="#jpg.003.d.022" />ばかりではなく、此人の樣に行儀
+        <lb n="jpg.003.d.023" facs="#jpg.003.d.023" />正しくあらうともせずして、「この
+        <lb n="jpg.003.d.024" facs="#jpg.003.d.024" />「世にし樂しくあらば來生には虫に
+        <lb n="jpg.003.d.025" facs="#jpg.003.d.025" />「も鳥にも吾れはなりなむ」と詠つ
+        <lb n="jpg.003.d.026" facs="#jpg.003.d.026" />一た奈良朝時代の享樂者と同じく、
+        <lb n="jpg.003.d.027" facs="#jpg.003.d.027" />毎日醉つぱらつて暮して居るので
+        <lb n="jpg.003.d.028" facs="#jpg.003.d.028" />あります。
+        <lb n="jpg.003.d.029" facs="#jpg.003.d.029" />けれども若し今夜のうちに天地
+      <pb facs="#jpg.004" />
+        <lb n="jpg.004.e.001" facs="#jpg.004.e.001" />が壞れて「明日」が亡びて仕舞ふと
+        <lb n="jpg.004.e.002" facs="#jpg.004.e.002" />したらどうでせう。今夜安心して
+        <lb n="jpg.004.e.003" facs="#jpg.004.e.003" />寢につくことの出來るのは「明日」
+        <lb n="jpg.004.e.004" facs="#jpg.004.e.004" />を豫定して居るからでありませう
+        <lb n="jpg.004.e.005" facs="#jpg.004.e.005" />行先が分らなければ實際坐ても立
+        <lb n="jpg.004.e.006" facs="#jpg.004.e.006" />つても居られぬ筈であります。こ
+        <lb n="jpg.004.e.007" facs="#jpg.004.e.007" />ゝに氣のついた人は、人知れず苦
+        <lb n="jpg.004.e.008" facs="#jpg.004.e.008" />しみます。そのために祈つたり、
+        <lb n="jpg.004.e.009" facs="#jpg.004.e.009" />占つて見て貰つたり、それが當つ
+        <lb n="jpg.004.e.010" facs="#jpg.004.e.010" />たとか當らぬとか、さま〴〵な悲
+        <lb n="jpg.004.e.011" facs="#jpg.004.e.011" />一喜劇を演ずるに至りますが、是等
+        <lb n="jpg.004.e.012" facs="#jpg.004.e.012" />一はやゝ眼を醒まさうとする人々の
+        <lb n="jpg.004.e.013" facs="#jpg.004.e.013" />一要求でありますから、その誤は氣
+        <lb n="jpg.004.e.014" facs="#jpg.004.e.014" />の毒でありますが、その苦みは晒
+        <lb n="jpg.004.e.015" facs="#jpg.004.e.015" />ふべきではありませぬ。 たゞ私共
+        <lb n="jpg.004.e.016" facs="#jpg.004.e.016" />は自分の手製で未來を彼是と思議
+        <lb n="jpg.004.e.017" facs="#jpg.004.e.017" />することが、却つて迷を深める所
+        <lb n="jpg.004.e.018" facs="#jpg.004.e.018" />以であることを知つて、早く佛の
+        <lb n="jpg.004.e.019" facs="#jpg.004.e.019" />一眞實の語に聞かねばなりませぬ。
+        <lb n="jpg.004.e.020" facs="#jpg.004.e.020" />如來は實に大光明にてましま
+        <lb n="jpg.004.e.021" facs="#jpg.004.e.021" />す。そのみ光に依つて私は今私の
+        <lb n="jpg.004.e.022" facs="#jpg.004.e.022" />相を知らしめられるのであります
+        <lb n="jpg.004.e.023" facs="#jpg.004.e.023" />私は如何にして此處に居るかをも
+        <lb n="jpg.004.e.024" facs="#jpg.004.e.024" />知らなかつた。如來は「久遠の昔
+        <lb n="jpg.004.e.025" facs="#jpg.004.e.025" />より世々生々流轉の旅の子である
+        <lb n="jpg.004.e.026" facs="#jpg.004.e.026" />ぞ」と教へ給ふ。私は如何になり
+        <lb n="jpg.004.e.027" facs="#jpg.004.e.027" />行くかを知らなかつた。如來はこ
+        <lb n="jpg.004.e.028" facs="#jpg.004.e.028" />ゝに因果の理法を示して自ら私の
+        <lb n="jpg.004.e.029" facs="#jpg.004.e.029" />ための願行を修め、「之を受けよ」
+        <lb n="jpg.004.f.001" facs="#jpg.004.f.001" />と今成就のみ名をさづけ給ふので
+        <lb n="jpg.004.f.002" facs="#jpg.004.f.002" />あります。何時如何なる宿緣にあ
+        <lb n="jpg.004.f.003" facs="#jpg.004.f.003" />づかりしか、久遠刧來流轉の私
+        <lb n="jpg.004.f.004" facs="#jpg.004.f.004" />は、久遠刧來呼びかけ給ふみ親に
+        <lb n="jpg.004.f.005" facs="#jpg.004.f.005" />遇ひ難くして今遇ひ奉る。何と云
+        <lb n="jpg.004.f.006" facs="#jpg.004.f.006" />ふ大きな出來事でありませう。
+        <lb n="jpg.004.f.007" facs="#jpg.004.f.007" />若し私共が本當に孤兒であるな
+        <lb n="jpg.004.f.008" facs="#jpg.004.f.008" />らば、まことの親に遇ふべき譯も
+        <lb n="jpg.004.f.009" facs="#jpg.004.f.009" />「ありません。若し又私共が故郷
+        <lb n="jpg.004.f.010" facs="#jpg.004.f.010" />なきさすらひの子であるならば、
+        <lb n="jpg.004.f.011" facs="#jpg.004.f.011" />一親居ます里を慕ふ道理もありませ
+        <lb n="jpg.004.f.012" facs="#jpg.004.f.012" />一ぬ。然るに今如來は自ら來つて、
+        <lb n="jpg.004.f.013" facs="#jpg.004.f.013" />「汝こそ我が愛子ぞ」と名のり、「此
+        <lb n="jpg.004.f.014" facs="#jpg.004.f.014" />一處こそ汝のために建てし永久の住
+        <lb n="jpg.004.f.015" facs="#jpg.004.f.015" />「家ぞ」と淸淨眞實の淨土を示し給
+        <lb n="jpg.004.f.016" facs="#jpg.004.f.016" />ふ。私は今、今日只今まで生きて
+        <lb n="jpg.004.f.017" facs="#jpg.004.f.017" />あることを此上なく喜びます。若
+        <lb n="jpg.004.f.018" facs="#jpg.004.f.018" />し此の佛語を聞かずして死んだな
+        <lb n="jpg.004.f.019" facs="#jpg.004.f.019" />らば、又いづれの時にか親に遇ひ
+        <lb n="jpg.004.f.020" facs="#jpg.004.f.020" />まつることが出來ませうぞ。
+        <lb n="jpg.004.f.021" facs="#jpg.004.f.021" />此世は假りの住居であり、親の
+        <lb n="jpg.004.f.022" facs="#jpg.004.f.022" />一刹こそはまこと永遠に搖ぎなき實
+        <lb n="jpg.004.f.023" facs="#jpg.004.f.023" />の故郷と知らしめられます。萬水
+        <lb n="jpg.004.f.024" facs="#jpg.004.f.024" />すべて大海に入るが如く、流轉生
+        <lb n="jpg.004.f.025" facs="#jpg.004.f.025" />一死の我が生命も、此の度こそは誤
+        <lb n="jpg.004.f.026" facs="#jpg.004.f.026" />りなく迷の絆を絕たれるとは。永
+        <lb n="jpg.004.f.027" facs="#jpg.004.f.027" />「い旅路の出來事は、すべて此の最
+        <lb n="jpg.004.f.028" facs="#jpg.004.f.028" />後のための準備であつた。何と云
+        <lb n="jpg.004.f.029" facs="#jpg.004.f.029" />ふ驚くべき大きなからくりであり
+        <lb n="jpg.004.g.001" facs="#jpg.004.g.001" />ませう。
+        <lb n="jpg.004.g.002" facs="#jpg.004.g.002" />茲に私共の氣を付けねばならぬ
+        <lb n="jpg.004.g.003" facs="#jpg.004.g.003" />一事があります。「どうせ此世は駄目
+        <lb n="jpg.004.g.004" facs="#jpg.004.g.004" />だ。お淨土へ參らせて頂けるそう
+        <lb n="jpg.004.g.005" facs="#jpg.004.g.005" />だから、 もう此世のことはどうで
+        <lb n="jpg.004.g.006" facs="#jpg.004.g.006" />「もよい」と云ふ聲を、私は時々耳
+        <lb n="jpg.004.g.007" facs="#jpg.004.g.007" />に致します。併し此世が果してど
+        <lb n="jpg.004.g.008" facs="#jpg.004.g.008" />うでもよいものでありませうか。
+        <lb n="jpg.004.g.009" facs="#jpg.004.g.009" />又それで濟むものでありませうか
+        <lb n="jpg.004.g.010" facs="#jpg.004.g.010" />そして又かゝる心が眞に親のまご
+        <lb n="jpg.004.g.011" facs="#jpg.004.g.011" />ころを頂いた人の相と云へるもの
+        <lb n="jpg.004.g.012" facs="#jpg.004.g.012" />でありませうか。
+        <lb n="jpg.004.g.013" facs="#jpg.004.g.013" />祖聖も「藥あればとて毒を好む
+        <lb n="jpg.004.g.014" facs="#jpg.004.g.014" />べからず」。と誡められた通り、私
+        <lb n="jpg.004.g.015" facs="#jpg.004.g.015" />共は如來の愛に甘へ過すぎてはな
+        <lb n="jpg.004.g.016" facs="#jpg.004.g.016" />りませぬ。淨土は樂しむと聞いて
+        <lb n="jpg.004.g.017" facs="#jpg.004.g.017" />參らんと思ふ者は往生が出來ぬ、
+        <lb n="jpg.004.g.018" facs="#jpg.004.g.018" />一と蓮如上人も仰せられました。此
+        <lb n="jpg.004.g.019" facs="#jpg.004.g.019" />世のわづかの躓きを、運命の仕業
+        <lb n="jpg.004.g.020" facs="#jpg.004.g.020" />だなどと云つて、未來の享樂を勝
+        <lb n="jpg.004.g.021" facs="#jpg.004.g.021" />手に約束して、自ら命を縮めた人
+        <lb n="jpg.004.g.022" facs="#jpg.004.g.022" />人が昔から幾人あるでせう。その
+        <lb n="jpg.004.g.023" facs="#jpg.004.g.023" />多くは佛の語を正しく聞かずして
+        <lb n="jpg.004.g.024" facs="#jpg.004.g.024" />いゝ加減な想像から無智の迷を重
+        <lb n="jpg.004.g.025" facs="#jpg.004.g.025" />ねるもので、誠に氣の毒なことで
+        <lb n="jpg.004.g.026" facs="#jpg.004.g.026" />あります。
+        <lb n="jpg.004.g.027" facs="#jpg.004.g.027" />併しかゝる邪見こそは淨土の敎
+        <lb n="jpg.004.g.028" facs="#jpg.004.g.028" />を聞くものゝ最も陷り易い誤であ
+        <lb n="jpg.004.h.001" facs="#jpg.004.h.001" />一つて、私共の共々に深く反省せね
+        <lb n="jpg.004.h.002" facs="#jpg.004.h.002" />ばならぬ所でありませう。一言に
+        <lb n="jpg.004.h.003" facs="#jpg.004.h.003" />「云へば「借家人根性」であります。
+        <lb n="jpg.004.h.004" facs="#jpg.004.h.004" />私も現に借家人でありますが、
+        <lb n="jpg.004.h.005" facs="#jpg.004.h.005" />現に目下喧ましい借地借家問題や
+        <lb n="jpg.004.h.006" facs="#jpg.004.h.006" />小作問題の如きも、その原因の一
+        <lb n="jpg.004.h.007" facs="#jpg.004.h.007" />つは、この借家人根性に根ざして
+        <lb n="jpg.004.h.008" facs="#jpg.004.h.008" />居ると云つてよいでありませう。
+        <lb n="jpg.004.h.009" facs="#jpg.004.h.009" />私共は將來に生きて居るのでは
+        <lb n="jpg.004.h.010" facs="#jpg.004.h.010" />なくて、現在に生きて居ります。
+        <lb n="jpg.004.h.011" facs="#jpg.004.h.011" />假りの住居でもこゝは私共が現在
+        <lb n="jpg.004.h.012" facs="#jpg.004.h.012" />の生を營んで居るところでありま
+        <lb n="jpg.004.h.013" facs="#jpg.004.h.013" />す。將來は兎に角、現在は慥かに
+        <lb n="jpg.004.h.014" facs="#jpg.004.h.014" />此の借家に住んで居ります。そし
+        <lb n="jpg.004.h.015" facs="#jpg.004.h.015" />て此處が今の我が家であります。
+        <lb n="jpg.004.h.016" facs="#jpg.004.h.016" />して見れば出來る丈は此の借家を
+        <lb n="jpg.004.h.017" facs="#jpg.004.h.017" />きれいにし住みよくするのが、自
+        <lb n="jpg.004.h.018" facs="#jpg.004.h.018" />分を愛する所以ではありませんか
+        <lb n="jpg.004.h.019" facs="#jpg.004.h.019" />「親の心に感じ、自愛の念を覺ゆる
+        <lb n="jpg.004.h.020" facs="#jpg.004.h.020" />もの、 どうして自分の立てる所の
+        <lb n="jpg.004.h.021" facs="#jpg.004.h.021" />此世をどうでもよいなどと云ひ得
+        <lb n="jpg.004.h.022" facs="#jpg.004.h.022" />るものでありませう。
+        <lb n="jpg.004.h.023" facs="#jpg.004.h.023" />寔に此世は「かりずまゐ」ではあ
+        <lb n="jpg.004.h.024" facs="#jpg.004.h.024" />ります。併しそれは「まことのす
+        <lb n="jpg.004.h.025" facs="#jpg.004.h.025" />まゐ」の前の「かりずまゐ」であり
+        <lb n="jpg.004.h.026" facs="#jpg.004.h.026" />「ます。私共が入遠のみ親に養ひ育
+        <lb n="jpg.004.h.027" facs="#jpg.004.h.027" />てられる處、云はば如來が私に作
+        <lb n="jpg.004.h.028" facs="#jpg.004.h.028" />らきかけて下さる尊い道場であり
+        <lb n="jpg.004.h.029" facs="#jpg.004.h.029" />ます。されば此の世このまゝが淨
+      <pb facs="#jpg.005" />
+        <lb n="jpg.005.a.001" facs="#jpg.005.a.001" />土ではないが、如來の一聲に目ざ
+        <lb n="jpg.005.a.002" facs="#jpg.005.a.002" />むる時直ちに淨土の次の室となる
+        <lb n="jpg.005.a.003" facs="#jpg.005.a.003" />のであります。今、此の世に生き
+        <lb n="jpg.005.a.004" facs="#jpg.005.a.004" />こゝに親のみ名に遇ふ。どうして
+        <lb n="jpg.005.a.005" facs="#jpg.005.a.005" />此の世をおろそかに出來ませうぞ
+        <lb n="jpg.005.a.006" facs="#jpg.005.a.006" />「よろづのこと、みなもて、そら
+        <lb n="jpg.005.a.007" facs="#jpg.005.a.007" />ごと、たはごと、まことあること
+        <lb n="jpg.005.a.008" facs="#jpg.005.a.008" />なき」を知り徹して而も雄々しく、
+        <lb n="jpg.005.a.009" facs="#jpg.005.a.009" />一最後まで大地を踏んで立たせ給う
+        <lb n="jpg.005.a.010" facs="#jpg.005.a.010" />た祖聖九十年の生涯が、たゞ念佛
+        <lb n="jpg.005.a.011" facs="#jpg.005.a.011" />のみぞまことにておはします」と
+        <lb n="jpg.005.a.012" facs="#jpg.005.a.012" />如來のみ名一つに根ざしてあつた
+        <lb n="jpg.005.a.013" facs="#jpg.005.a.013" />ことを思はねばなりませぬ。而し
+        <lb n="jpg.005.a.014" facs="#jpg.005.a.014" />て又祖聖の崇敬せられた聖德太子
+        <lb n="jpg.005.a.015" facs="#jpg.005.a.015" />が一生の間、國家社會のため偉大
+        <lb n="jpg.005.a.016" facs="#jpg.005.a.016" />なる功業をお立て下されたに拘は
+        <lb n="jpg.005.a.017" facs="#jpg.005.a.017" />らず、その根本信念は「世間虚假
+        <lb n="jpg.005.a.018" facs="#jpg.005.a.018" />「唯佛是眞」に在つた處に深い啓示
+        <lb n="jpg.005.a.019" facs="#jpg.005.a.019" />を見ねばなりませぬ。即ち太子の
+        <lb n="jpg.005.a.020" facs="#jpg.005.a.020" />一偉績、祖聖の勸化は、小さな人間
+        <lb n="jpg.005.a.021" facs="#jpg.005.a.021" />の持ち前の心の引き伸ばしではな
+        <lb n="jpg.005.a.022" facs="#jpg.005.a.022" />くて、彼土から此處へ貫き通す如
+        <lb n="jpg.005.a.023" facs="#jpg.005.a.023" />一來の願力のはたらきであつたこと
+        <lb n="jpg.005.a.024" facs="#jpg.005.a.024" />を仰がねばなりませぬ。
+        <lb n="jpg.005.a.025" facs="#jpg.005.a.025" />11
+        <lb n="jpg.005.a.026" facs="#jpg.005.a.026" />淨土は要らぬ、この世を淨土と
+        <lb n="jpg.005.a.027" facs="#jpg.005.a.027" />一思ふ、と云ふことは、實はそれ自
+        <lb n="jpg.005.a.028" facs="#jpg.005.a.028" />身意味をなさぬことであります。
+        <lb n="jpg.005.a.029" facs="#jpg.005.a.029" />一理想なくして而も理想を實現する
+        <lb n="jpg.005.b.001" facs="#jpg.005.b.001" />と云ふことは思も及ばぬことであ
+        <lb n="jpg.005.b.002" facs="#jpg.005.b.002" />ります。さればとて又、淨土があ
+        <lb n="jpg.005.b.003" facs="#jpg.005.b.003" />るから此世はどうでもよいと云ふ
+        <lb n="jpg.005.b.004" facs="#jpg.005.b.004" />のも、餘りに自らを思はざるもの
+        <lb n="jpg.005.b.005" facs="#jpg.005.b.005" />であります。現實を知らざる理想
+        <lb n="jpg.005.b.006" facs="#jpg.005.b.006" />は一の夢想に過ぎませぬ。私共は
+        <lb n="jpg.005.b.007" facs="#jpg.005.b.007" />どこまでも淨土の光を仰ぎ、この
+        <lb n="jpg.005.b.008" facs="#jpg.005.b.008" />光を身に受けつゝ、此の世を莊嚴
+        <lb n="jpg.005.b.009" facs="#jpg.005.b.009" />したいものであります。
+        <lb n="jpg.005.b.010" facs="#jpg.005.b.010" />私共は弱い、轉び易く躓き易き
+        <lb n="jpg.005.b.011" facs="#jpg.005.b.011" />ものであります。私の持ち前の眼
+        <lb n="jpg.005.b.012" facs="#jpg.005.b.012" />の屆く世の何と狹きことよ。然し
+        <lb n="jpg.005.b.013" facs="#jpg.005.b.013" />如來の明智を賜はるところ、三世
+        <lb n="jpg.005.b.014" facs="#jpg.005.b.014" />十方に貫く「なむ、あみだぶつ」の
+        <lb n="jpg.005.b.015" facs="#jpg.005.b.015" />世界の如何に廣きことよ。トルス
+        <lb n="jpg.005.b.016" facs="#jpg.005.b.016" />トイは晩年になつて「途中で泥溝
+        <lb n="jpg.005.b.017" facs="#jpg.005.b.017" />へ落ちたと云つて笑はないでくれ
+        <lb n="jpg.005.b.018" facs="#jpg.005.b.018" />終に歸るべき家丈けは忘れないと
+        <lb n="jpg.005.b.019" facs="#jpg.005.b.019" />「云ふことを認めてくれ」と、或人へ
+        <lb n="jpg.005.b.020" facs="#jpg.005.b.020" />一書き送つたと云ふことですが(氏)
+        <lb n="jpg.005.b.021" facs="#jpg.005.b.021" />の歸るべき家と云つた内容は異ふ
+        <lb n="jpg.005.b.022" facs="#jpg.005.b.022" />一が)味ふべき言葉ではありません
+        <lb n="jpg.005.b.023" facs="#jpg.005.b.023" />か。私共は終に歸るべき家を忘れ
+        <lb n="jpg.005.b.024" facs="#jpg.005.b.024" />てはなりませぬ。そして家を忘れ
+        <lb n="jpg.005.b.025" facs="#jpg.005.b.025" />「ぬことに依つて、愈々今日一日の
+        <lb n="jpg.005.b.026" facs="#jpg.005.b.026" />「此處の生活に意を注けさせて頂き
+        <lb n="jpg.005.b.027" facs="#jpg.005.b.027" />ませう。(
+        <lb n="jpg.005.b.028" facs="#jpg.005.b.028" />ヘノ
+        <lb n="jpg.005.b.029" facs="#jpg.005.b.029" />大正一二・八・一四・
+        <lb n="jpg.005.b.030" facs="#jpg.005.b.030" />攝津・郡家にて
+        <lb n="jpg.005.b.031" facs="#jpg.005.b.031" />({
+        <lb n="jpg.005.c.001" facs="#jpg.005.c.001" />病に臥して
+        <lb n="jpg.005.c.002" facs="#jpg.005.c.002" />よしゆき
+        <lb n="jpg.005.c.003" facs="#jpg.005.c.003" />11
+        <lb n="jpg.005.c.004" facs="#jpg.005.c.004" />01
+        <lb n="jpg.005.c.005" facs="#jpg.005.c.005" />泣かんにも涙なかりき我がむねの影くろ
+        <lb n="jpg.005.c.006" facs="#jpg.005.c.006" />ぐろとうつりいでし時
+        <lb n="jpg.005.c.007" facs="#jpg.005.c.007" />土用に入りてにはかにあつし三日目の夕
+        <lb n="jpg.005.c.008" facs="#jpg.005.c.008" />方不意に血をはきにけり
+        <lb n="jpg.005.c.009" facs="#jpg.005.c.009" />このからだすて離れよかも御ほとけの光
+        <lb n="jpg.005.c.010" facs="#jpg.005.c.010" />のくにへゆきむまれかも
+        <lb n="jpg.005.c.011" facs="#jpg.005.c.011" />うまゐせぬ枕にちかくごゐさぎのするど
+        <lb n="jpg.005.c.012" facs="#jpg.005.c.012" />くなきすぎてゆきにけり
+        <lb n="jpg.005.c.013" facs="#jpg.005.c.013" />ごゐさぎの音もきこえずなりにけり血を
+        <lb n="jpg.005.c.014" facs="#jpg.005.c.014" />はきし夜の靜かなるかな
+        <lb n="jpg.005.c.015" facs="#jpg.005.c.015" />みひらけば妻はまだいねでかたはらに息
+        <lb n="jpg.005.c.016" facs="#jpg.005.c.016" />つくわれを見守りてをり
+        <lb n="jpg.005.c.017" facs="#jpg.005.c.017" />夜いきれのあつきがなかにおもふかなわ
+        <lb n="jpg.005.c.018" facs="#jpg.005.c.018" />れみづからのおもき業因
+        <lb n="jpg.005.c.019" facs="#jpg.005.c.019" />我が手くびしかとゝらへて此妻はこゑに
+        <lb n="jpg.005.c.020" facs="#jpg.005.c.020" />いだして御なとなへをり
+        <lb n="jpg.005.c.021" facs="#jpg.005.c.021" />若不生者のちかひかしこし妻と我と眞夜
+        <lb n="jpg.005.c.022" facs="#jpg.005.c.022" />のしゞまに御名を讃へつ
+        <lb n="jpg.005.c.023" facs="#jpg.005.c.023" />しらじらと夜はあけにけりうまゐせぬ一
+        <lb n="jpg.005.c.024" facs="#jpg.005.c.024" />夜のあとの此あかりはも(去年の夏)
+        <lb n="jpg.005.c.025" facs="#jpg.005.c.025" />四一
+        <lb n="jpg.005.c.026" facs="#jpg.005.c.026" />まくらべに波の音きゝひもすがら仰むき
+        <lb n="jpg.005.c.027" facs="#jpg.005.c.027" />にねて今日も身ぢろがず
+        <lb n="jpg.005.c.028" facs="#jpg.005.c.028" />われ死すもやまひいゆるも彌陀ぶつの大
+        <lb n="jpg.005.c.029" facs="#jpg.005.c.029" />願業力命のまにまに
+        <lb n="jpg.005.c.030" facs="#jpg.005.c.030" />いさゝかの傷心やめよ彌陀ぶつの大きか
+        <lb n="jpg.005.c.031" facs="#jpg.005.c.031" />なしみわがためにこそ
+        <lb n="jpg.005.c.032" facs="#jpg.005.c.032" />11
+        <lb n="jpg.005.c.033" facs="#jpg.005.c.033" />おそろしきゆめに驚きなきぬれてめざめ
+        <lb n="jpg.005.c.034" facs="#jpg.005.c.034" />し夜半も御名をとなふる
+        <lb n="jpg.005.d.001" facs="#jpg.005.d.001" />海外にてあへる
+        <lb n="jpg.005.d.002" facs="#jpg.005.d.002" />三婦人
+        <lb n="jpg.005.d.003" facs="#jpg.005.d.003" />佐々木月樵
+        <lb n="jpg.005.d.004" facs="#jpg.005.d.004" />一昨年の夏、私が歐米視察の途
+        <lb n="jpg.005.d.005" facs="#jpg.005.d.005" />に旅だつた時、或友が私に向つて
+        <lb n="jpg.005.d.006" facs="#jpg.005.d.006" />「有りがたい人にあうて、有り難い
+        <lb n="jpg.005.d.007" facs="#jpg.005.d.007" />「話を聞いてきてくれ」と申した。
+        <lb n="jpg.005.d.008" facs="#jpg.005.d.008" />其後、私は一個年の間、歐洲から
+        <lb n="jpg.005.d.009" facs="#jpg.005.d.009" />米國に巡つて、色々な立派な人々
+        <lb n="jpg.005.d.010" facs="#jpg.005.d.010" />を見たが、只今私は其中の三人の
+        <lb n="jpg.005.d.011" facs="#jpg.005.d.011" />女性について語りたい。
+        <lb n="jpg.005.d.012" facs="#jpg.005.d.012" />私は米國を訪うた時、紐育にい
+        <lb n="jpg.005.d.013" facs="#jpg.005.d.013" />つて、其東部の改善に力をつくし
+        <lb n="jpg.005.d.014" facs="#jpg.005.d.014" />てゐられるグリーンニツチ・ハウ
+        <lb n="jpg.005.d.015" facs="#jpg.005.d.015" />スのシンコンウツチ夫人を見た。
+        <lb n="jpg.005.d.016" facs="#jpg.005.d.016" />「紐育の東部といへば、曾ては放逸
+        <lb n="jpg.005.d.017" facs="#jpg.005.d.017" />不良の徒の集まつてゐた處であつ
+        <lb n="jpg.005.d.018" facs="#jpg.005.d.018" />て、其風儀が極めて善くなかつた
+        <lb n="jpg.005.d.019" facs="#jpg.005.d.019" />「夫人は之をなげいて、何とぞして
+        <lb n="jpg.005.d.020" facs="#jpg.005.d.020" />彼等に潔かな善い生活をさづけた
+        <lb n="jpg.005.d.021" facs="#jpg.005.d.021" />いと思立ち、多年の間、一方なら
+        <lb n="jpg.005.d.022" facs="#jpg.005.d.022" />ぬ骨折をした結果、今は着々其効
+        <lb n="jpg.005.d.023" facs="#jpg.005.d.023" />があらはれてきた。 私が其家を尋
+        <lb n="jpg.005.d.024" facs="#jpg.005.d.024" />ねた時、歌の聲も聞こえてゐた。
+        <lb n="jpg.005.d.025" facs="#jpg.005.d.025" />二品善く裝うた少女達が嬉しさうに
+        <lb n="jpg.005.d.026" facs="#jpg.005.d.026" />戯れてゐた。聞けば皆其附近の者
+        <lb n="jpg.005.d.027" facs="#jpg.005.d.027" />であるとのことであつた。
+        <lb n="jpg.005.d.028" facs="#jpg.005.d.028" />シカゴでは私はデヰス夫人の事
+      <pb facs="#jpg.006" />
+        <lb n="jpg.006.e.001" facs="#jpg.006.e.001" />業を見た。シカゴは、言ふまでも
+        <lb n="jpg.006.e.002" facs="#jpg.006.e.002" />なく、米國において工業の最も盛
+        <lb n="jpg.006.e.003" facs="#jpg.006.e.003" />な大都會である。其ために兒童の
+        <lb n="jpg.006.e.004" facs="#jpg.006.e.004" />健康の教養について行届かぬ點が
+        <lb n="jpg.006.e.005" facs="#jpg.006.e.005" />多かつた。デヰス夫人は、所謂兒
+        <lb n="jpg.006.e.006" facs="#jpg.006.e.006" />童相談の機關を設けて、詳かに兒
+        <lb n="jpg.006.e.007" facs="#jpg.006.e.007" />童の健康を調べ、其に應ずる注意
+        <lb n="jpg.006.e.008" facs="#jpg.006.e.008" />や療養や又其將來の教育の方針に
+        <lb n="jpg.006.e.009" facs="#jpg.006.e.009" />ついて、懇に示してやるやうにし
+        <lb n="jpg.006.e.010" facs="#jpg.006.e.010" />た。今は日本においても、處々に
+        <lb n="jpg.006.e.011" facs="#jpg.006.e.011" />)之が出來てくるやうであるが、デ
+        <lb n="jpg.006.e.012" facs="#jpg.006.e.012" />ヰス夫人の熱心な盡力は、私共の
+        <lb n="jpg.006.e.013" facs="#jpg.006.e.013" />是非とも學ばねばならぬ所である
+        <lb n="jpg.006.e.014" facs="#jpg.006.e.014" />右の二婦人の外に、私は歐洲を
+        <lb n="jpg.006.e.015" facs="#jpg.006.e.015" />めぐつて、伊太利のナポリで、チ
+        <lb n="jpg.006.e.016" facs="#jpg.006.e.016" />ベタ夫人に會うた。彼の大空に狂
+        <lb n="jpg.006.e.017" facs="#jpg.006.e.017" />一ひ上るヴエスヴイアス火山の煙や
+        <lb n="jpg.006.e.018" facs="#jpg.006.e.018" />遠い古の榮華の夢を語るポンペイ
+        <lb n="jpg.006.e.019" facs="#jpg.006.e.019" />の舊都の發掘など、皆私の旅の
+        <lb n="jpg.006.e.020" facs="#jpg.006.e.020" />一胸を波立たせたが、中にもチベタ
+        <lb n="jpg.006.e.021" facs="#jpg.006.e.021" />一夫人は、私に容易に打消すごとの
+        <lb n="jpg.006.e.022" facs="#jpg.006.e.022" />できぬ感銘をあたへた。伊太利は
+        <lb n="jpg.006.e.023" facs="#jpg.006.e.023" />一誰も知る如く、乞食の多い國であ
+        <lb n="jpg.006.e.024" facs="#jpg.006.e.024" />一る。又極めて棄兒の多い處である。
+        <lb n="jpg.006.e.025" facs="#jpg.006.e.025" />其ため耶蘇舊敎の尼僧は、處々で
+        <lb n="jpg.006.e.026" facs="#jpg.006.e.026" />一其世話をしてゐるが、夫人も其夫
+        <lb n="jpg.006.e.027" facs="#jpg.006.e.027" />に別れた後、些かにても此哀れな
+        <lb n="jpg.006.e.028" facs="#jpg.006.e.028" />幼兒の母となりたいと思うて、政
+        <lb n="jpg.006.e.029" facs="#jpg.006.e.029" />府と話合の上、一つの廢艦を貰受
+        <lb n="jpg.006.f.001" facs="#jpg.006.f.001" />け、之を港に浮かべておいて、陸
+        <lb n="jpg.006.f.002" facs="#jpg.006.f.002" />にて棄兒を見出す也、直に之を艦
+        <lb n="jpg.006.f.003" facs="#jpg.006.f.003" />中につれてきて、 長
+        <lb n="jpg.006.f.004" facs="#jpg.006.f.004" />じてからは、漁業や色々其兒等に
+        <lb n="jpg.006.f.005" facs="#jpg.006.f.005" />適うた仕事を敎へて、 其得た金錢
+        <lb n="jpg.006.f.006" facs="#jpg.006.f.006" />は悉く其兒の所得として預つてお
+        <lb n="jpg.006.f.007" facs="#jpg.006.f.007" />く。かくて終には獨立の生計の立
+        <lb n="jpg.006.f.008" facs="#jpg.006.f.008" />てらるゝやうに計つてやることゝ
+        <lb n="jpg.006.f.009" facs="#jpg.006.f.009" />した。私はチベタ夫人にあつて、
+        <lb n="jpg.006.f.010" facs="#jpg.006.f.010" />「永い間、かやうな不容易の仕事に
+        <lb n="jpg.006.f.011" facs="#jpg.006.f.011" />かゝりはてながら、今日まで少し
+        <lb n="jpg.006.f.012" facs="#jpg.006.f.012" />も不滿や怠屈や愚痴の起つたこと
+        <lb n="jpg.006.f.013" facs="#jpg.006.f.013" />はありませぬか」と問うた。其時、
+        <lb n="jpg.006.f.014" facs="#jpg.006.f.014" />夫人の答は次のやうであつた。
+        <lb n="jpg.006.f.015" facs="#jpg.006.f.015" />「善く聞いて下さつた。私は初めの間は、
+        <lb n="jpg.006.f.016" facs="#jpg.006.f.016" />幾度となく其愚痴や不滿を催しました。こ
+        <lb n="jpg.006.f.017" facs="#jpg.006.f.017" />んな詰らぬ事は、いつそ、やめてしまはう
+        <lb n="jpg.006.f.018" facs="#jpg.006.f.018" />かとも思ひました。處が、只今では其樣な
+        <lb n="jpg.006.f.019" facs="#jpg.006.f.019" />思は、少しも湧きませぬ。それには譯があ
+        <lb n="jpg.006.f.020" facs="#jpg.006.f.020" />ります。
+        <lb n="jpg.006.f.021" facs="#jpg.006.f.021" />或時、世話をしてゐる一人の少年が、陸
+        <lb n="jpg.006.f.022" facs="#jpg.006.f.022" />上から軍艦へ歸つて來て、突然、私に申し
+        <lb n="jpg.006.f.023" facs="#jpg.006.f.023" />ました、「御母さま。あなたが預かつて下さ
+        <lb n="jpg.006.f.024" facs="#jpg.006.f.024" />つてあるお金を、皆私に下さい。」私は驚き
+        <lb n="jpg.006.f.025" facs="#jpg.006.f.025" />まして、「なぜ、あなたはそんなことを言ふ
+        <lb n="jpg.006.f.026" facs="#jpg.006.f.026" />の。あなたには、まだ獨で立つて行くだけ
+        <lb n="jpg.006.f.027" facs="#jpg.006.f.027" />の力がありませぬ、されば猶暫く、私が預
+        <lb n="jpg.006.f.028" facs="#jpg.006.f.028" />つてをらねばなりませぬ」と申しました。
+        <lb n="jpg.006.f.029" facs="#jpg.006.f.029" />すると其兒が申しますには、「御母さま。私
+        <lb n="jpg.006.f.030" facs="#jpg.006.f.030" />は無暗に斯樣な事を申すのではありませぬ
+        <lb n="jpg.006.f.031" facs="#jpg.006.f.031" />私は陸に上つて、ふと、私には實のおかあ
+        <lb n="jpg.006.f.032" facs="#jpg.006.f.032" />さまのあることを聞きました。處が、何と
+        <lb n="jpg.006.g.001" facs="#jpg.006.g.001" />いふ悲い事でありませう。 其おかあさまは
+        <lb n="jpg.006.g.002" facs="#jpg.006.g.002" />多分、糊口のためからであらうと思ひます
+        <lb n="jpg.006.g.003" facs="#jpg.006.g.003" />が、只今、此町の停車場の附近にゐて、常
+        <lb n="jpg.006.g.004" facs="#jpg.006.g.004" />並でない醜い商賣をしてゐるとの事であり
+        <lb n="jpg.006.g.005" facs="#jpg.006.g.005" />ます。私は之を聞いて、ぢつとしてはゐら
+        <lb n="jpg.006.g.006" facs="#jpg.006.g.006" />れませぬ。今から其おかあさまを尋ねて、
+        <lb n="jpg.006.g.007" facs="#jpg.006.g.007" />私のお金を皆差上げて、是非共、常並の生
+        <lb n="jpg.006.g.008" facs="#jpg.006.g.008" />活にかへつて下さるやうにと御願をする積
+        <lb n="jpg.006.g.009" facs="#jpg.006.g.009" />でありますから、御母さま、どうぞ御承知
+        <lb n="jpg.006.g.010" facs="#jpg.006.g.010" />下さい。」
+        <lb n="jpg.006.g.011" facs="#jpg.006.g.011" />私は之を聞いて、尊さ忝さに胸がせまり
+        <lb n="jpg.006.g.012" facs="#jpg.006.g.012" />ました。「善く其までに優い孝養の心を起し
+        <lb n="jpg.006.g.013" facs="#jpg.006.g.013" />てくれた。私が斯仕事を初めたのも、皆に
+        <lb n="jpg.006.g.014" facs="#jpg.006.g.014" />其心をもつて貰ひたいより外はない。どう
+        <lb n="jpg.006.g.015" facs="#jpg.006.g.015" />ぞ善く其おかあさまを慰め、 おかあさまを
+        <lb n="jpg.006.g.016" facs="#jpg.006.g.016" />正しい道に導いてあげて下さい」と申して
+        <lb n="jpg.006.g.017" facs="#jpg.006.g.017" />別かれました。路傍に捨てられた可憐の幼
+        <lb n="jpg.006.g.018" facs="#jpg.006.g.018" />兒のなかに、一片でも斯樣な尊い花がさく
+        <lb n="jpg.006.g.019" facs="#jpg.006.g.019" />のかと思へば、たゞ不平や怠屈や愚痴がな
+        <lb n="jpg.006.g.020" facs="#jpg.006.g.020" />くなるのみではなく、今は歡喜と感謝との
+        <lb n="jpg.006.g.021" facs="#jpg.006.g.021" />外はありませぬ。」
+        <lb n="jpg.006.g.022" facs="#jpg.006.g.022" />私は之を聞いてチベタ夫人に申
+        <lb n="jpg.006.g.023" facs="#jpg.006.g.023" />した「私は此御國に來て、處々に
+        <lb n="jpg.006.g.024" facs="#jpg.006.g.024" />慈愛の溢るゝ聖母の像を見ました
+        <lb n="jpg.006.g.025" facs="#jpg.006.g.025" />然るに今日思ひがけなく、あなた
+        <lb n="jpg.006.g.026" facs="#jpg.006.g.026" />一を訪うて、あなたの上に、聖母の
+        <lb n="jpg.006.g.027" facs="#jpg.006.g.027" />「活ける姿を見ることのできたこと
+        <lb n="jpg.006.g.028" facs="#jpg.006.g.028" />を喜ばずにはゐられませぬ。」夫人
+        <lb n="jpg.006.g.029" facs="#jpg.006.g.029" />も大層喜んで、此語を受けてくれ
+        <lb n="jpg.006.g.030" facs="#jpg.006.g.030" />一られた事であつた。(大正十二、八、一
+        <lb n="jpg.006.g.031" facs="#jpg.006.g.031" />五、傳燈會にての講話の一節)
+        <lb n="jpg.006.h.001" facs="#jpg.006.h.001" />花束
+        <lb n="jpg.006.h.002" facs="#jpg.006.h.002" />多田鼎
+        <lb n="jpg.006.h.003" facs="#jpg.006.h.003" />若し念佛する者は、當に知るべし、此人
+        <lb n="jpg.006.h.004" facs="#jpg.006.h.004" />は、これ人中の分陀利華なり。-『觀經』
+        <lb n="jpg.006.h.005" facs="#jpg.006.h.005" />單位
+        <lb n="jpg.006.h.006" facs="#jpg.006.h.006" />小田七五三吉、此人は今は此世
+        <lb n="jpg.006.h.007" facs="#jpg.006.h.007" />にをらぬ。けれども私の友人とし
+        <lb n="jpg.006.h.008" facs="#jpg.006.h.008" />て、いつまでも、この善き人をか
+        <lb n="jpg.006.h.009" facs="#jpg.006.h.009" />ぞへることのできることは、私に
+        <lb n="jpg.006.h.010" facs="#jpg.006.h.010" />とつての誇である。
+        <lb n="jpg.006.h.011" facs="#jpg.006.h.011" />彼の七十五年の一生は、まこと
+        <lb n="jpg.006.h.012" facs="#jpg.006.h.012" />に涙と汗との旅であつた。若いと
+        <lb n="jpg.006.h.013" facs="#jpg.006.h.013" />きに北海道にわたつて、北見あた
+        <lb n="jpg.006.h.014" facs="#jpg.006.h.014" />一りにさすらつて、二十年近くの月
+        <lb n="jpg.006.h.015" facs="#jpg.006.h.015" />日を苦しむだ。故鄕の三谷にかへ
+        <lb n="jpg.006.h.016" facs="#jpg.006.h.016" />つてから、妻に先だゝれた彼は、
+        <lb n="jpg.006.h.017" facs="#jpg.006.h.017" />「實の子供にも離れて、甥の家に住
+        <lb n="jpg.006.h.018" facs="#jpg.006.h.018" />み、其一家の溫かな情のなかに其
+        <lb n="jpg.006.h.019" facs="#jpg.006.h.019" />晩年を送つたが、彼は決して其情
+        <lb n="jpg.006.h.020" facs="#jpg.006.h.020" />に甘へる人ではなかつた。甥の店
+        <lb n="jpg.006.h.021" facs="#jpg.006.h.021" />の手傳をしながら、其田畑の世話
+        <lb n="jpg.006.h.022" facs="#jpg.006.h.022" />をも自分の受持として、追々に衰
+        <lb n="jpg.006.h.023" facs="#jpg.006.h.023" />へゆく老いの身を顧みずに、命が
+        <lb n="jpg.006.h.024" facs="#jpg.006.h.024" />けになつて働いた。
+        <lb n="jpg.006.h.025" facs="#jpg.006.h.025" />父祖から受けた血に注がれて來
+        <lb n="jpg.006.h.026" facs="#jpg.006.h.026" />た法縁は、彼をして夙くから道心
+        <lb n="jpg.006.h.027" facs="#jpg.006.h.027" />一を催させた。わけて永の間の苦勞
+        <lb n="jpg.006.h.028" facs="#jpg.006.h.028" />」によつて、人生其者の底までを、
+        <lb n="jpg.006.h.029" facs="#jpg.006.h.029" />其深く窪みながらも鋭い眼を以て
+      <pb facs="#jpg.007" />
+        <lb n="jpg.007.a.001" facs="#jpg.007.a.001" />一睨むことのできた彼には、人生の
+        <lb n="jpg.007.a.002" facs="#jpg.007.a.002" />一寂しさが犇々と其老の胸に浸み渡
+        <lb n="jpg.007.a.003" facs="#jpg.007.a.003" />つて來たゝめであらう、 齡のすゝ
+        <lb n="jpg.007.a.004" facs="#jpg.007.a.004" />むと共に、聞法の志を深めて來た。
+        <lb n="jpg.007.a.005" facs="#jpg.007.a.005" />一甥の同意を得ては、やむをえぬ時
+        <lb n="jpg.007.a.006" facs="#jpg.007.a.006" />の外は闕かさずに、廿四五町の道
+        <lb n="jpg.007.a.007" facs="#jpg.007.a.007" />をば、殆ど毎月三四回づゝは、我
+        <lb n="jpg.007.a.008" facs="#jpg.007.a.008" />一寺の法筵にまゐつた。さうして繕
+        <lb n="jpg.007.a.009" facs="#jpg.007.a.009" />ひなく計ひなく、法を悅んだ。
+        <lb n="jpg.007.a.010" facs="#jpg.007.a.010" />此春ごろから病の床に親むやう
+        <lb n="jpg.007.a.011" facs="#jpg.007.a.011" />一になつたが、稱名怠りなかつた。
+        <lb n="jpg.007.a.012" facs="#jpg.007.a.012" />私は、其病が篤くなつてから、二
+        <lb n="jpg.007.a.013" facs="#jpg.007.a.013" />度、其枕邊を見まつた。いつも「只
+        <lb n="jpg.007.a.014" facs="#jpg.007.a.014" />々御あたへもの一つだ、 これで參
+        <lb n="jpg.007.a.015" facs="#jpg.007.a.015" />「らせて頂く」といふてをられた。
+        <lb n="jpg.007.a.016" facs="#jpg.007.a.016" />其初めの見まひの時であつた。彼
+        <lb n="jpg.007.a.017" facs="#jpg.007.a.017" />の寢てゐる次の店の間に、一幅の
+        <lb n="jpg.007.a.018" facs="#jpg.007.a.018" />一佛畵が懸けてあつて、 二三の同行
+        <lb n="jpg.007.a.019" facs="#jpg.007.a.019" />が其前で語合つてゐた。「それは如
+        <lb n="jpg.007.a.020" facs="#jpg.007.a.020" />「何いふ畫か」と私が尋ねたれば、
+        <lb n="jpg.007.a.021" facs="#jpg.007.a.021" />一彼の年寄つた嫂が、「或同行がもつ
+        <lb n="jpg.007.a.022" facs="#jpg.007.a.022" />てきたので、『觀經』の御淨土の畫
+        <lb n="jpg.007.a.023" facs="#jpg.007.a.023" />ださうなが、私等では詳しいこと
+        <lb n="jpg.007.a.024" facs="#jpg.007.a.024" />一が分らぬから、爾に、一度、此畫
+        <lb n="jpg.007.a.025" facs="#jpg.007.a.025" />の譯を聞かせて貰ひたいもんだと
+        <lb n="jpg.007.a.026" facs="#jpg.007.a.026" />申してゐた處だ」と答へた。私は
+        <lb n="jpg.007.a.027" facs="#jpg.007.a.027" />「「私も善くは分らぬな」と申したれ
+        <lb n="jpg.007.a.028" facs="#jpg.007.a.028" />一ば、其時、床の上の彼は、莞爾し
+        <lb n="jpg.007.a.029" facs="#jpg.007.a.029" />ながら、「私は、あの繪よりは、も
+        <lb n="jpg.007.b.001" facs="#jpg.007.b.001" />一つと善い處へ往くのだ」と申した。
+        <lb n="jpg.007.b.002" facs="#jpg.007.b.002" />此語が私にはありがたかつた。
+        <lb n="jpg.007.b.003" facs="#jpg.007.b.003" />彼の命日は七月十四日である。世
+        <lb n="jpg.007.b.004" facs="#jpg.007.b.004" />一の人の眼には、銅のやうな彼の姿
+        <lb n="jpg.007.b.005" facs="#jpg.007.b.005" />一は、大なる者には見えぬであらう
+        <lb n="jpg.007.b.006" facs="#jpg.007.b.006" />けれども佛は、大方、彼を愛でさ
+        <lb n="jpg.007.b.007" facs="#jpg.007.b.007" />せたまふであらう。
+        <lb n="jpg.007.b.008" facs="#jpg.007.b.008" />11
+        <lb n="jpg.007.b.009" facs="#jpg.007.b.009" />幸田驛から東に十町程離れて、
+        <lb n="jpg.007.b.010" facs="#jpg.007.b.010" />竹島の灣の見ゆる處に、深溝の里
+        <lb n="jpg.007.b.011" facs="#jpg.007.b.011" />がある。本年一月十八日、茲で靜
+        <lb n="jpg.007.b.012" facs="#jpg.007.b.012" />一に終はられた河合きく子、此友の
+        <lb n="jpg.007.b.013" facs="#jpg.007.b.013" />ことも私は私共の記憶から消して
+        <lb n="jpg.007.b.014" facs="#jpg.007.b.014" />しまひたくない。
+        <lb n="jpg.007.b.015" facs="#jpg.007.b.015" />此友は此里の小學校長河合榮作
+        <lb n="jpg.007.b.016" facs="#jpg.007.b.016" />一氏の妻であられた。其舅姑にまで
+        <lb n="jpg.007.b.017" facs="#jpg.007.b.017" />傳はつてあつた法緣も、 久しく此
+        <lb n="jpg.007.b.018" facs="#jpg.007.b.018" />一友の上に及ばなかつたが、如何に
+        <lb n="jpg.007.b.019" facs="#jpg.007.b.019" />「心を盡くしても快くならなかつた
+        <lb n="jpg.007.b.020" facs="#jpg.007.b.020" />其胸の病のために、此友は漸く心
+        <lb n="jpg.007.b.021" facs="#jpg.007.b.021" />一を道に向けらるゝやうになつた。
+        <lb n="jpg.007.b.022" facs="#jpg.007.b.022" />「私の同朋安達妻治君は、其隣人
+        <lb n="jpg.007.b.023" facs="#jpg.007.b.023" />であつた。折々、此友の病床を訪
+        <lb n="jpg.007.b.024" facs="#jpg.007.b.024" />うては、其聞いた處を傳へた。私
+        <lb n="jpg.007.b.025" facs="#jpg.007.b.025" />が此友に初めて會うたのは、昨年
+        <lb n="jpg.007.b.026" facs="#jpg.007.b.026" />の二月であつたが、初めて心を注
+        <lb n="jpg.007.b.027" facs="#jpg.007.b.027" />いで法を語らせて頂いたのは、九
+        <lb n="jpg.007.b.028" facs="#jpg.007.b.028" />一月の三日、生ぬるい東風の吹きし
+        <lb n="jpg.007.b.029" facs="#jpg.007.b.029" />きつた午後であつた。私は此友の
+        <lb n="jpg.007.c.001" facs="#jpg.007.c.001" />夫君に導かれて、其病室に入り一
+        <lb n="jpg.007.c.002" facs="#jpg.007.c.002" />往の挨拶をすます也、直に申した。
+        <lb n="jpg.007.c.003" facs="#jpg.007.c.003" />私は今日御見舞の御土産をもつてきまし
+        <lb n="jpg.007.c.004" facs="#jpg.007.c.004" />た。それは一斤の砂糖でもなく、一箱の卵
+        <lb n="jpg.007.c.005" facs="#jpg.007.c.005" />でもありませぬ。 これは私が御開山聖
+        <lb n="jpg.007.c.006" facs="#jpg.007.c.006" />人から頂いた者であつて、聖人は其師法然
+        <lb n="jpg.007.c.007" facs="#jpg.007.c.007" />聖人から、法然聖人は善導大師から、さう
+        <lb n="jpg.007.c.008" facs="#jpg.007.c.008" />して善導大師は、正しく久遠實成の大御親
+        <lb n="jpg.007.c.009" facs="#jpg.007.c.009" />から御受げになつた釋尊から頂かせられま
+        <lb n="jpg.007.c.010" facs="#jpg.007.c.010" />した。その尊い御土産-只今、茲に惱む
+        <lb n="jpg.007.c.011" facs="#jpg.007.c.011" />でをる私共一人一人のために、態々仕上
+        <lb n="jpg.007.c.012" facs="#jpg.007.c.012" />げて下さつた御まことの御名-一つを持
+        <lb n="jpg.007.c.013" facs="#jpg.007.c.013" />つて參りました。どうぞ御受け下さい。丁
+        <lb n="jpg.007.c.014" facs="#jpg.007.c.014" />度、砂糖や卵を受けて下さると同じやう
+        <lb n="jpg.007.c.015" facs="#jpg.007.c.015" />に。」
+        <lb n="jpg.007.c.016" facs="#jpg.007.c.016" />「私は御念佛の思召を全くまちが
+        <lb n="jpg.007.c.017" facs="#jpg.007.c.017" />へてゐた。私が稱へて、私が差出
+        <lb n="jpg.007.c.018" facs="#jpg.007.c.018" />すのではなくて、反つて私に與へ
+        <lb n="jpg.007.c.019" facs="#jpg.007.c.019" />たまふのでありましたか。」これが
+        <lb n="jpg.007.c.020" facs="#jpg.007.c.020" />此時此友の初めの挨拶であつた。
+        <lb n="jpg.007.c.021" facs="#jpg.007.c.021" />其後、一二度見まつたが、冬に
+        <lb n="jpg.007.c.022" facs="#jpg.007.c.022" />入つて、近年に稀な寒さは、夫君
+        <lb n="jpg.007.c.023" facs="#jpg.007.c.023" />の一方ならぬ骨折にもかゝはらず
+        <lb n="jpg.007.c.024" facs="#jpg.007.c.024" />此友の病を盆々進ませた。而も病
+        <lb n="jpg.007.c.025" facs="#jpg.007.c.025" />の進むと共に、法の悅びも亦益々
+        <lb n="jpg.007.c.026" facs="#jpg.007.c.026" />「加はつた。最後に會うたのは、其
+        <lb n="jpg.007.c.027" facs="#jpg.007.c.027" />往生の五日前であつた。靜かに聖
+        <lb n="jpg.007.c.028" facs="#jpg.007.c.028" />一者のやうに、其上半身を夫君の腕
+        <lb n="jpg.007.c.029" facs="#jpg.007.c.029" />に託して休むでゐられた。呼吸が
+        <lb n="jpg.007.c.030" facs="#jpg.007.c.030" />一如何にも苦しさうであつたが、暫
+        <lb n="jpg.007.c.031" facs="#jpg.007.c.031" />くの後に、私は申した。
+        <lb n="jpg.007.d.001" facs="#jpg.007.d.001" />「爾は今日まで、二つの大事をして御いで
+        <lb n="jpg.007.d.002" facs="#jpg.007.d.002" />になつた。一つは誕生、一つは結婚、誕生
+        <lb n="jpg.007.d.003" facs="#jpg.007.d.003" />の時には、母君の力により、結婚の時には
+        <lb n="jpg.007.d.004" facs="#jpg.007.d.004" />夫君の腕によつて、新しい世界に進むで御
+        <lb n="jpg.007.d.005" facs="#jpg.007.d.005" />いでになつた。爾の兩親も親戚も隣人も
+        <lb n="jpg.007.d.006" facs="#jpg.007.d.006" />皆歡び祝つた。けれども其は皆だめであつ
+        <lb n="jpg.007.d.007" facs="#jpg.007.d.007" />た。爾の三十年の旅には、少しも幸の花が
+        <lb n="jpg.007.d.008" facs="#jpg.007.d.008" />さかなかつた。けれども三番目の大事が、
+        <lb n="jpg.007.d.009" facs="#jpg.007.d.009" />今眼のまへに迫つてきました。爾の周圍の
+        <lb n="jpg.007.d.010" facs="#jpg.007.d.010" />人々は、此度は皆悲みます。けれども此
+        <lb n="jpg.007.d.011" facs="#jpg.007.d.011" />度こそは、爾は、親に別れ、夫に別れ、唯
+        <lb n="jpg.007.d.012" facs="#jpg.007.d.012" />佛の御まことに縋つて、眞實の幸の御國
+        <lb n="jpg.007.d.013" facs="#jpg.007.d.013" />に御進みになります。其時は今であります。
+        <lb n="jpg.007.d.014" facs="#jpg.007.d.014" />御心靜かに御待ちなさい。」
+        <lb n="jpg.007.d.015" facs="#jpg.007.d.015" />私の語の終はるを待つて、此友
+        <lb n="jpg.007.d.016" facs="#jpg.007.d.016" />」は「私は今は此世の事は何も心に
+        <lb n="jpg.007.d.017" facs="#jpg.007.d.017" />「懸りませぬ。三人の兒の行末につ
+        <lb n="jpg.007.d.018" facs="#jpg.007.d.018" />「いても、悶えませぬ。唯斯る罪の
+        <lb n="jpg.007.d.019" facs="#jpg.007.d.019" />身が、大悲の御膝下に參らるゝこ
+        <lb n="jpg.007.d.020" facs="#jpg.007.d.020" />との仕合を喜んでをります」との
+        <lb n="jpg.007.d.021" facs="#jpg.007.d.021" />一事であつた。私は其善く聞かれた
+        <lb n="jpg.007.d.022" facs="#jpg.007.d.022" />ことを喜んで、直に歸つた。歸り
+        <lb n="jpg.007.d.023" facs="#jpg.007.d.023" />ながらも大悲引接の思ひ計られぬ
+        <lb n="jpg.007.d.024" facs="#jpg.007.d.024" />「御力を仰がずにはゐられなかつた
+        <lb n="jpg.007.d.025" facs="#jpg.007.d.025" />十九日午後、河合氏の寓居の隣
+        <lb n="jpg.007.d.026" facs="#jpg.007.d.026" />なる圓宗寺の本堂にて、嚴かに告
+        <lb n="jpg.007.d.027" facs="#jpg.007.d.027" />「別式が行はれた。一卷の『小經』が
+        <lb n="jpg.007.d.028" facs="#jpg.007.d.028" />誦まれた。私は柩の側に立つて、
+        <lb n="jpg.007.d.029" facs="#jpg.007.d.029" />「私共は、我友達よ、皆私のやうに
+        <lb n="jpg.007.d.030" facs="#jpg.007.d.030" />進めと語らるゝ此柩の中なる人の
+        <lb n="jpg.007.d.031" facs="#jpg.007.d.031" />教を、共に頂きたい」との旨を、
+      <pb facs="#jpg.008" />
+        <lb n="jpg.008.e.001" facs="#jpg.008.e.001" />一堂に集へる村の人々に語つた。尊
+        <lb n="jpg.008.e.002" facs="#jpg.008.e.002" />き思が私の胸に溢れた。(大正十二
+        <lb n="jpg.008.e.003" facs="#jpg.008.e.003" />}{
+        <lb n="jpg.008.e.004" facs="#jpg.008.e.004" />扉を開いて
+        <lb n="jpg.008.e.005" facs="#jpg.008.e.005" />多田鼎
+        <lb n="jpg.008.e.006" facs="#jpg.008.e.006" />一、箸の占ひ
+        <lb n="jpg.008.e.007" facs="#jpg.008.e.007" />世の人々が、どうもあてにならぬ。夫にわか
+        <lb n="jpg.008.e.008" facs="#jpg.008.e.008" />れてから、盆々此恩がふかい。そこで自分一
+        <lb n="jpg.008.e.009" facs="#jpg.008.e.009" />人で何事も捌きをつけてゆかねばならぬので
+        <lb n="jpg.008.e.010" facs="#jpg.008.e.010" />あるが、さて愚かな女の身として、折々、解
+        <lb n="jpg.008.e.011" facs="#jpg.008.e.011" />決に困ることがある。例へば座敷一室をたて
+        <lb n="jpg.008.e.012" facs="#jpg.008.e.012" />るとしても、建てゝ善いか惡いか、きまりが
+        <lb n="jpg.008.e.013" facs="#jpg.008.e.013" />つかぬ。そこで箸をたてる。その倒れやうに
+        <lb n="jpg.008.e.014" facs="#jpg.008.e.014" />よつて、事をきめることにしてゐる。私は御
+        <lb n="jpg.008.e.015" facs="#jpg.008.e.015" />本願の御救については、些かも疑つてはをら
+        <lb n="jpg.008.e.016" facs="#jpg.008.e.016" />ぬが、此事は如何であらうか、差支ないであ
+        <lb n="jpg.008.e.017" facs="#jpg.008.e.017" />らうか、と或女性から尋ねられました。如何
+        <lb n="jpg.008.e.018" facs="#jpg.008.e.018" />やうに答へたらば宜いでありませうか。-
+        <lb n="jpg.008.e.019" facs="#jpg.008.e.019" />(七、二三、西加茂、一同朋)
+        <lb n="jpg.008.e.020" facs="#jpg.008.e.020" />是は眞宗の一人としてゞはない
+        <lb n="jpg.008.e.021" facs="#jpg.008.e.021" />一人間としての問題であります。
+        <lb n="jpg.008.e.022" facs="#jpg.008.e.022" />事が小さいというて、晒つておか
+        <lb n="jpg.008.e.023" facs="#jpg.008.e.023" />るべき話ではありませぬ。
+        <lb n="jpg.008.e.024" facs="#jpg.008.e.024" />先づ其女性が、當てにすべき人
+        <lb n="jpg.008.e.025" facs="#jpg.008.e.025" />が一人もないといひながら、箸の
+        <lb n="jpg.008.e.026" facs="#jpg.008.e.026" />動き方を當てにするといふことは
+        <lb n="jpg.008.e.027" facs="#jpg.008.e.027" />本當ではありませぬ。人間は箸よ
+        <lb n="jpg.008.e.028" facs="#jpg.008.e.028" />り劣つた者ではない、箸を信用す
+        <lb n="jpg.008.e.029" facs="#jpg.008.e.029" />る程の者ならば、其前に先づ人間
+        <lb n="jpg.008.e.030" facs="#jpg.008.e.030" />を信ぜねばなりませぬ。「それはさ
+        <lb n="jpg.008.e.031" facs="#jpg.008.e.031" />うであらうが、但し人間には惡意
+        <lb n="jpg.008.e.032" facs="#jpg.008.e.032" />が多い箸には惡意がない」といふ
+        <lb n="jpg.008.e.033" facs="#jpg.008.e.033" />かもしれませぬが、惡意がないと
+        <lb n="jpg.008.f.001" facs="#jpg.008.f.001" />一共に、善意もない、何もない。其
+        <lb n="jpg.008.f.002" facs="#jpg.008.f.002" />一右に倒れるのも、左にころぶのも
+        <lb n="jpg.008.f.003" facs="#jpg.008.f.003" />此方の事の是非をさばくものでは
+        <lb n="jpg.008.f.004" facs="#jpg.008.f.004" />ありませぬ。
+        <lb n="jpg.008.f.005" facs="#jpg.008.f.005" />ひよつとすると其女性は、神か
+        <lb n="jpg.008.f.006" facs="#jpg.008.f.006" />一佛かの思召が、其箸に現はるゝの
+        <lb n="jpg.008.f.007" facs="#jpg.008.f.007" />だといふやうな信念をもつてゐる
+        <lb n="jpg.008.f.008" facs="#jpg.008.f.008" />「かも分りませぬ。是が一般のト占
+        <lb n="jpg.008.f.009" facs="#jpg.008.f.009" />一や御籤の行はるゝ一原因でありま
+        <lb n="jpg.008.f.010" facs="#jpg.008.f.010" />せう。けれども此場合において、
+        <lb n="jpg.008.f.011" facs="#jpg.008.f.011" />是が神意又は佛意であると定むる
+        <lb n="jpg.008.f.012" facs="#jpg.008.f.012" />ことは、全く人間自らの思惑であ
+        <lb n="jpg.008.f.013" facs="#jpg.008.f.013" />ることを、私共は忘れてはなりま
+        <lb n="jpg.008.f.014" facs="#jpg.008.f.014" />せぬ、私共は動ともすると、自分
+        <lb n="jpg.008.f.015" facs="#jpg.008.f.015" />で自分を欺いて、自分を慰めてゐ
+        <lb n="jpg.008.f.016" facs="#jpg.008.f.016" />ることが少なくない。「攝理」、「天
+        <lb n="jpg.008.f.017" facs="#jpg.008.f.017" />「佑」などの觀念にも、これが多い。
+        <lb n="jpg.008.f.018" facs="#jpg.008.f.018" />一彼女性は此迷信から夙く脱れねば
+        <lb n="jpg.008.f.019" facs="#jpg.008.f.019" />なりませぬ。
+        <lb n="jpg.008.f.020" facs="#jpg.008.f.020" />かくいはゞ貴方は、「彼の一女性
+        <lb n="jpg.008.f.021" facs="#jpg.008.f.021" />にとつて、唯一の顧問たる一本
+        <lb n="jpg.008.f.022" facs="#jpg.008.f.022" />一の箸を奪ふといふことは殘酷であ
+        <lb n="jpg.008.f.023" facs="#jpg.008.f.023" />る」と申さるゝかも知れませぬ。
+        <lb n="jpg.008.f.024" facs="#jpg.008.f.024" />けれども私共は奪ふだけではない
+        <lb n="jpg.008.f.025" facs="#jpg.008.f.025" />二邪見を奪ふのは眞理を與ふるため
+        <lb n="jpg.008.f.026" facs="#jpg.008.f.026" />である。『大經』の眞宗は、彼女をし
+        <lb n="jpg.008.f.027" facs="#jpg.008.f.027" />て座敷一室の普請の是非をまで明
+        <lb n="jpg.008.f.028" facs="#jpg.008.f.028" />らかに教へたまふのである『大經』
+        <lb n="jpg.008.f.029" facs="#jpg.008.f.029" />の宗教は、單に淨土往生のみを勸
+        <lb n="jpg.008.g.001" facs="#jpg.008.g.001" />めたまふ『觀經』の宗教ではない。
+        <lb n="jpg.008.g.002" facs="#jpg.008.g.002" />二永刧の問題と共に、現在の生活を
+        <lb n="jpg.008.g.003" facs="#jpg.008.g.003" />も導いて下さる。眞諦に合はせて
+        <lb n="jpg.008.g.004" facs="#jpg.008.g.004" />俗諦を示させたまふ。外面の虚榮
+        <lb n="jpg.008.g.005" facs="#jpg.008.g.005" />や表面の享樂を斥け『大經』の悲化
+        <lb n="jpg.008.g.006" facs="#jpg.008.g.006" />一段の「相敬ひ相助け相和げよ」と
+        <lb n="jpg.008.g.007" facs="#jpg.008.g.007" />の佛誡に本づきて、實際座敷一室
+        <lb n="jpg.008.g.008" facs="#jpg.008.g.008" />が無くてはならぬが否かと考へて
+        <lb n="jpg.008.g.009" facs="#jpg.008.g.009" />見れば、事は自から解かるゝにき
+        <lb n="jpg.008.g.010" facs="#jpg.008.g.010" />まつてゐる。私共が事の捌きに迷
+        <lb n="jpg.008.g.011" facs="#jpg.008.g.011" />ふのは、多く情を立てゝ理を見ぬ
+        <lb n="jpg.008.g.012" facs="#jpg.008.g.012" />からである。
+        <lb n="jpg.008.g.013" facs="#jpg.008.g.013" />迷信の亂濤が滔々として世に漲
+        <lb n="jpg.008.g.014" facs="#jpg.008.g.014" />るのは、『大經』の本義が、十分に
+        <lb n="jpg.008.g.015" facs="#jpg.008.g.015" />世に示されぬからである。彼の女
+        <lb n="jpg.008.g.016" facs="#jpg.008.g.016" />性の如きも、多年、眞宗を聽きな
+        <lb n="jpg.008.g.017" facs="#jpg.008.g.017" />がら、俗諦の一面については、殆
+        <lb n="jpg.008.g.018" facs="#jpg.008.g.018" />ど何も聞かずにゐるのであらうと
+        <lb n="jpg.008.g.019" facs="#jpg.008.g.019" />思ふ。されば些かも疑つてはをら
+        <lb n="jpg.008.g.020" facs="#jpg.008.g.020" />ぬといふ其眞諦の一面も、決して
+        <lb n="jpg.008.g.021" facs="#jpg.008.g.021" />油斷はできませぬ。私共は愈々此
+        <lb n="jpg.008.g.022" facs="#jpg.008.g.022" />『大經』の本旨を、圓かに自らも寵
+        <lb n="jpg.008.g.023" facs="#jpg.008.g.023" />ひ、又之を世に示ねばなりませぬ。
+        <lb n="jpg.008.g.024" facs="#jpg.008.g.024" />傳燈會の性質
+        <lb n="jpg.008.g.025" facs="#jpg.008.g.025" />私は大正八年六月、肺を養つてゐた西宮か
+        <lb n="jpg.008.g.026" facs="#jpg.008.g.026" />ら三河に歸りました。其時、私の財嚢に百〇
+        <lb n="jpg.008.g.027" facs="#jpg.008.g.027" />貳圓の金が殘つてあつた。是は四年にわたつ
+        <lb n="jpg.008.g.028" facs="#jpg.008.g.028" />た靜養の間に、高橋、中谷の二氏初め數百の
+        <lb n="jpg.008.h.001" facs="#jpg.008.h.001" />一同朋から贈られた厚志の殘金であつた。私
+        <lb n="jpg.008.h.002" facs="#jpg.008.h.002" />は之を本とし其後諸方から贈らるゝ淨志を
+        <lb n="jpg.008.h.003" facs="#jpg.008.h.003" />くは これ すこ でんだうしごと すゝ
+        <lb n="jpg.008.h.004" facs="#jpg.008.h.004" />加へ、之によつて少しづゝ傳道の仕事を進め
+        <lb n="jpg.008.h.005" facs="#jpg.008.h.005" />て來ました。傳燈會といふは、この機關に與
+        <lb n="jpg.008.h.006" facs="#jpg.008.h.006" />へられた名である。
+        <lb n="jpg.008.h.007" facs="#jpg.008.h.007" />されば本會の淨志は皆同朋の寄附である
+        <lb n="jpg.008.h.008" facs="#jpg.008.h.008" />こた いろ ぢか ぢか ほんくわいしゆし
+        <lb n="jpg.008.h.009" facs="#jpg.008.h.009" />が、之が二種に分れて、直接に本會の主旨を
+        <lb n="jpg.008.h.010" facs="#jpg.008.h.010" />一賛けやうとて寄せられたのを「正」とし、次に
+        <lb n="jpg.008.h.011" facs="#jpg.008.h.011" />わたくしむわたくしこのくわいをさ
+        <lb n="jpg.008.h.012" facs="#jpg.008.h.012" />私に向けられたのを私から本會に納めさせて
+        <lb n="jpg.008.h.013" facs="#jpg.008.h.013" />頂いたのを「准」とする。創立以後、昨年十二
+        <lb n="jpg.008.h.014" facs="#jpg.008.h.014" />ぐわつ くわいけいのあらましつぎごと
+        <lb n="jpg.008.h.015" facs="#jpg.008.h.015" />月までの會計概要は次の如くである。
+        <lb n="jpg.008.h.016" facs="#jpg.008.h.016" />わたくしこゝこのおこゝろざしおともだちみなさま
+        <lb n="jpg.008.h.017" facs="#jpg.008.h.017" />私は玆に此厚志について、 同朋の兄姉に、
+        <lb n="jpg.008.h.018" facs="#jpg.008.h.018" />謹みて御禮を申上げます。(多田鼎)
+        <lb n="jpg.008.h.019" facs="#jpg.008.h.019" />收入六九三・四四
+        <lb n="jpg.008.h.020" facs="#jpg.008.h.020" />内譯(正)二九五・五四
+        <lb n="jpg.008.h.021" facs="#jpg.008.h.021" />(准)三九六・九四
+        <lb n="jpg.008.h.022" facs="#jpg.008.h.022" />利子・九六(大正十年後未算)
+        <lb n="jpg.008.h.023" facs="#jpg.008.h.023" />支出三九八・二六
+        <lb n="jpg.008.h.024" facs="#jpg.008.h.024" />内譯(謝禮費)一七六・一六
+        <lb n="jpg.008.h.025" facs="#jpg.008.h.025" />(少年會)五七・三〇
+        <lb n="jpg.008.h.026" facs="#jpg.008.h.026" />(贈與費)八六・九六
+        <lb n="jpg.008.h.027" facs="#jpg.008.h.027" />(視察費)一〇・〇〇
+        <lb n="jpg.008.h.028" facs="#jpg.008.h.028" />(出版費)六〇・七四
+        <lb n="jpg.008.h.029" facs="#jpg.008.h.029" />(雜費)七・一〇
+        <lb n="jpg.008.h.030" facs="#jpg.008.h.030" />殘金二九五・一八
+        <lb n="jpg.008.h.031" facs="#jpg.008.h.031" />一、本誌は傳燈會の淨志を以て、出しますか
+        <lb n="jpg.008.h.032" facs="#jpg.008.h.032" />そのあひだむだいわかのぞみおかたなん
+        <lb n="jpg.008.h.033" facs="#jpg.008.h.033" />ら、其間、無代で頒ちます。望の御方は何
+        <lb n="jpg.008.h.034" facs="#jpg.008.h.034" />がうおくぢまうしこみくだ
+        <lb n="jpg.008.h.035" facs="#jpg.008.h.035" />號まで贈れと御申込下さい。
+        <lb n="jpg.008.h.036" facs="#jpg.008.h.036" />一、本會から讀むで頂きたい方には、或る
+        <lb n="jpg.008.h.037" facs="#jpg.008.h.037" />期間、御申込なくとも差上げる事があり
+        <lb n="jpg.008.h.038" facs="#jpg.008.h.038" />ます。
+        <lb n="jpg.008.h.039" facs="#jpg.008.h.039" />一、本誌にば他の廣告を受付ませぬ。
+        <lb n="jpg.008.h.040" facs="#jpg.008.h.040" />the the the and the the the and the and the and the and the and the and andthe the the the the the the the the the the the the the
+    </div>
+    </body>
+  </text>
+</TEI>

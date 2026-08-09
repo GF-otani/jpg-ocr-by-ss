@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3686,
+            129
+          ],
+          [
+            3686,
+            1291
+          ],
+          [
+            3754,
+            129
+          ],
+          [
+            3754,
+            1291
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "して、喜びの禮を以て、爾の家を出立た",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3577,
+            127
+          ],
+          [
+            3577,
+            672
+          ],
+          [
+            3638,
+            127
+          ],
+          [
+            3638,
+            672
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "しめざるべからず。",
+        "isTextline": "true",
+        "confidence": 0.925,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3487,
+            383
+          ],
+          [
+            3487,
+            578
+          ],
+          [
+            3552,
+            383
+          ],
+          [
+            3552,
+            578
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "「十二」",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3352,
+            121
+          ],
+          [
+            3352,
+            1294
+          ],
+          [
+            3418,
+            121
+          ],
+          [
+            3418,
+            1294
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "我が東京よ。何とぞ爾の乾ける胸に大悲",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3244,
+            132
+          ],
+          [
+            3244,
+            1296
+          ],
+          [
+            3310,
+            132
+          ],
+          [
+            3310,
+            1296
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "の乳を受けよ。爾の兒をして、共に本願",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3136,
+            131
+          ],
+          [
+            3136,
+            740
+          ],
+          [
+            3199,
+            131
+          ],
+          [
+            3199,
+            740
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "の御名を呼ばしめよ。",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3026,
+            129
+          ],
+          [
+            3026,
+            1290
+          ],
+          [
+            3092,
+            129
+          ],
+          [
+            3092,
+            1290
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "爾をして永へに榮えしむべき、新たなる",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2912,
+            128
+          ],
+          [
+            2912,
+            1069
+          ],
+          [
+            2980,
+            128
+          ],
+          [
+            2980,
+            1069
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "『東京の歌』は、唯此大御名なり。",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2771,
+            262
+          ],
+          [
+            2771,
+            1236
+          ],
+          [
+            2840,
+            262
+          ],
+          [
+            2840,
+            1236
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "(七) 麴町、麻布、下谷、淺草、巢鴨",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2613,
+            15
+          ],
+          [
+            2613,
+            1242
+          ],
+          [
+            2694,
+            15
+          ],
+          [
+            2694,
+            1242
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "私は、閑院宮の邸の邊を經て、",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2487,
+            1
+          ],
+          [
+            2487,
+            1294
+          ],
+          [
+            2563,
+            1
+          ],
+          [
+            2563,
+            1294
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "永田町に水口達氏を訪うた。氏は",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2348,
+            0
+          ],
+          [
+            2348,
+            1299
+          ],
+          [
+            2429,
+            0
+          ],
+          [
+            2429,
+            1299
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一日の正午、日本橋の事務所にゐ",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2221,
+            0
+          ],
+          [
+            2221,
+            1304
+          ],
+          [
+            2302,
+            0
+          ],
+          [
+            2302,
+            1304
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "られた。 地震よりも、隣家にて數",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2085,
+            0
+          ],
+          [
+            2085,
+            1304
+          ],
+          [
+            2170,
+            0
+          ],
+          [
+            2170,
+            1304
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "多の男女が、或は『法華經』の題目",
+        "isTextline": "true",
+        "confidence": 0.654,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1955,
+            0
+          ],
+          [
+            1955,
+            1305
+          ],
+          [
+            2037,
+            0
+          ],
+          [
+            2037,
+            1305
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "或は天理教の誦文など、口々に唱",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1821,
+            0
+          ],
+          [
+            1821,
+            1309
+          ],
+          [
+            1904,
+            0
+          ],
+          [
+            1904,
+            1309
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "へて救を祈つた其聲が、多くの恐",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1697,
+            0
+          ],
+          [
+            1697,
+            1301
+          ],
+          [
+            1772,
+            0
+          ],
+          [
+            1772,
+            1301
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ろしさ凄さを感ぜしめたと申され",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1564,
+            7
+          ],
+          [
+            1564,
+            1300
+          ],
+          [
+            1641,
+            7
+          ],
+          [
+            1641,
+            1300
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "た。私共は求めたとて與へられる",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1434,
+            0
+          ],
+          [
+            1434,
+            1308
+          ],
+          [
+            1512,
+            0
+          ],
+          [
+            1512,
+            1308
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "か否かを定めることはできぬ。叩",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1304,
+            0
+          ],
+          [
+            1304,
+            1299
+          ],
+          [
+            1379,
+            0
+          ],
+          [
+            1379,
+            1299
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "いたとて開かれるや否やをきめる",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1173,
+            0
+          ],
+          [
+            1173,
+            1298
+          ],
+          [
+            1253,
+            0
+          ],
+          [
+            1253,
+            1298
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ことはできぬ。私共は先づ開いて",
+        "isTextline": "true",
+        "confidence": 0.793,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1040,
+            0
+          ],
+          [
+            1040,
+            1309
+          ],
+          [
+            1118,
+            0
+          ],
+          [
+            1118,
+            1309
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "をる門にすゝみ、與へらるゝ賜を",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            914,
+            0
+          ],
+          [
+            914,
+            661
+          ],
+          [
+            989,
+            0
+          ],
+          [
+            989,
+            661
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "受けねばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            2
+          ],
+          [
+            776,
+            1274
+          ],
+          [
+            861,
+            2
+          ],
+          [
+            861,
+            1274
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "南條文雄師の家は全く燒けた。",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            650,
+            4
+          ],
+          [
+            650,
+            1319
+          ],
+          [
+            733,
+            4
+          ],
+          [
+            733,
+            1319
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "師には恙なかつたが、師は其藏書",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            525,
+            0
+          ],
+          [
+            525,
+            1316
+          ],
+          [
+            600,
+            0
+          ],
+          [
+            600,
+            1316
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の一冊をも出さるゝことができな",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            0
+          ],
+          [
+            392,
+            1314
+          ],
+          [
+            472,
+            0
+          ],
+          [
+            472,
+            1314
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "かつた。眞宗會堂は無事であつた。",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            108
+          ],
+          [
+            265,
+            1316
+          ],
+          [
+            346,
+            108
+          ],
+          [
+            346,
+            1316
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "廿四日、風雨は烈しく朝から夜",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            131,
+            0
+          ],
+          [
+            131,
+            1321
+          ],
+          [
+            211,
+            0
+          ],
+          [
+            211,
+            1321
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一まで此彼岸會の中日を鎖した。午",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            1327
+          ],
+          [
+            80,
+            14
+          ],
+          [
+            80,
+            1327
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "前に曾我量深氏を訪うた。夜に入",
+        "isTextline": "true",
+        "confidence": 0.842,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3831,
+    "img_height": 1343,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.006.h.jpg",
+    "img_name": "f_002.006.h.jpg"
+  }
+}

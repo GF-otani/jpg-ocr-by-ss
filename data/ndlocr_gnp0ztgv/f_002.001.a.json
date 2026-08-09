@@ -1,0 +1,324 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3662,
+            77
+          ],
+          [
+            3662,
+            961
+          ],
+          [
+            3731,
+            77
+          ],
+          [
+            3731,
+            961
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "如父母有子、始生便盲聾。",
+        "isTextline": "true",
+        "confidence": 0.816,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3514,
+            70
+          ],
+          [
+            3514,
+            958
+          ],
+          [
+            3585,
+            70
+          ],
+          [
+            3585,
+            958
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "慈悲心慇重、不捨而養活。",
+        "isTextline": "true",
+        "confidence": 0.789,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3368,
+            74
+          ],
+          [
+            3368,
+            958
+          ],
+          [
+            3434,
+            74
+          ],
+          [
+            3434,
+            958
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "子不見父母、父母常見子。",
+        "isTextline": "true",
+        "confidence": 0.306,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3216,
+            74
+          ],
+          [
+            3216,
+            959
+          ],
+          [
+            3287,
+            74
+          ],
+          [
+            3287,
+            959
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "諸佛視衆生、猶如羅眠羅。",
+        "isTextline": "true",
+        "confidence": 0.704,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3061,
+            594
+          ],
+          [
+            3061,
+            997
+          ],
+          [
+            3130,
+            594
+          ],
+          [
+            3130,
+            997
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "『往生要集』",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1212,
+            508
+          ],
+          [
+            1212,
+            853
+          ],
+          [
+            2801,
+            508
+          ],
+          [
+            2801,
+            853
+          ]
+        ],
+        "id": 5,
+        "isVertical": "false",
+        "text": "ごりどみ",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1297,
+            952
+          ],
+          [
+            1297,
+            1063
+          ],
+          [
+            2649,
+            952
+          ],
+          [
+            2649,
+            1063
+          ]
+        ],
+        "id": 6,
+        "isVertical": "false",
+        "text": "第壹卷第貳號",
+        "isTextline": "true",
+        "confidence": 0.925,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            766,
+            12
+          ],
+          [
+            766,
+            942
+          ],
+          [
+            831,
+            12
+          ],
+          [
+            831,
+            942
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一釋迦彌陀は慈悲の父母、",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            618,
+            17
+          ],
+          [
+            618,
+            947
+          ],
+          [
+            682,
+            17
+          ],
+          [
+            682,
+            947
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "種々に善巧方便し、",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            470,
+            60
+          ],
+          [
+            470,
+            940
+          ],
+          [
+            536,
+            60
+          ],
+          [
+            536,
+            940
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "われらが無上の信心を、",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            326,
+            0
+          ],
+          [
+            326,
+            944
+          ],
+          [
+            388,
+            0
+          ],
+          [
+            388,
+            944
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "發起せしめたまひけり。",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            581
+          ],
+          [
+            171,
+            977
+          ],
+          [
+            237,
+            581
+          ],
+          [
+            237,
+            977
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "『高僧和讃』",
+        "isTextline": "true",
+        "confidence": 0.922,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3776,
+    "img_height": 1369,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.001.a.jpg",
+    "img_name": "f_002.001.a.jpg"
+  }
+}

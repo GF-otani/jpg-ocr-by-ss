@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3664,
+            0
+          ],
+          [
+            3664,
+            1271
+          ],
+          [
+            3747,
+            0
+          ],
+          [
+            3747,
+            1271
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "些かの洋風の建物が、其少しは",
+        "isTextline": "true",
+        "confidence": 0.792,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3530,
+            0
+          ],
+          [
+            3530,
+            1269
+          ],
+          [
+            3617,
+            0
+          ],
+          [
+            3617,
+            1269
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "形だけ全く、其多くは半ば崩れて、",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3405,
+            0
+          ],
+          [
+            3405,
+            1265
+          ],
+          [
+            3488,
+            0
+          ],
+          [
+            3488,
+            1265
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "彼方此方に二三四五、殘つてある",
+        "isTextline": "true",
+        "confidence": 0.817,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3275,
+            0
+          ],
+          [
+            3275,
+            1267
+          ],
+          [
+            3358,
+            0
+          ],
+          [
+            3358,
+            1267
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "外、一面、茲も矢張、廢瓦殘灰の",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3142,
+            0
+          ],
+          [
+            3142,
+            1268
+          ],
+          [
+            3227,
+            0
+          ],
+          [
+            3227,
+            1268
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "野にすぎなかつた。殊に東京より",
+        "isTextline": "true",
+        "confidence": 0.832,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3015,
+            0
+          ],
+          [
+            3015,
+            1272
+          ],
+          [
+            3097,
+            0
+          ],
+          [
+            3097,
+            1272
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "も慘めに覺ゆるのは、まだ跡片付",
+        "isTextline": "true",
+        "confidence": 0.772,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2885,
+            0
+          ],
+          [
+            2885,
+            1268
+          ],
+          [
+            2970,
+            0
+          ],
+          [
+            2970,
+            1268
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "が出來ぬ。堆くなつてゐる煉瓦の",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2751,
+            0
+          ],
+          [
+            2751,
+            1274
+          ],
+          [
+            2832,
+            0
+          ],
+          [
+            2832,
+            1274
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "中に、猶ほ幾人の屍があるか分ら",
+        "isTextline": "true",
+        "confidence": 0.816,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2620,
+            0
+          ],
+          [
+            2620,
+            1267
+          ],
+          [
+            2704,
+            0
+          ],
+          [
+            2704,
+            1267
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ぬ。死臭は横濱一面に漲つてゐる",
+        "isTextline": "true",
+        "confidence": 0.798,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2494,
+            0
+          ],
+          [
+            2494,
+            1270
+          ],
+          [
+            2576,
+            0
+          ],
+          [
+            2576,
+            1270
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "私は一一これを吊ふことができぬ",
+        "isTextline": "true",
+        "confidence": 0.828,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            0
+          ],
+          [
+            2362,
+            1234
+          ],
+          [
+            2445,
+            0
+          ],
+          [
+            2445,
+            1234
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "七百年の前、養和の頃の飢饉に、",
+        "isTextline": "true",
+        "confidence": 0.826,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2231,
+            0
+          ],
+          [
+            2231,
+            1276
+          ],
+          [
+            2315,
+            0
+          ],
+          [
+            2315,
+            1276
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "死者、都の巷に滿ちた時、仁和寺",
+        "isTextline": "true",
+        "confidence": 0.684,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2098,
+            0
+          ],
+          [
+            2098,
+            1274
+          ],
+          [
+            2181,
+            0
+          ],
+          [
+            2181,
+            1274
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "の隆曉は、其屍の一一の額に阿字",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1970,
+            0
+          ],
+          [
+            1970,
+            1242
+          ],
+          [
+            2055,
+            0
+          ],
+          [
+            2055,
+            1242
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "を書いて佛緣を結ばしめられた。",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1839,
+            0
+          ],
+          [
+            1839,
+            1237
+          ],
+          [
+            1922,
+            0
+          ],
+          [
+            1922,
+            1237
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "四五兩月の間に、京都だけにて、",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1706,
+            0
+          ],
+          [
+            1706,
+            1274
+          ],
+          [
+            1788,
+            0
+          ],
+          [
+            1788,
+            1274
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "其屍の數が四萬二千三百に餘つた",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1579,
+            0
+          ],
+          [
+            1579,
+            1279
+          ],
+          [
+            1657,
+            0
+          ],
+          [
+            1657,
+            1279
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "とのことであつた。私に此誠がな",
+        "isTextline": "true",
+        "confidence": 0.781,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1448,
+            0
+          ],
+          [
+            1448,
+            1280
+          ],
+          [
+            1532,
+            0
+          ],
+          [
+            1532,
+            1280
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "い。私は只靜に御名を稱へつゝ巡",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1343,
+            0
+          ],
+          [
+            1343,
+            195
+          ],
+          [
+            1416,
+            0
+          ],
+          [
+            1416,
+            195
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "つた。",
+        "isTextline": "true",
+        "confidence": 0.308,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1184,
+            28
+          ],
+          [
+            1184,
+            1264
+          ],
+          [
+            1268,
+            28
+          ],
+          [
+            1268,
+            1264
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "公園に東本願寺の出張所があつ",
+        "isTextline": "true",
+        "confidence": 0.781,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1056,
+            0
+          ],
+          [
+            1056,
+            1263
+          ],
+          [
+            1145,
+            0
+          ],
+          [
+            1145,
+            1263
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "た。皆が矢張、眠らず休まず働い",
+        "isTextline": "true",
+        "confidence": 0.801,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            925,
+            0
+          ],
+          [
+            925,
+            1275
+          ],
+          [
+            1006,
+            0
+          ],
+          [
+            1006,
+            1275
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "てゐられた。梅ケ枝町にあつた本",
+        "isTextline": "true",
+        "confidence": 0.822,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            792,
+            0
+          ],
+          [
+            792,
+            1271
+          ],
+          [
+            877,
+            0
+          ],
+          [
+            877,
+            1271
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "願寺別院が全く燒けて、御本尊も",
+        "isTextline": "true",
+        "confidence": 0.818,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            666,
+            0
+          ],
+          [
+            666,
+            1270
+          ],
+          [
+            746,
+            0
+          ],
+          [
+            746,
+            1270
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "祖影も見えたまはぬことは恐多い",
+        "isTextline": "true",
+        "confidence": 0.798,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            536,
+            0
+          ],
+          [
+            536,
+            1242
+          ],
+          [
+            618,
+            0
+          ],
+          [
+            618,
+            1242
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ことであつた。出張所を辭して、",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            0
+          ],
+          [
+            407,
+            1235
+          ],
+          [
+            490,
+            0
+          ],
+          [
+            490,
+            1235
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "港橋をすぎ、三春町までいつた。",
+        "isTextline": "true",
+        "confidence": 0.822,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            271,
+            0
+          ],
+          [
+            271,
+            1272
+          ],
+          [
+            355,
+            0
+          ],
+          [
+            355,
+            1272
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "道行く人が愈々稀であつて、寂し",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            141,
+            0
+          ],
+          [
+            141,
+            717
+          ],
+          [
+            221,
+            0
+          ],
+          [
+            221,
+            717
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "さ申樣がなかつた。",
+        "isTextline": "true",
+        "confidence": 0.787,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            13,
+            24
+          ],
+          [
+            13,
+            1275
+          ],
+          [
+            93,
+            24
+          ],
+          [
+            93,
+            1275
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "西に日の傾く頃、辛うじて汽車",
+        "isTextline": "true",
+        "confidence": 0.773,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3807,
+    "img_height": 1342,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.007.d.jpg",
+    "img_name": "f_002.007.d.jpg"
+  }
+}

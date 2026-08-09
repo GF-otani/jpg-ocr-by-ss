@@ -57,6 +57,7 @@ def write_tei_xml(api, project, xml_path: Path):
     facsimile = ET.SubElement(root, q("facsimile"))
     text = ET.SubElement(root, q("text"))
     body = ET.SubElement(text, q("body"))
+    body_div = ET.SubElement(body, q("div"), {"type": "body"})
 
     ordered = sorted(project["regions"], key=lambda item: int(item.get("order", 0)))
     total = api._count_batch_tasks(ordered)
@@ -66,7 +67,7 @@ def write_tei_xml(api, project, xml_path: Path):
     for page_index, page_path in enumerate(api.pages):
         page_number = page_index + 1
         page_id = f"{file_id}.{page_number:03}"
-        ET.SubElement(body, q("pb"), {"facs": f"#{page_id}"})
+        ET.SubElement(body_div, q("pb"), {"facs": f"#{page_id}"})
 
         with Image.open(page_path) as image:
             page_width, page_height = image.size
@@ -113,7 +114,7 @@ def write_tei_xml(api, project, xml_path: Path):
                                 "lrx": str(ulx + line_width), "lry": str(uly + line_height),
                             },
                         )
-                        lb = ET.SubElement(body, q("lb"), {"n": line_id, "facs": f"#{line_id}"})
+                        lb = ET.SubElement(body_div, q("lb"), {"n": line_id, "facs": f"#{line_id}"})
                         lb.tail = line["text"]
                 except Exception as error:
                     errors.append(f"画像{page_number} {region.get('name', range_code)}: {error}")
@@ -122,6 +123,6 @@ def write_tei_xml(api, project, xml_path: Path):
                 api._set_progress(completed, total, errors=list(errors))
 
     ET.indent(root, space="  ")
-    indent_tei_body(body)
+    indent_tei_body(body_div)
     ET.ElementTree(root).write(xml_path, encoding="utf-8", xml_declaration=True, short_empty_elements=True)
     return errors

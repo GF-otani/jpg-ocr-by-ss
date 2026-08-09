@@ -1,0 +1,740 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3651,
+            184
+          ],
+          [
+            3651,
+            1153
+          ],
+          [
+            3782,
+            184
+          ],
+          [
+            3782,
+            1153
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "『大經』の本義(一)",
+        "isTextline": "true",
+        "confidence": 0.817,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3524,
+            742
+          ],
+          [
+            3524,
+            1202
+          ],
+          [
+            3586,
+            742
+          ],
+          [
+            3586,
+            1202
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "多田鼎",
+        "isTextline": "true",
+        "confidence": 0.756,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3386,
+            155
+          ],
+          [
+            3386,
+            1270
+          ],
+          [
+            3454,
+            155
+          ],
+          [
+            3454,
+            1270
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "それ眞實の教をあらはさば、すなはち",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3276,
+            89
+          ],
+          [
+            3276,
+            1278
+          ],
+          [
+            3355,
+            89
+          ],
+          [
+            3355,
+            1278
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "『大無量壽經』是なり。-『本典』",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3081,
+            187
+          ],
+          [
+            3081,
+            1172
+          ],
+          [
+            3196,
+            187
+          ],
+          [
+            3196,
+            1172
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一、佛の眞實の來現",
+        "isTextline": "true",
+        "confidence": 0.785,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2904,
+            126
+          ],
+          [
+            2904,
+            1346
+          ],
+          [
+            2991,
+            126
+          ],
+          [
+            2991,
+            1346
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "私共は先づ第一に自分を大切に",
+        "isTextline": "true",
+        "confidence": 0.933,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2784,
+            47
+          ],
+          [
+            2784,
+            340
+          ],
+          [
+            2856,
+            47
+          ],
+          [
+            2856,
+            340
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "したい。",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2647,
+            154
+          ],
+          [
+            2647,
+            1355
+          ],
+          [
+            2734,
+            154
+          ],
+          [
+            2734,
+            1355
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "此世にあつて、私共の務めねば",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2521,
+            56
+          ],
+          [
+            2521,
+            1357
+          ],
+          [
+            2600,
+            56
+          ],
+          [
+            2600,
+            1357
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ならぬことは、極めて多い。兒と",
+        "isTextline": "true",
+        "confidence": 0.922,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2385,
+            60
+          ],
+          [
+            2385,
+            1368
+          ],
+          [
+            2470,
+            60
+          ],
+          [
+            2470,
+            1368
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "なつては、親に篤くつかへねばな",
+        "isTextline": "true",
+        "confidence": 0.926,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2257,
+            0
+          ],
+          [
+            2257,
+            1368
+          ],
+          [
+            2346,
+            0
+          ],
+          [
+            2346,
+            1368
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "らぬ。親となつては兒を懇にそだ",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2126,
+            63
+          ],
+          [
+            2126,
+            1366
+          ],
+          [
+            2207,
+            63
+          ],
+          [
+            2207,
+            1366
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "てねばならぬ。 民となつては君に",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1989,
+            0
+          ],
+          [
+            1989,
+            1381
+          ],
+          [
+            2081,
+            0
+          ],
+          [
+            2081,
+            1381
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一順ひ、主となつては下をいつくし",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1861,
+            67
+          ],
+          [
+            1861,
+            1368
+          ],
+          [
+            1948,
+            67
+          ],
+          [
+            1948,
+            1368
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "み、夫となつては妻を愛し、妻と",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1735,
+            72
+          ],
+          [
+            1735,
+            1332
+          ],
+          [
+            1818,
+            72
+          ],
+          [
+            1818,
+            1332
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "なつては夫をたすけ、兄弟朋友、",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1599,
+            0
+          ],
+          [
+            1599,
+            1381
+          ],
+          [
+            1693,
+            0
+          ],
+          [
+            1693,
+            1381
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一國家、社會、一羽の鷄にも、一頭",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1471,
+            83
+          ],
+          [
+            1471,
+            1383
+          ],
+          [
+            1555,
+            83
+          ],
+          [
+            1555,
+            1383
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "の豚にも、自分一人としての役目",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1339,
+            89
+          ],
+          [
+            1339,
+            1381
+          ],
+          [
+            1425,
+            89
+          ],
+          [
+            1425,
+            1381
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "を疎かにしてはならぬ。私共の果",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1210,
+            80
+          ],
+          [
+            1210,
+            1388
+          ],
+          [
+            1295,
+            80
+          ],
+          [
+            1295,
+            1388
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "たすべき義務には、殆ど量がない。",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1078,
+            95
+          ],
+          [
+            1078,
+            1384
+          ],
+          [
+            1162,
+            95
+          ],
+          [
+            1162,
+            1384
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "このなかに、先づ第一に大切にせ",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            947,
+            96
+          ],
+          [
+            947,
+            1392
+          ],
+          [
+            1032,
+            96
+          ],
+          [
+            1032,
+            1392
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ねばならぬのは、自分に對する義",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            816,
+            82
+          ],
+          [
+            816,
+            1387
+          ],
+          [
+            901,
+            82
+          ],
+          [
+            901,
+            1387
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "務である。即ち自分を重んずるこ",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            690,
+            101
+          ],
+          [
+            690,
+            1396
+          ],
+          [
+            771,
+            101
+          ],
+          [
+            771,
+            1396
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "とである。數多の役目を全うせね",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            560,
+            90
+          ],
+          [
+            560,
+            1396
+          ],
+          [
+            639,
+            90
+          ],
+          [
+            639,
+            1396
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ばならぬ役者たる此自分、此大な",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            430,
+            94
+          ],
+          [
+            430,
+            1351
+          ],
+          [
+            509,
+            94
+          ],
+          [
+            509,
+            1351
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "る天地の間に二つとない此自分、",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            296,
+            84
+          ],
+          [
+            296,
+            1398
+          ],
+          [
+            382,
+            84
+          ],
+          [
+            382,
+            1398
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "此自分を毀しては新たに自分を見",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            99
+          ],
+          [
+            172,
+            1404
+          ],
+          [
+            251,
+            99
+          ],
+          [
+            251,
+            1404
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "つけることのできぬ此自分。此自",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            39,
+            89
+          ],
+          [
+            39,
+            1403
+          ],
+          [
+            122,
+            89
+          ],
+          [
+            122,
+            1403
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "分を粗末にしてはならぬ。此自分",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3860,
+    "img_height": 1421,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.002.e.jpg",
+    "img_name": "jpg.002.e.jpg"
+  }
+}

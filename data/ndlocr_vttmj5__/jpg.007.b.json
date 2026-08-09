@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3674,
+            0
+          ],
+          [
+            3674,
+            1345
+          ],
+          [
+            3758,
+            0
+          ],
+          [
+            3758,
+            1345
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一つと善い處へ往くのだ」と申した。",
+        "isTextline": "true",
+        "confidence": 0.804,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3543,
+            102
+          ],
+          [
+            3543,
+            1307
+          ],
+          [
+            3630,
+            102
+          ],
+          [
+            3630,
+            1307
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "此語が私にはありがたかつた。",
+        "isTextline": "true",
+        "confidence": 0.809,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3413,
+            0
+          ],
+          [
+            3413,
+            1354
+          ],
+          [
+            3496,
+            0
+          ],
+          [
+            3496,
+            1354
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "彼の命日は七月十四日である。世",
+        "isTextline": "true",
+        "confidence": 0.828,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3283,
+            0
+          ],
+          [
+            3283,
+            1353
+          ],
+          [
+            3371,
+            0
+          ],
+          [
+            3371,
+            1353
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一の人の眼には、銅のやうな彼の姿",
+        "isTextline": "true",
+        "confidence": 0.779,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3158,
+            0
+          ],
+          [
+            3158,
+            1348
+          ],
+          [
+            3239,
+            0
+          ],
+          [
+            3239,
+            1348
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一は、大なる者には見えぬであらう",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3021,
+            0
+          ],
+          [
+            3021,
+            1342
+          ],
+          [
+            3106,
+            0
+          ],
+          [
+            3106,
+            1342
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "けれども佛は、大方、彼を愛でさ",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2900,
+            52
+          ],
+          [
+            2900,
+            784
+          ],
+          [
+            2974,
+            52
+          ],
+          [
+            2974,
+            784
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "せたまふであらう。",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2781,
+            380
+          ],
+          [
+            2781,
+            424
+          ],
+          [
+            2843,
+            380
+          ],
+          [
+            2843,
+            424
+          ]
+        ],
+        "id": 7,
+        "isVertical": "false",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.29,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2627,
+            78
+          ],
+          [
+            2627,
+            1310
+          ],
+          [
+            2710,
+            78
+          ],
+          [
+            2710,
+            1310
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "幸田驛から東に十町程離れて、",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2492,
+            21
+          ],
+          [
+            2492,
+            1353
+          ],
+          [
+            2580,
+            21
+          ],
+          [
+            2580,
+            1353
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "竹島の灣の見ゆる處に、深溝の里",
+        "isTextline": "true",
+        "confidence": 0.827,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2363,
+            0
+          ],
+          [
+            2363,
+            1357
+          ],
+          [
+            2449,
+            0
+          ],
+          [
+            2449,
+            1357
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "がある。本年一月十八日、茲で靜",
+        "isTextline": "true",
+        "confidence": 0.839,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2232,
+            0
+          ],
+          [
+            2232,
+            1346
+          ],
+          [
+            2322,
+            0
+          ],
+          [
+            2322,
+            1346
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一に終はられた河合きく子、此友の",
+        "isTextline": "true",
+        "confidence": 0.83,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2100,
+            63
+          ],
+          [
+            2100,
+            1345
+          ],
+          [
+            2184,
+            63
+          ],
+          [
+            2184,
+            1345
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ことも私は私共の記憶から消して",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1983,
+            43
+          ],
+          [
+            1983,
+            700
+          ],
+          [
+            2054,
+            43
+          ],
+          [
+            2054,
+            700
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "しまひたくない。",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1839,
+            135
+          ],
+          [
+            1839,
+            1357
+          ],
+          [
+            1927,
+            135
+          ],
+          [
+            1927,
+            1357
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "此友は此里の小學校長河合榮作",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1716,
+            0
+          ],
+          [
+            1716,
+            1349
+          ],
+          [
+            1797,
+            0
+          ],
+          [
+            1797,
+            1349
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一氏の妻であられた。其舅姑にまで",
+        "isTextline": "true",
+        "confidence": 0.809,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1581,
+            37
+          ],
+          [
+            1581,
+            1357
+          ],
+          [
+            1668,
+            37
+          ],
+          [
+            1668,
+            1357
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "傳はつてあつた法緣も、 久しく此",
+        "isTextline": "true",
+        "confidence": 0.803,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1452,
+            0
+          ],
+          [
+            1452,
+            1351
+          ],
+          [
+            1537,
+            0
+          ],
+          [
+            1537,
+            1351
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一友の上に及ばなかつたが、如何に",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1323,
+            1
+          ],
+          [
+            1323,
+            1353
+          ],
+          [
+            1404,
+            1
+          ],
+          [
+            1404,
+            1353
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "「心を盡くしても快くならなかつた",
+        "isTextline": "true",
+        "confidence": 0.828,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1186,
+            53
+          ],
+          [
+            1186,
+            1359
+          ],
+          [
+            1274,
+            53
+          ],
+          [
+            1274,
+            1359
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "其胸の病のために、此友は漸く心",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1064,
+            0
+          ],
+          [
+            1064,
+            1319
+          ],
+          [
+            1140,
+            0
+          ],
+          [
+            1140,
+            1319
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一を道に向けらるゝやうになつた。",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            930,
+            0
+          ],
+          [
+            930,
+            1360
+          ],
+          [
+            1012,
+            0
+          ],
+          [
+            1012,
+            1360
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "「私の同朋安達妻治君は、其隣人",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            798,
+            57
+          ],
+          [
+            798,
+            1359
+          ],
+          [
+            883,
+            57
+          ],
+          [
+            883,
+            1359
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "であつた。折々、此友の病床を訪",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            667,
+            57
+          ],
+          [
+            667,
+            1360
+          ],
+          [
+            748,
+            57
+          ],
+          [
+            748,
+            1360
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "うては、其聞いた處を傳へた。私",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            538,
+            51
+          ],
+          [
+            538,
+            1361
+          ],
+          [
+            624,
+            51
+          ],
+          [
+            624,
+            1361
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "が此友に初めて會うたのは、昨年",
+        "isTextline": "true",
+        "confidence": 0.829,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            406,
+            62
+          ],
+          [
+            406,
+            1359
+          ],
+          [
+            490,
+            62
+          ],
+          [
+            490,
+            1359
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の二月であつたが、初めて心を注",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            276,
+            63
+          ],
+          [
+            276,
+            1363
+          ],
+          [
+            359,
+            63
+          ],
+          [
+            359,
+            1363
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "いで法を語らせて頂いたのは、九",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            145,
+            0
+          ],
+          [
+            145,
+            1357
+          ],
+          [
+            231,
+            0
+          ],
+          [
+            231,
+            1357
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一月の三日、生ぬるい東風の吹きし",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            18,
+            57
+          ],
+          [
+            18,
+            1351
+          ],
+          [
+            96,
+            57
+          ],
+          [
+            96,
+            1351
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "きつた午後であつた。私は此友の",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3855,
+    "img_height": 1392,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.007.b.jpg",
+    "img_name": "jpg.007.b.jpg"
+  }
+}

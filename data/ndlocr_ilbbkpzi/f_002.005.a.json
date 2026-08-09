@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3668,
+            105
+          ],
+          [
+            3668,
+            1320
+          ],
+          [
+            3744,
+            105
+          ],
+          [
+            3744,
+            1320
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "電車を下りて、春木町に出た。",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3533,
+            16
+          ],
+          [
+            3533,
+            1353
+          ],
+          [
+            3618,
+            16
+          ],
+          [
+            3618,
+            1353
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "基督敎の中央會堂は、全く壞れて",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3402,
+            57
+          ],
+          [
+            3402,
+            1316
+          ],
+          [
+            3488,
+            57
+          ],
+          [
+            3488,
+            1316
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "あつた。森江書店の影が見えぬ。",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3279,
+            3
+          ],
+          [
+            3279,
+            1351
+          ],
+          [
+            3360,
+            3
+          ],
+          [
+            3360,
+            1351
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "麟祥院には障がないやうであつた",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3143,
+            51
+          ],
+          [
+            3143,
+            1355
+          ],
+          [
+            3228,
+            51
+          ],
+          [
+            3228,
+            1355
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "切通坂を下ると、下谷・淺草の燒",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3014,
+            26
+          ],
+          [
+            3014,
+            1321
+          ],
+          [
+            3103,
+            26
+          ],
+          [
+            3103,
+            1321
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "野原が、眼のまへに開けて來た。",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2885,
+            0
+          ],
+          [
+            2885,
+            1331
+          ],
+          [
+            2969,
+            0
+          ],
+          [
+            2969,
+            1331
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "此邊にさかえてゐた私の知人は、",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2752,
+            0
+          ],
+          [
+            2752,
+            1346
+          ],
+          [
+            2841,
+            0
+          ],
+          [
+            2841,
+            1346
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "皆燒かれた。路側には、追々に、",
+        "isTextline": "true",
+        "confidence": 0.818,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2624,
+            52
+          ],
+          [
+            2624,
+            1353
+          ],
+          [
+            2710,
+            52
+          ],
+          [
+            2710,
+            1353
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "小やかな飮食店、金物店、古着店",
+        "isTextline": "true",
+        "confidence": 0.827,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2497,
+            57
+          ],
+          [
+            2497,
+            1353
+          ],
+          [
+            2580,
+            57
+          ],
+          [
+            2580,
+            1353
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "などが出來かゝつてゐた。彼方に",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            47
+          ],
+          [
+            2362,
+            1355
+          ],
+          [
+            2447,
+            47
+          ],
+          [
+            2447,
+            1355
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "は二三人頻に何かを灰の中で探し",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2233,
+            57
+          ],
+          [
+            2233,
+            1357
+          ],
+          [
+            2317,
+            57
+          ],
+          [
+            2317,
+            1357
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "てゐる。此方では燒けさびた亞鉛",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2107,
+            0
+          ],
+          [
+            2107,
+            1356
+          ],
+          [
+            2188,
+            0
+          ],
+          [
+            2188,
+            1356
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一板を短き柱に打つけてゐる。草鞋",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1976,
+            0
+          ],
+          [
+            1976,
+            1356
+          ],
+          [
+            2061,
+            0
+          ],
+          [
+            2061,
+            1356
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "で走る人、靴で急ぐ人、下駄の人",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1844,
+            0
+          ],
+          [
+            1844,
+            1351
+          ],
+          [
+            1930,
+            0
+          ],
+          [
+            1930,
+            1351
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "荷車に乘つて、自轉車に曳かせて",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1713,
+            54
+          ],
+          [
+            1713,
+            1350
+          ],
+          [
+            1796,
+            54
+          ],
+          [
+            1796,
+            1350
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ゆく人、馬車の人、自働車の人、",
+        "isTextline": "true",
+        "confidence": 0.802,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1589,
+            0
+          ],
+          [
+            1589,
+            1359
+          ],
+          [
+            1670,
+            0
+          ],
+          [
+            1670,
+            1359
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "色々樣々な人が通る。さうして誰",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            0
+          ],
+          [
+            1455,
+            1358
+          ],
+          [
+            1539,
+            0
+          ],
+          [
+            1539,
+            1358
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "も皆傍目もふらずに、些とでも觸",
+        "isTextline": "true",
+        "confidence": 0.83,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1325,
+            57
+          ],
+          [
+            1325,
+            1357
+          ],
+          [
+            1408,
+            57
+          ],
+          [
+            1408,
+            1357
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "らば殺しさうな勢を以て、只自分",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1195,
+            0
+          ],
+          [
+            1195,
+            1329
+          ],
+          [
+            1280,
+            0
+          ],
+          [
+            1280,
+            1329
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一の的のみを見つめてゐるが如く、",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1066,
+            0
+          ],
+          [
+            1066,
+            1347
+          ],
+          [
+            1149,
+            0
+          ],
+          [
+            1149,
+            1347
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "默々として命がけになつて動いて",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            948,
+            52
+          ],
+          [
+            948,
+            265
+          ],
+          [
+            1014,
+            52
+          ],
+          [
+            1014,
+            265
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ゐた。",
+        "isTextline": "true",
+        "confidence": 0.672,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            803,
+            106
+          ],
+          [
+            803,
+            1350
+          ],
+          [
+            890,
+            106
+          ],
+          [
+            890,
+            1350
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "私は淺草の藏前に出た。高等工",
+        "isTextline": "true",
+        "confidence": 0.829,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            0
+          ],
+          [
+            679,
+            1351
+          ],
+          [
+            762,
+            0
+          ],
+          [
+            762,
+            1351
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "業學校も燒けてゐた。私は往來か",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            0
+          ],
+          [
+            542,
+            1349
+          ],
+          [
+            628,
+            0
+          ],
+          [
+            628,
+            1349
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ら横道に入り、碎けた煉瓦や燒瓦",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            418,
+            39
+          ],
+          [
+            418,
+            1352
+          ],
+          [
+            500,
+            39
+          ],
+          [
+            500,
+            1352
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の間をまはつて、知人の家の燒跡",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            0
+          ],
+          [
+            286,
+            1356
+          ],
+          [
+            372,
+            0
+          ],
+          [
+            372,
+            1356
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "をさがした。然るに何といふ思寄",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            0
+          ],
+          [
+            162,
+            1317
+          ],
+          [
+            241,
+            0
+          ],
+          [
+            241,
+            1317
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "らぬことぞ。沙漠の花のやうに、",
+        "isTextline": "true",
+        "confidence": 0.811,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            28,
+            38
+          ],
+          [
+            28,
+            1351
+          ],
+          [
+            110,
+            38
+          ],
+          [
+            110,
+            1351
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "其廢瓦殘灰の中に、雪の如く白き",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3809,
+    "img_height": 1361,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.005.a.jpg",
+    "img_name": "f_002.005.a.jpg"
+  }
+}

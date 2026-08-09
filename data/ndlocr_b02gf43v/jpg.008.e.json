@@ -1,0 +1,896 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3744,
+            44
+          ],
+          [
+            3744,
+            1365
+          ],
+          [
+            3828,
+            44
+          ],
+          [
+            3828,
+            1365
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "堂に集へる村の人々に語つた。尊",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3592,
+            0
+          ],
+          [
+            3592,
+            1049
+          ],
+          [
+            3714,
+            0
+          ],
+          [
+            3714,
+            1049
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "き思が私の胸に溢れた。(",
+        "isTextline": "true",
+        "confidence": 0.762,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3588,
+            1314
+          ],
+          [
+            3588,
+            1353
+          ],
+          [
+            3718,
+            1314
+          ],
+          [
+            3718,
+            1353
+          ]
+        ],
+        "id": 2,
+        "isVertical": "false",
+        "text": "({",
+        "isTextline": "true",
+        "confidence": 0.612,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3585,
+            1056
+          ],
+          [
+            3585,
+            1282
+          ],
+          [
+            3646,
+            1056
+          ],
+          [
+            3646,
+            1282
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "八、一九",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3350,
+            224
+          ],
+          [
+            3350,
+            1059
+          ],
+          [
+            3475,
+            224
+          ],
+          [
+            3475,
+            1059
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "扉を開いて",
+        "isTextline": "true",
+        "confidence": 0.745,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3244,
+            840
+          ],
+          [
+            3244,
+            1302
+          ],
+          [
+            3304,
+            840
+          ],
+          [
+            3304,
+            1302
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "多田鼎",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3070,
+            346
+          ],
+          [
+            3070,
+            963
+          ],
+          [
+            3147,
+            346
+          ],
+          [
+            3147,
+            963
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一、箸の占ひ",
+        "isTextline": "true",
+        "confidence": 0.699,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2959,
+            0
+          ],
+          [
+            2959,
+            1369
+          ],
+          [
+            3022,
+            0
+          ],
+          [
+            3022,
+            1369
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "世の人々が、どうもあてにならぬ。夫にわか",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2866,
+            0
+          ],
+          [
+            2866,
+            1354
+          ],
+          [
+            2933,
+            0
+          ],
+          [
+            2933,
+            1354
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "れてから、盆々此恩がふかい。そこで自分一",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2779,
+            39
+          ],
+          [
+            2779,
+            1371
+          ],
+          [
+            2845,
+            39
+          ],
+          [
+            2845,
+            1371
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "人で何事も捌きをつけてゆかねばならぬので",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2692,
+            0
+          ],
+          [
+            2692,
+            1375
+          ],
+          [
+            2757,
+            0
+          ],
+          [
+            2757,
+            1375
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "あるが、さて愚かな女の身として、折々、解",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2604,
+            51
+          ],
+          [
+            2604,
+            1372
+          ],
+          [
+            2669,
+            51
+          ],
+          [
+            2669,
+            1372
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "決に困ることがある。例へば座敷一室をたて",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2517,
+            57
+          ],
+          [
+            2517,
+            1370
+          ],
+          [
+            2578,
+            57
+          ],
+          [
+            2578,
+            1370
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "るとしても、建てゝ善いか惡いか、きまりが",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2426,
+            68
+          ],
+          [
+            2426,
+            1365
+          ],
+          [
+            2491,
+            68
+          ],
+          [
+            2491,
+            1365
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "つかぬ。そこで箸をたてる。その倒れやうに",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2338,
+            67
+          ],
+          [
+            2338,
+            1375
+          ],
+          [
+            2402,
+            67
+          ],
+          [
+            2402,
+            1375
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "よつて、事をきめることにしてゐる。私は御",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2252,
+            50
+          ],
+          [
+            2252,
+            1377
+          ],
+          [
+            2316,
+            50
+          ],
+          [
+            2316,
+            1377
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "本願の御救については、些かも疑つてはをら",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2166,
+            45
+          ],
+          [
+            2166,
+            1378
+          ],
+          [
+            2231,
+            45
+          ],
+          [
+            2231,
+            1378
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ぬが、此事は如何であらうか、差支ないであ",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2077,
+            71
+          ],
+          [
+            2077,
+            1381
+          ],
+          [
+            2142,
+            71
+          ],
+          [
+            2142,
+            1381
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "らうか、と或女性から尋ねられました。如何",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1990,
+            53
+          ],
+          [
+            1990,
+            1380
+          ],
+          [
+            2054,
+            53
+          ],
+          [
+            2054,
+            1380
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "やうに答へたらば宜いでありませうか。-",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1903,
+            46
+          ],
+          [
+            1903,
+            814
+          ],
+          [
+            1967,
+            46
+          ],
+          [
+            1967,
+            814
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "(七、二三、西加茂、一同朋)",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1757,
+            145
+          ],
+          [
+            1757,
+            1367
+          ],
+          [
+            1831,
+            145
+          ],
+          [
+            1831,
+            1367
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "是は眞宗の一人としてゞはない",
+        "isTextline": "true",
+        "confidence": 0.92,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1627,
+            76
+          ],
+          [
+            1627,
+            1337
+          ],
+          [
+            1702,
+            76
+          ],
+          [
+            1702,
+            1337
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一人間としての問題であります。",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1491,
+            62
+          ],
+          [
+            1491,
+            1370
+          ],
+          [
+            1575,
+            62
+          ],
+          [
+            1575,
+            1370
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "事が小さいというて、晒つておか",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1369,
+            63
+          ],
+          [
+            1369,
+            1072
+          ],
+          [
+            1442,
+            63
+          ],
+          [
+            1442,
+            1072
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "るべき話ではありませぬ。",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1233,
+            153
+          ],
+          [
+            1233,
+            1385
+          ],
+          [
+            1317,
+            153
+          ],
+          [
+            1317,
+            1385
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "先づ其女性が、當てにすべき人",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1099,
+            57
+          ],
+          [
+            1099,
+            1373
+          ],
+          [
+            1183,
+            57
+          ],
+          [
+            1183,
+            1373
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "が一人もないといひながら、箸の",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            972,
+            58
+          ],
+          [
+            972,
+            1376
+          ],
+          [
+            1049,
+            58
+          ],
+          [
+            1049,
+            1376
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "動き方を當てにするといふことは",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            0
+          ],
+          [
+            842,
+            1379
+          ],
+          [
+            922,
+            0
+          ],
+          [
+            922,
+            1379
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一本當ではありませぬ。人間は箸よ",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            9
+          ],
+          [
+            714,
+            1385
+          ],
+          [
+            788,
+            9
+          ],
+          [
+            788,
+            1385
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一り劣つた者ではない、箸を信用す",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            575,
+            80
+          ],
+          [
+            575,
+            1382
+          ],
+          [
+            660,
+            80
+          ],
+          [
+            660,
+            1382
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "る程の者ならば、其前に先づ人間",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            450,
+            71
+          ],
+          [
+            450,
+            1377
+          ],
+          [
+            530,
+            71
+          ],
+          [
+            530,
+            1377
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "を信ぜねばなりませぬ。「それはさ",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            321,
+            71
+          ],
+          [
+            321,
+            1381
+          ],
+          [
+            399,
+            71
+          ],
+          [
+            399,
+            1381
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "うであらうが、但し人間には惡意",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            191,
+            32
+          ],
+          [
+            191,
+            1372
+          ],
+          [
+            273,
+            32
+          ],
+          [
+            273,
+            1372
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "が多い箸には惡意がない」といふ",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            64,
+            70
+          ],
+          [
+            64,
+            1372
+          ],
+          [
+            145,
+            70
+          ],
+          [
+            145,
+            1372
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "かもしれませぬが、惡意がないと",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3858,
+    "img_height": 1420,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.008.e.jpg",
+    "img_name": "jpg.008.e.jpg"
+  }
+}

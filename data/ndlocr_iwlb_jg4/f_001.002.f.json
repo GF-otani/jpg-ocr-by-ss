@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3788,
+            3
+          ],
+          [
+            3788,
+            1319
+          ],
+          [
+            3871,
+            3
+          ],
+          [
+            3871,
+            1319
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "を虐めてはならぬ。此自分を毀し",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3653,
+            0
+          ],
+          [
+            3653,
+            1323
+          ],
+          [
+            3739,
+            0
+          ],
+          [
+            3739,
+            1323
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "てはならぬ。此自分をば、夢のや",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3522,
+            0
+          ],
+          [
+            3522,
+            1297
+          ],
+          [
+            3604,
+            0
+          ],
+          [
+            3604,
+            1297
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "うな樂だけで醉はせてはならぬ。",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3388,
+            19
+          ],
+          [
+            3388,
+            1327
+          ],
+          [
+            3470,
+            19
+          ],
+          [
+            3470,
+            1327
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "これを覺めさせ、 これを引き立て",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3253,
+            0
+          ],
+          [
+            3253,
+            1354
+          ],
+          [
+            3336,
+            0
+          ],
+          [
+            3336,
+            1354
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "て、永久の榮光に生まれさせねば、",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3130,
+            31
+          ],
+          [
+            3130,
+            327
+          ],
+          [
+            3201,
+            31
+          ],
+          [
+            3201,
+            327
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ならぬ。",
+        "isTextline": "true",
+        "confidence": 0.681,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2988,
+            116
+          ],
+          [
+            2988,
+            1345
+          ],
+          [
+            3072,
+            116
+          ],
+          [
+            3072,
+            1345
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "尼了然の話は、いつも私の心を",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2859,
+            0
+          ],
+          [
+            2859,
+            1350
+          ],
+          [
+            2944,
+            0
+          ],
+          [
+            2944,
+            1350
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "鞭つてくれる。此人は二百年前の",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2727,
+            0
+          ],
+          [
+            2727,
+            1348
+          ],
+          [
+            2809,
+            0
+          ],
+          [
+            2809,
+            1348
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "「都の豐かな生活をすてゝ江戶に入",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2594,
+            38
+          ],
+          [
+            2594,
+            1360
+          ],
+          [
+            2680,
+            38
+          ],
+          [
+            2680,
+            1360
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "り、初めに鐵牛禪師をたづね、次",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2465,
+            0
+          ],
+          [
+            2465,
+            1359
+          ],
+          [
+            2549,
+            0
+          ],
+          [
+            2549,
+            1359
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一に白翁禪師にまみえたが、何れも",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2332,
+            0
+          ],
+          [
+            2332,
+            1367
+          ],
+          [
+            2417,
+            0
+          ],
+          [
+            2417,
+            1367
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "了然の風容の美いために、其を弟",
+        "isTextline": "true",
+        "confidence": 0.842,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2200,
+            51
+          ],
+          [
+            2200,
+            1319
+          ],
+          [
+            2285,
+            51
+          ],
+          [
+            2285,
+            1319
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "子とすることを許されなかつた。",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2071,
+            53
+          ],
+          [
+            2071,
+            1360
+          ],
+          [
+            2154,
+            53
+          ],
+          [
+            2154,
+            1360
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "そこで了然は民家に入つて鐵をや",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1942,
+            56
+          ],
+          [
+            1942,
+            1371
+          ],
+          [
+            2026,
+            56
+          ],
+          [
+            2026,
+            1371
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "き、 再",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1806,
+            0
+          ],
+          [
+            1806,
+            1371
+          ],
+          [
+            1890,
+            0
+          ],
+          [
+            1890,
+            1371
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一び白翁禪師に參つた。禪師は其志",
+        "isTextline": "true",
+        "confidence": 0.826,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1675,
+            0
+          ],
+          [
+            1675,
+            1367
+          ],
+          [
+            1762,
+            0
+          ],
+          [
+            1762,
+            1367
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "」の篤いのを見て、初めて其門に入",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1547,
+            53
+          ],
+          [
+            1547,
+            1358
+          ],
+          [
+            1632,
+            53
+          ],
+          [
+            1632,
+            1358
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ることをゆるされた。「いけるよに",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1416,
+            55
+          ],
+          [
+            1416,
+            1368
+          ],
+          [
+            1497,
+            55
+          ],
+          [
+            1497,
+            1368
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "すてゝたくみやうからまし、つひ",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1283,
+            0
+          ],
+          [
+            1283,
+            1378
+          ],
+          [
+            1368,
+            0
+          ],
+          [
+            1368,
+            1378
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "「のたきゞとおもはざりせば」とは、",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1150,
+            62
+          ],
+          [
+            1150,
+            1335
+          ],
+          [
+            1234,
+            62
+          ],
+          [
+            1234,
+            1335
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "其折の思をのべた一首であつた。",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1022,
+            0
+          ],
+          [
+            1022,
+            1375
+          ],
+          [
+            1108,
+            0
+          ],
+          [
+            1108,
+            1375
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "二何といふ勇さであらうか。私共は",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            891,
+            0
+          ],
+          [
+            891,
+            1380
+          ],
+          [
+            971,
+            0
+          ],
+          [
+            971,
+            1380
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "「何とぞ了然のやうに、自分を愛し",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            762,
+            75
+          ],
+          [
+            762,
+            1382
+          ],
+          [
+            845,
+            75
+          ],
+          [
+            845,
+            1382
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "たい。 赤尾の道宗は、 師の蓮如上",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            629,
+            0
+          ],
+          [
+            629,
+            1386
+          ],
+          [
+            715,
+            0
+          ],
+          [
+            715,
+            1386
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "二人に別れてから、自分の生活の弛",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            503,
+            76
+          ],
+          [
+            503,
+            1375
+          ],
+          [
+            577,
+            76
+          ],
+          [
+            577,
+            1375
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "まむことを恐れて、自身を警める",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            369,
+            88
+          ],
+          [
+            369,
+            1386
+          ],
+          [
+            452,
+            88
+          ],
+          [
+            452,
+            1386
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ために、自ら廿一個條の『思立』を",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            242,
+            72
+          ],
+          [
+            242,
+            1390
+          ],
+          [
+            324,
+            72
+          ],
+          [
+            324,
+            1390
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "かき、其なかに幾度も、我心、我",
+        "isTextline": "true",
+        "confidence": 0.839,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            107,
+            47
+          ],
+          [
+            107,
+            1387
+          ],
+          [
+            193,
+            47
+          ],
+          [
+            193,
+            1387
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "心よと自分を呼び上げては、怠ら",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3987,
+    "img_height": 1414,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.002.f.jpg",
+    "img_name": "f_001.002.f.jpg"
+  }
+}

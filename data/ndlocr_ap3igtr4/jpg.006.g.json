@@ -1,0 +1,844 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3745,
+            53
+          ],
+          [
+            3745,
+            1283
+          ],
+          [
+            3805,
+            53
+          ],
+          [
+            3805,
+            1283
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "いふ悲い事でありませう。其おかあさまは",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3633,
+            0
+          ],
+          [
+            3633,
+            1287
+          ],
+          [
+            3695,
+            0
+          ],
+          [
+            3695,
+            1287
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": ")多分、糊口のためからであらうと思ひます",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3514,
+            0
+          ],
+          [
+            3514,
+            1291
+          ],
+          [
+            3577,
+            0
+          ],
+          [
+            3577,
+            1291
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一が、只今、此町の停車場の附近にゐて、常",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3401,
+            0
+          ],
+          [
+            3401,
+            1290
+          ],
+          [
+            3466,
+            0
+          ],
+          [
+            3466,
+            1290
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一並でない醜い商賣をしてゐるとの事であり",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3291,
+            0
+          ],
+          [
+            3291,
+            1296
+          ],
+          [
+            3356,
+            0
+          ],
+          [
+            3356,
+            1296
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ます。私は之を聞いて、ぢつとしてはゐら",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3181,
+            45
+          ],
+          [
+            3181,
+            1268
+          ],
+          [
+            3247,
+            45
+          ],
+          [
+            3247,
+            1268
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "れませぬ。今から其おかあさまを尋ねて、",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3059,
+            0
+          ],
+          [
+            3059,
+            1298
+          ],
+          [
+            3123,
+            0
+          ],
+          [
+            3123,
+            1298
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "私のお金を皆差上げて、是非共、常並の生",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2935,
+            0
+          ],
+          [
+            2935,
+            1300
+          ],
+          [
+            2999,
+            0
+          ],
+          [
+            2999,
+            1300
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "活にかへつて下さるやうにと御願をする積",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2815,
+            62
+          ],
+          [
+            2815,
+            1300
+          ],
+          [
+            2882,
+            62
+          ],
+          [
+            2882,
+            1300
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "でありますから、御母さま、どうぞ御承知",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2747,
+            54
+          ],
+          [
+            2747,
+            141
+          ],
+          [
+            2785,
+            54
+          ],
+          [
+            2785,
+            141
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "くだ",
+        "isTextline": "true",
+        "confidence": 0.299,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2681,
+            61
+          ],
+          [
+            2681,
+            318
+          ],
+          [
+            2742,
+            61
+          ],
+          [
+            2742,
+            318
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "下さい。」",
+        "isTextline": "true",
+        "confidence": 0.789,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2559,
+            142
+          ],
+          [
+            2559,
+            1304
+          ],
+          [
+            2625,
+            142
+          ],
+          [
+            2625,
+            1304
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "私は之を聞いて、尊さ忝さに胸がせまり",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2440,
+            66
+          ],
+          [
+            2440,
+            1304
+          ],
+          [
+            2505,
+            66
+          ],
+          [
+            2505,
+            1304
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ました。「善く其までに優い孝養の心を起し",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2318,
+            67
+          ],
+          [
+            2318,
+            1303
+          ],
+          [
+            2390,
+            67
+          ],
+          [
+            2390,
+            1303
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "てくれた。私が斯仕事を初めたのも、皆に",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2211,
+            51
+          ],
+          [
+            2211,
+            1307
+          ],
+          [
+            2277,
+            51
+          ],
+          [
+            2277,
+            1307
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "其心をもつて貰ひたいより外はない。どう",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2103,
+            71
+          ],
+          [
+            2103,
+            1311
+          ],
+          [
+            2173,
+            71
+          ],
+          [
+            2173,
+            1311
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ぞ善く其おかあさまを慰め、おかあさまを",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1992,
+            61
+          ],
+          [
+            1992,
+            1310
+          ],
+          [
+            2061,
+            61
+          ],
+          [
+            2061,
+            1310
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "正しい道に導いてあげて下さい」と申して",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1884,
+            58
+          ],
+          [
+            1884,
+            1311
+          ],
+          [
+            1957,
+            58
+          ],
+          [
+            1957,
+            1311
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "別かれました。路傍に捨てられた可憐の幼",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1775,
+            63
+          ],
+          [
+            1775,
+            1310
+          ],
+          [
+            1842,
+            63
+          ],
+          [
+            1842,
+            1310
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "兒のなかに、一片でも斯樣な尊い花がさく",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1668,
+            76
+          ],
+          [
+            1668,
+            1312
+          ],
+          [
+            1735,
+            76
+          ],
+          [
+            1735,
+            1312
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "のかと思へば、たゞ不平や怠屈や愚痴がな",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1548,
+            68
+          ],
+          [
+            1548,
+            1306
+          ],
+          [
+            1619,
+            68
+          ],
+          [
+            1619,
+            1306
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "くなるのみではなく、 今は歡喜と感謝との",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1439,
+            75
+          ],
+          [
+            1439,
+            586
+          ],
+          [
+            1503,
+            75
+          ],
+          [
+            1503,
+            586
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "外はありませぬ。」",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1281,
+            81
+          ],
+          [
+            1281,
+            1315
+          ],
+          [
+            1361,
+            81
+          ],
+          [
+            1361,
+            1315
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "私は之を聞いてチベタ夫人に申",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1142,
+            0
+          ],
+          [
+            1142,
+            1309
+          ],
+          [
+            1226,
+            0
+          ],
+          [
+            1226,
+            1309
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "した「私は此御國に來て、處々に",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1001,
+            0
+          ],
+          [
+            1001,
+            1310
+          ],
+          [
+            1080,
+            0
+          ],
+          [
+            1080,
+            1310
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "慈愛の溢るゝ聖母の像を見ました",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            861,
+            0
+          ],
+          [
+            861,
+            1312
+          ],
+          [
+            938,
+            0
+          ],
+          [
+            938,
+            1312
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "然るに今日思ひがけなく、あなた",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            9
+          ],
+          [
+            718,
+            1308
+          ],
+          [
+            800,
+            9
+          ],
+          [
+            800,
+            1308
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を訪うて、あなたの上に、聖母の",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            1
+          ],
+          [
+            577,
+            1310
+          ],
+          [
+            655,
+            1
+          ],
+          [
+            655,
+            1310
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "活ける姿を見ることのできたこと",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            438,
+            0
+          ],
+          [
+            438,
+            1321
+          ],
+          [
+            516,
+            0
+          ],
+          [
+            516,
+            1321
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "を喜ばずにはゐられませぬ。」夫人",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            296,
+            0
+          ],
+          [
+            296,
+            1320
+          ],
+          [
+            375,
+            0
+          ],
+          [
+            375,
+            1320
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "も大層喜んで、此語を受けてくれ",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            0
+          ],
+          [
+            158,
+            1267
+          ],
+          [
+            239,
+            0
+          ],
+          [
+            239,
+            1267
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "られた事であつた。(大正十二、八、一",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            41,
+            1
+          ],
+          [
+            41,
+            862
+          ],
+          [
+            106,
+            1
+          ],
+          [
+            106,
+            862
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "五、傳燈會にての講話の一節)",
+        "isTextline": "true",
+        "confidence": 0.81,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3837,
+    "img_height": 1378,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.006.g.jpg",
+    "img_name": "jpg.006.g.jpg"
+  }
+}

@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3700,
+            67
+          ],
+          [
+            3700,
+            1353
+          ],
+          [
+            3785,
+            67
+          ],
+          [
+            3785,
+            1353
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "四尺程の觀世音の石像が立たせら",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3569,
+            57
+          ],
+          [
+            3569,
+            1356
+          ],
+          [
+            3654,
+            57
+          ],
+          [
+            3654,
+            1356
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "れてあつた。定めて斯邊に幾人か",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3440,
+            71
+          ],
+          [
+            3440,
+            1360
+          ],
+          [
+            3524,
+            71
+          ],
+          [
+            3524,
+            1360
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "の死者があつたゝめであらう。之",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3309,
+            70
+          ],
+          [
+            3309,
+            1362
+          ],
+          [
+            3393,
+            70
+          ],
+          [
+            3393,
+            1362
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "をたてたのは誰か。私は其人の志",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3188,
+            58
+          ],
+          [
+            3188,
+            711
+          ],
+          [
+            3264,
+            58
+          ],
+          [
+            3264,
+            711
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "を床しく思うた。",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3047,
+            159
+          ],
+          [
+            3047,
+            1362
+          ],
+          [
+            3131,
+            159
+          ],
+          [
+            3131,
+            1362
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "拜みをはつて眸を投ぐれば、本",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2917,
+            63
+          ],
+          [
+            2917,
+            1361
+          ],
+          [
+            3002,
+            63
+          ],
+          [
+            3002,
+            1361
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "所の陸軍被服廠-今は此名を聞",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2786,
+            67
+          ],
+          [
+            2786,
+            1360
+          ],
+          [
+            2871,
+            67
+          ],
+          [
+            2871,
+            1360
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "くさへ誰も一種の戰慄を覺ゆる此",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2657,
+            0
+          ],
+          [
+            2657,
+            1355
+          ],
+          [
+            2745,
+            0
+          ],
+          [
+            2745,
+            1355
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "大災の中心―は、隅田川を隔て",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2529,
+            72
+          ],
+          [
+            2529,
+            1321
+          ],
+          [
+            2609,
+            72
+          ],
+          [
+            2609,
+            1321
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "て、直に眼のまへに見えてゐた。",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2392,
+            41
+          ],
+          [
+            2392,
+            1359
+          ],
+          [
+            2476,
+            41
+          ],
+          [
+            2476,
+            1359
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "私は兩國橋を通つて其兩側がむし",
+        "isTextline": "true",
+        "confidence": 0.83,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2262,
+            71
+          ],
+          [
+            2262,
+            1361
+          ],
+          [
+            2345,
+            71
+          ],
+          [
+            2345,
+            1361
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "られたやうに毀れてゐるのに驚き",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2136,
+            73
+          ],
+          [
+            2136,
+            1359
+          ],
+          [
+            2219,
+            73
+          ],
+          [
+            2219,
+            1359
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ながら、隅田の堤を北にむかつた",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2006,
+            71
+          ],
+          [
+            2006,
+            1360
+          ],
+          [
+            2088,
+            71
+          ],
+          [
+            2088,
+            1360
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "あゝ、年毎の春に、皆の心を醉は",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1871,
+            74
+          ],
+          [
+            1871,
+            1359
+          ],
+          [
+            1954,
+            74
+          ],
+          [
+            1954,
+            1359
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "せた花の川よ。それが此月の初め",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1743,
+            61
+          ],
+          [
+            1743,
+            1364
+          ],
+          [
+            1828,
+            61
+          ],
+          [
+            1828,
+            1364
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "には、暫くは屍の川であつた。或",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1612,
+            67
+          ],
+          [
+            1612,
+            1364
+          ],
+          [
+            1694,
+            67
+          ],
+          [
+            1694,
+            1364
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "人は神田から茲に逃げ、名さへ知",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1482,
+            65
+          ],
+          [
+            1482,
+            1363
+          ],
+          [
+            1564,
+            65
+          ],
+          [
+            1564,
+            1363
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "らぬ人と相携へて、此川に飛び込",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1356,
+            60
+          ],
+          [
+            1356,
+            1359
+          ],
+          [
+            1438,
+            60
+          ],
+          [
+            1438,
+            1359
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "み、俄に起つた旋風にまき上げら",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1220,
+            68
+          ],
+          [
+            1220,
+            1353
+          ],
+          [
+            1305,
+            68
+          ],
+          [
+            1305,
+            1353
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "れまいとて、互に帶を以て二人の",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1086,
+            57
+          ],
+          [
+            1086,
+            1356
+          ],
+          [
+            1173,
+            57
+          ],
+          [
+            1173,
+            1356
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "身を繋ぎ合ひながら、此川の岸の",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            962,
+            43
+          ],
+          [
+            962,
+            1315
+          ],
+          [
+            1044,
+            43
+          ],
+          [
+            1044,
+            1315
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "杭に縛りつけて、頭だけ出して、",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            834,
+            0
+          ],
+          [
+            834,
+            1352
+          ],
+          [
+            918,
+            0
+          ],
+          [
+            918,
+            1352
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "水をかけあつて、焔の雨を防いで",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            699,
+            67
+          ],
+          [
+            699,
+            1352
+          ],
+          [
+            787,
+            67
+          ],
+          [
+            787,
+            1352
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ゐた處、二日の曉、ふと氣づいて",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            51
+          ],
+          [
+            568,
+            1357
+          ],
+          [
+            660,
+            51
+          ],
+          [
+            660,
+            1357
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "見れば、 何たることぞ、 四方は全",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            437,
+            63
+          ],
+          [
+            437,
+            1356
+          ],
+          [
+            527,
+            63
+          ],
+          [
+            527,
+            1356
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "く黒焦になつて流れて來た幾百千",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            314,
+            68
+          ],
+          [
+            314,
+            1346
+          ],
+          [
+            399,
+            68
+          ],
+          [
+            399,
+            1346
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "とも知れぬ屍體によつて圍まれて",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            184,
+            55
+          ],
+          [
+            184,
+            1349
+          ],
+          [
+            270,
+            55
+          ],
+          [
+            270,
+            1349
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ゐた。之に驚いた二人は、思はず",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            53,
+            0
+          ],
+          [
+            53,
+            1349
+          ],
+          [
+            139,
+            0
+          ],
+          [
+            139,
+            1349
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "「知らず抱き合つて、悲喜の涙にむ",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3815,
+    "img_height": 1375,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.005.b.jpg",
+    "img_name": "f_002.005.b.jpg"
+  }
+}

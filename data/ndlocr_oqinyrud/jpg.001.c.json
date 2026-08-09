@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3641,
+            119
+          ],
+          [
+            3641,
+            1334
+          ],
+          [
+            3721,
+            119
+          ],
+          [
+            3721,
+            1334
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "然るに何といふ仕合者でありま",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3509,
+            0
+          ],
+          [
+            3509,
+            1336
+          ],
+          [
+            3595,
+            0
+          ],
+          [
+            3595,
+            1336
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "せうか。私は思ひがけなくも、佛",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3382,
+            4
+          ],
+          [
+            3382,
+            1330
+          ],
+          [
+            3462,
+            4
+          ],
+          [
+            3462,
+            1330
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "祖の御教にあうて、初めて、あな",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3251,
+            22
+          ],
+          [
+            3251,
+            1328
+          ],
+          [
+            3330,
+            22
+          ],
+          [
+            3330,
+            1328
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "たの王本願の思召をうけたまはり",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3122,
+            0
+          ],
+          [
+            3122,
+            1298
+          ],
+          [
+            3203,
+            0
+          ],
+          [
+            3203,
+            1298
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ました。私はあなたの大御心と、",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2988,
+            0
+          ],
+          [
+            2988,
+            1335
+          ],
+          [
+            3071,
+            0
+          ],
+          [
+            3071,
+            1335
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "其によつて私のために、久遠の大",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2857,
+            13
+          ],
+          [
+            2857,
+            1332
+          ],
+          [
+            2945,
+            13
+          ],
+          [
+            2945,
+            1332
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "御誠をしぼつて、只今御つくし下",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2727,
+            0
+          ],
+          [
+            2727,
+            1322
+          ],
+          [
+            2808,
+            0
+          ],
+          [
+            2808,
+            1322
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "さるゝ御囘向の大御業とを知らせ",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2602,
+            0
+          ],
+          [
+            2602,
+            1329
+          ],
+          [
+            2681,
+            0
+          ],
+          [
+            2681,
+            1329
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ていたゞきました。まことに「な",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2467,
+            23
+          ],
+          [
+            2467,
+            1325
+          ],
+          [
+            2551,
+            23
+          ],
+          [
+            2551,
+            1325
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "む、あみだぶつ」の大御名、是があ",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2334,
+            0
+          ],
+          [
+            2334,
+            1328
+          ],
+          [
+            2417,
+            0
+          ],
+          [
+            2417,
+            1328
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "なたの救の御乳であつて、この大",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2206,
+            0
+          ],
+          [
+            2206,
+            1283
+          ],
+          [
+            2285,
+            0
+          ],
+          [
+            2285,
+            1283
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "御誠一つをあたへて、あなたは、",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2071,
+            0
+          ],
+          [
+            2071,
+            1320
+          ],
+          [
+            2153,
+            0
+          ],
+          [
+            2153,
+            1320
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "この汚れた私の上に、その御掟の",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1947,
+            18
+          ],
+          [
+            1947,
+            1319
+          ],
+          [
+            2024,
+            18
+          ],
+          [
+            2024,
+            1319
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "衣をきせつゝ、その御光にをさめ",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1813,
+            0
+          ],
+          [
+            1813,
+            1330
+          ],
+          [
+            1894,
+            0
+          ],
+          [
+            1894,
+            1330
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て、此上もなき尊いあなたの大御",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1687,
+            0
+          ],
+          [
+            1687,
+            1332
+          ],
+          [
+            1762,
+            0
+          ],
+          [
+            1762,
+            1332
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "位にすゝませて下さるのでありま",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1555,
+            1
+          ],
+          [
+            1555,
+            1320
+          ],
+          [
+            1639,
+            1
+          ],
+          [
+            1639,
+            1320
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "した。一たび之を承はつてみれば",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            0
+          ],
+          [
+            1428,
+            1291
+          ],
+          [
+            1504,
+            0
+          ],
+          [
+            1504,
+            1291
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "今は何も申すことはありませぬ。",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1296,
+            0
+          ],
+          [
+            1296,
+            1318
+          ],
+          [
+            1374,
+            0
+          ],
+          [
+            1374,
+            1318
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "たゞ、あなたの仰せのまゝに、この",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1159,
+            0
+          ],
+          [
+            1159,
+            1319
+          ],
+          [
+            1247,
+            0
+          ],
+          [
+            1247,
+            1319
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "大御誡をうけつゝ、御掟を大切に",
+        "isTextline": "true",
+        "confidence": 0.807,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1029,
+            0
+          ],
+          [
+            1029,
+            1324
+          ],
+          [
+            1114,
+            0
+          ],
+          [
+            1114,
+            1324
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "して、御光のなかに、日々の御奉",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            906,
+            0
+          ],
+          [
+            906,
+            1111
+          ],
+          [
+            982,
+            0
+          ],
+          [
+            982,
+            1111
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "公をすゝめさせて頂きます。",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            771,
+            98
+          ],
+          [
+            771,
+            1319
+          ],
+          [
+            850,
+            98
+          ],
+          [
+            850,
+            1319
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "私の業によつて成れる此世にを",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            0
+          ],
+          [
+            642,
+            1312
+          ],
+          [
+            720,
+            0
+          ],
+          [
+            720,
+            1312
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "る間は、私は私の苦をのがれるこ",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            516,
+            0
+          ],
+          [
+            516,
+            1317
+          ],
+          [
+            590,
+            0
+          ],
+          [
+            590,
+            1317
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "とはできませぬ。けれども、あなた",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            379,
+            0
+          ],
+          [
+            379,
+            1315
+          ],
+          [
+            460,
+            0
+          ],
+          [
+            460,
+            1315
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の大御光が、上から私を被はせら",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            248,
+            0
+          ],
+          [
+            248,
+            1321
+          ],
+          [
+            329,
+            0
+          ],
+          [
+            329,
+            1321
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "れます。あなたの大御名が近く私",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            123,
+            0
+          ],
+          [
+            123,
+            1313
+          ],
+          [
+            200,
+            0
+          ],
+          [
+            200,
+            1313
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "にきこえます。さうしてあなたの",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1320
+          ],
+          [
+            72,
+            2
+          ],
+          [
+            72,
+            1320
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "御淨土が、前に私をむかへて下さ",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3823,
+    "img_height": 1391,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.001.c.jpg",
+    "img_name": "jpg.001.c.jpg"
+  }
+}

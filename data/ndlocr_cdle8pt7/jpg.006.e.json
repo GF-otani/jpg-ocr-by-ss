@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3732,
+            0
+          ],
+          [
+            3732,
+            1339
+          ],
+          [
+            3815,
+            0
+          ],
+          [
+            3815,
+            1339
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "業を見た。シカゴは、言ふまでも",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3601,
+            0
+          ],
+          [
+            3601,
+            1344
+          ],
+          [
+            3688,
+            0
+          ],
+          [
+            3688,
+            1344
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "なく、米國において工業の最も盛",
+        "isTextline": "true",
+        "confidence": 0.821,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3470,
+            26
+          ],
+          [
+            3470,
+            1340
+          ],
+          [
+            3551,
+            26
+          ],
+          [
+            3551,
+            1340
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "な大都會である。其ために兒童の",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3331,
+            0
+          ],
+          [
+            3331,
+            1332
+          ],
+          [
+            3423,
+            0
+          ],
+          [
+            3423,
+            1332
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "健康の教養について行届かぬ點が",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3205,
+            0
+          ],
+          [
+            3205,
+            1352
+          ],
+          [
+            3288,
+            0
+          ],
+          [
+            3288,
+            1352
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "多かつた。デヰス夫人は、所謂兒",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3074,
+            19
+          ],
+          [
+            3074,
+            1355
+          ],
+          [
+            3157,
+            19
+          ],
+          [
+            3157,
+            1355
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "童相談の機關を設けて、詳かに兒",
+        "isTextline": "true",
+        "confidence": 0.802,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2942,
+            0
+          ],
+          [
+            2942,
+            1357
+          ],
+          [
+            3031,
+            0
+          ],
+          [
+            3031,
+            1357
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "童の健康を調べ、其に應ずる注意",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2806,
+            0
+          ],
+          [
+            2806,
+            1352
+          ],
+          [
+            2891,
+            0
+          ],
+          [
+            2891,
+            1352
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "や療養や又其將來の教育の方針に",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2678,
+            55
+          ],
+          [
+            2678,
+            1358
+          ],
+          [
+            2763,
+            55
+          ],
+          [
+            2763,
+            1358
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ついて、懇に示してやるやうにし",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2545,
+            47
+          ],
+          [
+            2545,
+            1354
+          ],
+          [
+            2633,
+            47
+          ],
+          [
+            2633,
+            1354
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "た。今は日本においても、處々に",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2410,
+            0
+          ],
+          [
+            2410,
+            1355
+          ],
+          [
+            2499,
+            0
+          ],
+          [
+            2499,
+            1355
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": ")之が出來てくるやうであるが、デ",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2279,
+            31
+          ],
+          [
+            2279,
+            1359
+          ],
+          [
+            2365,
+            31
+          ],
+          [
+            2365,
+            1359
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ヰス夫人の熱心な盡力は、私共の",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2153,
+            0
+          ],
+          [
+            2153,
+            1358
+          ],
+          [
+            2234,
+            0
+          ],
+          [
+            2234,
+            1358
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "是非とも學ばねばならぬ所である",
+        "isTextline": "true",
+        "confidence": 0.777,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2017,
+            146
+          ],
+          [
+            2017,
+            1367
+          ],
+          [
+            2105,
+            146
+          ],
+          [
+            2105,
+            1367
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "右の二婦人の外に、私は歐洲を",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1893,
+            63
+          ],
+          [
+            1893,
+            1358
+          ],
+          [
+            1973,
+            63
+          ],
+          [
+            1973,
+            1358
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "めぐつて、伊太利のナポリで、チ",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1757,
+            69
+          ],
+          [
+            1757,
+            1371
+          ],
+          [
+            1841,
+            69
+          ],
+          [
+            1841,
+            1371
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ベタ夫人に會うた。彼の大空に狂",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1629,
+            0
+          ],
+          [
+            1629,
+            1367
+          ],
+          [
+            1716,
+            0
+          ],
+          [
+            1716,
+            1367
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一ひ上るヴエスヴイアス火山の煙や",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1497,
+            17
+          ],
+          [
+            1497,
+            1362
+          ],
+          [
+            1579,
+            17
+          ],
+          [
+            1579,
+            1362
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "遠い古の榮華の夢を語るポンペイ",
+        "isTextline": "true",
+        "confidence": 0.769,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1365,
+            52
+          ],
+          [
+            1365,
+            1364
+          ],
+          [
+            1448,
+            52
+          ],
+          [
+            1448,
+            1364
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "の舊都の發掘など、皆私の旅の",
+        "isTextline": "true",
+        "confidence": 0.839,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1237,
+            0
+          ],
+          [
+            1237,
+            1364
+          ],
+          [
+            1320,
+            0
+          ],
+          [
+            1320,
+            1364
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一胸を波立たせたが、中にもチベタ",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1102,
+            0
+          ],
+          [
+            1102,
+            1369
+          ],
+          [
+            1192,
+            0
+          ],
+          [
+            1192,
+            1369
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一夫人は、私に容易に打消すごとの",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            972,
+            66
+          ],
+          [
+            972,
+            1378
+          ],
+          [
+            1060,
+            66
+          ],
+          [
+            1060,
+            1378
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "できぬ感銘をあたへた。伊太利は",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            842,
+            0
+          ],
+          [
+            842,
+            1377
+          ],
+          [
+            926,
+            0
+          ],
+          [
+            926,
+            1377
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一誰も知る如く、乞食の多い國であ",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            714,
+            0
+          ],
+          [
+            714,
+            1382
+          ],
+          [
+            794,
+            0
+          ],
+          [
+            794,
+            1382
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一る。又極めて棄兒の多い處である。",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            583,
+            45
+          ],
+          [
+            583,
+            1378
+          ],
+          [
+            666,
+            45
+          ],
+          [
+            666,
+            1378
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "其ため耶蘇舊敎の尼僧は、處々で",
+        "isTextline": "true",
+        "confidence": 0.817,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            449,
+            0
+          ],
+          [
+            449,
+            1388
+          ],
+          [
+            536,
+            0
+          ],
+          [
+            536,
+            1388
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一其世話をしてゐるが、夫人も其夫",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            318,
+            81
+          ],
+          [
+            318,
+            1383
+          ],
+          [
+            401,
+            81
+          ],
+          [
+            401,
+            1383
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "に別れた後、些かにても此哀れな",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            189,
+            74
+          ],
+          [
+            189,
+            1386
+          ],
+          [
+            273,
+            74
+          ],
+          [
+            273,
+            1386
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "幼兒の母となりたいと思うて、政",
+        "isTextline": "true",
+        "confidence": 0.799,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            51,
+            72
+          ],
+          [
+            51,
+            1387
+          ],
+          [
+            136,
+            72
+          ],
+          [
+            136,
+            1387
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "府と話合の上、一つの廢艦を貰受",
+        "isTextline": "true",
+        "confidence": 0.825,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3887,
+    "img_height": 1399,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.006.e.jpg",
+    "img_name": "jpg.006.e.jpg"
+  }
+}

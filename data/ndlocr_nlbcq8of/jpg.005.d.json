@@ -1,0 +1,740 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3611,
+            205
+          ],
+          [
+            3611,
+            1108
+          ],
+          [
+            3732,
+            205
+          ],
+          [
+            3732,
+            1108
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "海外にてあへる",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3414,
+            209
+          ],
+          [
+            3414,
+            589
+          ],
+          [
+            3536,
+            209
+          ],
+          [
+            3536,
+            589
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "三婦人",
+        "isTextline": "true",
+        "confidence": 0.769,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3326,
+            807
+          ],
+          [
+            3326,
+            1267
+          ],
+          [
+            3389,
+            807
+          ],
+          [
+            3389,
+            1267
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "佐々木月樵",
+        "isTextline": "true",
+        "confidence": 0.366,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3174,
+            141
+          ],
+          [
+            3174,
+            1325
+          ],
+          [
+            3260,
+            141
+          ],
+          [
+            3260,
+            1325
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一昨年の夏、私が歐米視察の途",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3046,
+            0
+          ],
+          [
+            3046,
+            1314
+          ],
+          [
+            3129,
+            0
+          ],
+          [
+            3129,
+            1314
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "に旅だつた時、或友が私に向つて",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2913,
+            0
+          ],
+          [
+            2913,
+            1315
+          ],
+          [
+            2998,
+            0
+          ],
+          [
+            2998,
+            1315
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "「「有りがたい人にあうて、有り難い",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2786,
+            24
+          ],
+          [
+            2786,
+            1279
+          ],
+          [
+            2867,
+            24
+          ],
+          [
+            2867,
+            1279
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "話を聞いてきてくれ」と申した。",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2649,
+            0
+          ],
+          [
+            2649,
+            1319
+          ],
+          [
+            2740,
+            0
+          ],
+          [
+            2740,
+            1319
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "其後、私は一個年の間、歐洲から",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2522,
+            0
+          ],
+          [
+            2522,
+            1320
+          ],
+          [
+            2605,
+            0
+          ],
+          [
+            2605,
+            1320
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "米國に巡つて、色々な立派な人々",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2389,
+            31
+          ],
+          [
+            2389,
+            1319
+          ],
+          [
+            2467,
+            31
+          ],
+          [
+            2467,
+            1319
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "を見たが、只今私は其中の三人の",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            0
+          ],
+          [
+            2264,
+            940
+          ],
+          [
+            2340,
+            0
+          ],
+          [
+            2340,
+            940
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "女性について語りたい。",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2123,
+            113
+          ],
+          [
+            2123,
+            1320
+          ],
+          [
+            2207,
+            113
+          ],
+          [
+            2207,
+            1320
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "私は米國を訪うた時、紐育にい",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1995,
+            0
+          ],
+          [
+            1995,
+            1327
+          ],
+          [
+            2078,
+            0
+          ],
+          [
+            2078,
+            1327
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一つて、其東部の改善に力をつくし",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1869,
+            19
+          ],
+          [
+            1869,
+            1312
+          ],
+          [
+            1946,
+            19
+          ],
+          [
+            1946,
+            1312
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "てゐられるグリーンニツチ・ハウ",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1740,
+            38
+          ],
+          [
+            1740,
+            1285
+          ],
+          [
+            1816,
+            38
+          ],
+          [
+            1816,
+            1285
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "スのシンコンウツチ夫人を見た。",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1602,
+            0
+          ],
+          [
+            1602,
+            1329
+          ],
+          [
+            1688,
+            0
+          ],
+          [
+            1688,
+            1329
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "「紐育の東部といへば、曾ては放逸",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1473,
+            0
+          ],
+          [
+            1473,
+            1310
+          ],
+          [
+            1557,
+            0
+          ],
+          [
+            1557,
+            1310
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "「不良の徒の集まつてゐた處であつ",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1345,
+            28
+          ],
+          [
+            1345,
+            1319
+          ],
+          [
+            1426,
+            28
+          ],
+          [
+            1426,
+            1319
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "て、其風儀が極めて善くなかつた",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1214,
+            0
+          ],
+          [
+            1214,
+            1319
+          ],
+          [
+            1296,
+            0
+          ],
+          [
+            1296,
+            1319
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一夫人は之をなげいて、何とぞして",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1082,
+            0
+          ],
+          [
+            1082,
+            1320
+          ],
+          [
+            1161,
+            0
+          ],
+          [
+            1161,
+            1320
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "「彼等に潔かな善い生活をさづけた",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            955,
+            43
+          ],
+          [
+            955,
+            1323
+          ],
+          [
+            1029,
+            43
+          ],
+          [
+            1029,
+            1323
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "いと思立ち、多年の間、一方なら",
+        "isTextline": "true",
+        "confidence": 0.801,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            818,
+            0
+          ],
+          [
+            818,
+            1323
+          ],
+          [
+            902,
+            0
+          ],
+          [
+            902,
+            1323
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ぬ骨折をした結果、今は着々其効",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            0
+          ],
+          [
+            668,
+            1321
+          ],
+          [
+            750,
+            0
+          ],
+          [
+            750,
+            1321
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "があらはれてきた。私が其家を尋",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            543,
+            0
+          ],
+          [
+            543,
+            1286
+          ],
+          [
+            619,
+            0
+          ],
+          [
+            619,
+            1286
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ねた時、歌の聲も聞こえてゐた。",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            410,
+            3
+          ],
+          [
+            410,
+            1312
+          ],
+          [
+            492,
+            3
+          ],
+          [
+            492,
+            1312
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "品善く裝うた少女達が嬉しさうに",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            275,
+            0
+          ],
+          [
+            275,
+            1324
+          ],
+          [
+            357,
+            0
+          ],
+          [
+            357,
+            1324
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "戯れてゐた。聞けば皆其附近の者",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            152,
+            0
+          ],
+          [
+            152,
+            1019
+          ],
+          [
+            229,
+            0
+          ],
+          [
+            229,
+            1019
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "であるとのことであつた。",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            14,
+            125
+          ],
+          [
+            14,
+            1325
+          ],
+          [
+            96,
+            125
+          ],
+          [
+            96,
+            1325
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "シカゴでは私はデヰス夫人の事",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3827,
+    "img_height": 1377,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.005.d.jpg",
+    "img_name": "jpg.005.d.jpg"
+  }
+}

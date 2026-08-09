@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3694,
+            0
+          ],
+          [
+            3694,
+            1339
+          ],
+          [
+            3781,
+            0
+          ],
+          [
+            3781,
+            1339
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一分ではない、醫の魂の全分であ",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3561,
+            0
+          ],
+          [
+            3561,
+            1343
+          ],
+          [
+            3655,
+            0
+          ],
+          [
+            3655,
+            1343
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "る。其と同じく、眞實の法が、如",
+        "isTextline": "true",
+        "confidence": 0.765,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3417,
+            31
+          ],
+          [
+            3417,
+            1347
+          ],
+          [
+            3517,
+            31
+          ],
+          [
+            3517,
+            1347
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "來の全精神である。茲に私共に加",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3289,
+            30
+          ],
+          [
+            3289,
+            1341
+          ],
+          [
+            3386,
+            30
+          ],
+          [
+            3386,
+            1341
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "へられる如來の全き眞實が動いて",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3161,
+            0
+          ],
+          [
+            3161,
+            1344
+          ],
+          [
+            3250,
+            0
+          ],
+          [
+            3250,
+            1344
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "下さつてある。其故、之にあふこ",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3028,
+            0
+          ],
+          [
+            3028,
+            1313
+          ],
+          [
+            3120,
+            0
+          ],
+          [
+            3120,
+            1313
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "とが如來にあひまつるのである。",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2895,
+            17
+          ],
+          [
+            2895,
+            1354
+          ],
+          [
+            2984,
+            17
+          ],
+          [
+            2984,
+            1354
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "之を聞くことが如來の御まことを",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2764,
+            0
+          ],
+          [
+            2764,
+            1358
+          ],
+          [
+            2858,
+            0
+          ],
+          [
+            2858,
+            1358
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "受けるのである。斯法-人の誠",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2636,
+            39
+          ],
+          [
+            2636,
+            1351
+          ],
+          [
+            2719,
+            39
+          ],
+          [
+            2719,
+            1351
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "でなくて佛の誠、人の善でなくて",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2498,
+            32
+          ],
+          [
+            2498,
+            1350
+          ],
+          [
+            2586,
+            32
+          ],
+          [
+            2586,
+            1350
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "佛御自身の善を與へたまふ法-",
+        "isTextline": "true",
+        "confidence": 0.809,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2367,
+            0
+          ],
+          [
+            2367,
+            1356
+          ],
+          [
+            2462,
+            0
+          ],
+          [
+            2462,
+            1356
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "之を傳へたまふ人こそ、善知識で",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2240,
+            0
+          ],
+          [
+            2240,
+            1356
+          ],
+          [
+            2324,
+            0
+          ],
+          [
+            2324,
+            1356
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ある。世には人の善惡を以て其法",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2104,
+            49
+          ],
+          [
+            2104,
+            1363
+          ],
+          [
+            2197,
+            49
+          ],
+          [
+            2197,
+            1363
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "の善惡を測る者が少くはない。 ",
+        "isTextline": "true",
+        "confidence": 0.804,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1974,
+            30
+          ],
+          [
+            1974,
+            1315
+          ],
+          [
+            2069,
+            30
+          ],
+          [
+            2069,
+            1315
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "人々は、 惡い人の法は必ず惡く、",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1843,
+            0
+          ],
+          [
+            1843,
+            1347
+          ],
+          [
+            1934,
+            0
+          ],
+          [
+            1934,
+            1347
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "善き人の法は總べて善いと認めて",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1717,
+            0
+          ],
+          [
+            1717,
+            1326
+          ],
+          [
+            1805,
+            0
+          ],
+          [
+            1805,
+            1326
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ゐる。固より惡い人の法は惡い。",
+        "isTextline": "true",
+        "confidence": 0.663,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1582,
+            48
+          ],
+          [
+            1582,
+            1363
+          ],
+          [
+            1670,
+            48
+          ],
+          [
+            1670,
+            1363
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "けれども善い人の法とて、人の法",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            56
+          ],
+          [
+            1455,
+            1355
+          ],
+          [
+            1543,
+            56
+          ],
+          [
+            1543,
+            1355
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "として善いのであつて、 佛の法と",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1322,
+            0
+          ],
+          [
+            1322,
+            1361
+          ],
+          [
+            1412,
+            0
+          ],
+          [
+            1412,
+            1361
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "して善いのではない。人の善き法",
+        "isTextline": "true",
+        "confidence": 0.803,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1191,
+            55
+          ],
+          [
+            1191,
+            1356
+          ],
+          [
+            1282,
+            55
+          ],
+          [
+            1282,
+            1356
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "は人の誠から產まれてゐる。佛の",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1059,
+            0
+          ],
+          [
+            1059,
+            1362
+          ],
+          [
+            1146,
+            0
+          ],
+          [
+            1146,
+            1362
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "善き法は佛の御誠から出でゝゐる",
+        "isTextline": "true",
+        "confidence": 0.804,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            932,
+            60
+          ],
+          [
+            932,
+            1373
+          ],
+          [
+            1021,
+            60
+          ],
+          [
+            1021,
+            1373
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "さうして佛の御誠は人の誠を超え",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            796,
+            71
+          ],
+          [
+            796,
+            1372
+          ],
+          [
+            887,
+            71
+          ],
+          [
+            887,
+            1372
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "て人其者を完うしたまふものであ",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            668,
+            69
+          ],
+          [
+            668,
+            1379
+          ],
+          [
+            758,
+            69
+          ],
+          [
+            758,
+            1379
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "る。今私共の求めずにゐられぬ善",
+        "isTextline": "true",
+        "confidence": 0.853,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            537,
+            0
+          ],
+          [
+            537,
+            1372
+          ],
+          [
+            629,
+            0
+          ],
+          [
+            629,
+            1372
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "一知識は、人道の善知識ではなくて、",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            399,
+            0
+          ],
+          [
+            399,
+            1382
+          ],
+          [
+            504,
+            0
+          ],
+          [
+            504,
+            1382
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一佛道の善知識である。されば其善",
+        "isTextline": "true",
+        "confidence": 0.745,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            272,
+            74
+          ],
+          [
+            272,
+            1379
+          ],
+          [
+            369,
+            74
+          ],
+          [
+            369,
+            1379
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "は人としてのではなくて、佛とし",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            147,
+            53
+          ],
+          [
+            147,
+            1341
+          ],
+          [
+            239,
+            53
+          ],
+          [
+            239,
+            1341
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "てのである。隨つて此善知識は、",
+        "isTextline": "true",
+        "confidence": 0.823,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            13,
+            76
+          ],
+          [
+            13,
+            1384
+          ],
+          [
+            104,
+            76
+          ],
+          [
+            104,
+            1384
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "必ずしも人間の善を以て己れを裝",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3853,
+    "img_height": 1400,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.002.e.jpg",
+    "img_name": "f_002.002.e.jpg"
+  }
+}

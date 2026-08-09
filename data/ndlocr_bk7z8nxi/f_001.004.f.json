@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3798,
+            0
+          ],
+          [
+            3798,
+            1354
+          ],
+          [
+            3883,
+            0
+          ],
+          [
+            3883,
+            1354
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一と今成就のみ名をさづけ給ふので",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3667,
+            0
+          ],
+          [
+            3667,
+            1364
+          ],
+          [
+            3748,
+            0
+          ],
+          [
+            3748,
+            1364
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "「あります。何時如何なる宿縁にあ",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3528,
+            57
+          ],
+          [
+            3528,
+            1375
+          ],
+          [
+            3620,
+            57
+          ],
+          [
+            3620,
+            1375
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "づかりしか、久遠刧來流轉の私",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3393,
+            55
+          ],
+          [
+            3393,
+            1378
+          ],
+          [
+            3481,
+            55
+          ],
+          [
+            3481,
+            1378
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "は、久遠刧來呼びかけ給ふみ親に",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3263,
+            0
+          ],
+          [
+            3263,
+            1380
+          ],
+          [
+            3354,
+            0
+          ],
+          [
+            3354,
+            1380
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "遇ひ難くして今遇ひ奉る。何と云",
+        "isTextline": "true",
+        "confidence": 0.697,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3140,
+            71
+          ],
+          [
+            3140,
+            1243
+          ],
+          [
+            3218,
+            71
+          ],
+          [
+            3218,
+            1243
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "ふ大きな出來事でありませう。",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3001,
+            158
+          ],
+          [
+            3001,
+            1377
+          ],
+          [
+            3086,
+            158
+          ],
+          [
+            3086,
+            1377
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "若し私共が本當に孤兒であるな",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2871,
+            68
+          ],
+          [
+            2871,
+            1388
+          ],
+          [
+            2952,
+            68
+          ],
+          [
+            2952,
+            1388
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "らば、 まことの親に遇ふべき譯も",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2738,
+            72
+          ],
+          [
+            2738,
+            1386
+          ],
+          [
+            2823,
+            72
+          ],
+          [
+            2823,
+            1386
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "ありません。若し又私共が故郷",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2611,
+            75
+          ],
+          [
+            2611,
+            1338
+          ],
+          [
+            2691,
+            75
+          ],
+          [
+            2691,
+            1338
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "なきさすらひの子であるならば、",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2476,
+            65
+          ],
+          [
+            2476,
+            1380
+          ],
+          [
+            2556,
+            65
+          ],
+          [
+            2556,
+            1380
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "親居ます里を慕ふ道理もありませ",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2343,
+            89
+          ],
+          [
+            2343,
+            1343
+          ],
+          [
+            2428,
+            89
+          ],
+          [
+            2428,
+            1343
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ぬ。然るに今如來は自ら來つて、",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2210,
+            52
+          ],
+          [
+            2210,
+            1392
+          ],
+          [
+            2301,
+            52
+          ],
+          [
+            2301,
+            1392
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "「汝こそ我が愛子ぞ」と名のり、此",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2081,
+            6
+          ],
+          [
+            2081,
+            1393
+          ],
+          [
+            2164,
+            6
+          ],
+          [
+            2164,
+            1393
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "二處こそ汝のために建てし永久の住",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1948,
+            79
+          ],
+          [
+            1948,
+            1395
+          ],
+          [
+            2033,
+            79
+          ],
+          [
+            2033,
+            1395
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "家ぞ」と清淨眞實の淨土を示し給",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1821,
+            90
+          ],
+          [
+            1821,
+            1383
+          ],
+          [
+            1905,
+            90
+          ],
+          [
+            1905,
+            1383
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ふ。私は今、今日只今まで生きて",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1689,
+            82
+          ],
+          [
+            1689,
+            1392
+          ],
+          [
+            1770,
+            82
+          ],
+          [
+            1770,
+            1392
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "あることを此上なく喜びます。若",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1560,
+            84
+          ],
+          [
+            1560,
+            1392
+          ],
+          [
+            1639,
+            84
+          ],
+          [
+            1639,
+            1392
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "し此の佛語を聞かずして死んだな",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1424,
+            82
+          ],
+          [
+            1424,
+            1392
+          ],
+          [
+            1509,
+            82
+          ],
+          [
+            1509,
+            1392
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "らば、 又いづれの時にか親に遇ひ",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1302,
+            82
+          ],
+          [
+            1302,
+            1181
+          ],
+          [
+            1377,
+            82
+          ],
+          [
+            1377,
+            1181
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "まつることが出來ませうぞ。",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1164,
+            160
+          ],
+          [
+            1164,
+            1394
+          ],
+          [
+            1246,
+            160
+          ],
+          [
+            1246,
+            1394
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "此世は假りの住居であり、親の",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1032,
+            89
+          ],
+          [
+            1032,
+            1397
+          ],
+          [
+            1117,
+            89
+          ],
+          [
+            1117,
+            1397
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "刹こそはまこと永遠に搖ぎなき實",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            905,
+            91
+          ],
+          [
+            905,
+            1392
+          ],
+          [
+            990,
+            91
+          ],
+          [
+            990,
+            1392
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "の故鄕と知らしめられます。 萬水",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            775,
+            87
+          ],
+          [
+            775,
+            1393
+          ],
+          [
+            857,
+            87
+          ],
+          [
+            857,
+            1393
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "すべて大海に入るが如く、流轉生",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            645,
+            84
+          ],
+          [
+            645,
+            1391
+          ],
+          [
+            728,
+            84
+          ],
+          [
+            728,
+            1391
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "死の我が生命も、此の度こそは誤",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            514,
+            90
+          ],
+          [
+            514,
+            1394
+          ],
+          [
+            594,
+            90
+          ],
+          [
+            594,
+            1394
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "りなく迷の絆を絕たれるとは。永",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            383,
+            82
+          ],
+          [
+            383,
+            1396
+          ],
+          [
+            467,
+            82
+          ],
+          [
+            467,
+            1396
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "い旅路の出來事は、すべて此の最",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            253,
+            79
+          ],
+          [
+            253,
+            1394
+          ],
+          [
+            336,
+            79
+          ],
+          [
+            336,
+            1394
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "後のための準備であつた。何と云",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            126,
+            105
+          ],
+          [
+            126,
+            1392
+          ],
+          [
+            205,
+            105
+          ],
+          [
+            205,
+            1392
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "ふ驚くべき大きなからくりであり",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3975,
+    "img_height": 1413,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.004.f.jpg",
+    "img_name": "f_001.004.f.jpg"
+  }
+}

@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3661,
+            0
+          ],
+          [
+            3661,
+            1335
+          ],
+          [
+            3742,
+            0
+          ],
+          [
+            3742,
+            1335
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "後の一節を語らうてゐる間に、又",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3529,
+            26
+          ],
+          [
+            3529,
+            1337
+          ],
+          [
+            3612,
+            26
+          ],
+          [
+            3612,
+            1337
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "可なり長い地震があつたが、其姉",
+        "isTextline": "true",
+        "confidence": 0.809,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3398,
+            0
+          ],
+          [
+            3398,
+            1336
+          ],
+          [
+            3483,
+            0
+          ],
+          [
+            3483,
+            1336
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一妹も別にさわがず、私も二三分間",
+        "isTextline": "true",
+        "confidence": 0.825,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3270,
+            0
+          ],
+          [
+            3270,
+            1035
+          ],
+          [
+            3351,
+            0
+          ],
+          [
+            3351,
+            1035
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "話を休んだゞけであつた。",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3137,
+            71
+          ],
+          [
+            3137,
+            1295
+          ],
+          [
+            3217,
+            71
+          ],
+          [
+            3217,
+            1295
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "其夕、刈谷を出て高須を訪ひ、",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3007,
+            0
+          ],
+          [
+            3007,
+            1346
+          ],
+          [
+            3090,
+            0
+          ],
+          [
+            3090,
+            1346
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "法壽寺に宿つた。翌朝、杉浦儀兵",
+        "isTextline": "true",
+        "confidence": 0.81,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2880,
+            0
+          ],
+          [
+            2880,
+            1343
+          ],
+          [
+            2964,
+            0
+          ],
+          [
+            2964,
+            1343
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一衛氏等と、重ねて法を話しあつた。",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2747,
+            0
+          ],
+          [
+            2747,
+            1336
+          ],
+          [
+            2829,
+            0
+          ],
+          [
+            2829,
+            1336
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "「私は杉浦氏の勢よいのに心をひか",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2616,
+            0
+          ],
+          [
+            2616,
+            1342
+          ],
+          [
+            2700,
+            0
+          ],
+          [
+            2700,
+            1342
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一れて、其既往の經歴をたづねた處",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2486,
+            0
+          ],
+          [
+            2486,
+            1330
+          ],
+          [
+            2571,
+            0
+          ],
+          [
+            2571,
+            1330
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一氏は直に答へられた、「私は三つで",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2359,
+            0
+          ],
+          [
+            2359,
+            1339
+          ],
+          [
+            2442,
+            0
+          ],
+          [
+            2442,
+            1339
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "「父にわかれ、六つで母を喪ひまし",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2223,
+            5
+          ],
+          [
+            2223,
+            1342
+          ],
+          [
+            2311,
+            5
+          ],
+          [
+            2311,
+            1342
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "たが、七つの時、此御寺に參りま",
+        "isTextline": "true",
+        "confidence": 0.779,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2096,
+            14
+          ],
+          [
+            2096,
+            1339
+          ],
+          [
+            2177,
+            14
+          ],
+          [
+            2177,
+            1339
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "すと、御先代の老僧が私に向つて、",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1967,
+            0
+          ],
+          [
+            1967,
+            1339
+          ],
+          [
+            2049,
+            0
+          ],
+          [
+            2049,
+            1339
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "「爾は此世界を堅固な處と思ふであ",
+        "isTextline": "true",
+        "confidence": 0.839,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1835,
+            0
+          ],
+          [
+            1835,
+            1333
+          ],
+          [
+            1920,
+            0
+          ],
+          [
+            1920,
+            1333
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "「らうが、實はさうではない、佛さ",
+        "isTextline": "true",
+        "confidence": 0.79,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1699,
+            0
+          ],
+          [
+            1699,
+            1333
+          ],
+          [
+            1782,
+            0
+          ],
+          [
+            1782,
+            1333
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "「まの教から承はると、茲は壞れる",
+        "isTextline": "true",
+        "confidence": 0.782,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1564,
+            0
+          ],
+          [
+            1564,
+            1332
+          ],
+          [
+            1647,
+            0
+          ],
+          [
+            1647,
+            1332
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "一處だぞと仰やいました。私は驚い",
+        "isTextline": "true",
+        "confidence": 0.818,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1434,
+            0
+          ],
+          [
+            1434,
+            1342
+          ],
+          [
+            1522,
+            0
+          ],
+          [
+            1522,
+            1342
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "て、其から初めて聽聞に心がけま",
+        "isTextline": "true",
+        "confidence": 0.813,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1302,
+            0
+          ],
+          [
+            1302,
+            1303
+          ],
+          [
+            1391,
+            0
+          ],
+          [
+            1391,
+            1303
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一した。其後、茲に六十年。毎日、",
+        "isTextline": "true",
+        "confidence": 0.804,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1170,
+            36
+          ],
+          [
+            1170,
+            1349
+          ],
+          [
+            1257,
+            36
+          ],
+          [
+            1257,
+            1349
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "今日が私の死ぬ日だと存じ、何事",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1043,
+            0
+          ],
+          [
+            1043,
+            1310
+          ],
+          [
+            1127,
+            0
+          ],
+          [
+            1127,
+            1310
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "に會つても、此世の事は一焚だ、",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            912,
+            42
+          ],
+          [
+            912,
+            1345
+          ],
+          [
+            992,
+            42
+          ],
+          [
+            992,
+            1345
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "との念で今日まで凌いで參りまし",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            784,
+            0
+          ],
+          [
+            784,
+            1344
+          ],
+          [
+            865,
+            0
+          ],
+          [
+            865,
+            1344
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "「た。」私は之を聞いて言ひやうな",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            0
+          ],
+          [
+            652,
+            1336
+          ],
+          [
+            732,
+            0
+          ],
+          [
+            732,
+            1336
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一く尊く覺えて、正午、再び刈谷に",
+        "isTextline": "true",
+        "confidence": 0.816,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            524,
+            0
+          ],
+          [
+            524,
+            1331
+          ],
+          [
+            608,
+            0
+          ],
+          [
+            608,
+            1331
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "入り、 專光寺の本堂にて道を宣べ",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            389,
+            0
+          ],
+          [
+            389,
+            1349
+          ],
+          [
+            480,
+            0
+          ],
+          [
+            480,
+            1349
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "一終はつて客室にかへると、『新愛",
+        "isTextline": "true",
+        "confidence": 0.821,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            0
+          ],
+          [
+            265,
+            1344
+          ],
+          [
+            351,
+            0
+          ],
+          [
+            351,
+            1344
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "『知』の號外が來てあつた、「東京は",
+        "isTextline": "true",
+        "confidence": 0.774,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            137,
+            0
+          ],
+          [
+            137,
+            1344
+          ],
+          [
+            219,
+            0
+          ],
+          [
+            219,
+            1344
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一昨日の地震によつて潰れた。全市",
+        "isTextline": "true",
+        "confidence": 0.797,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            8,
+            27
+          ],
+          [
+            8,
+            1351
+          ],
+          [
+            90,
+            27
+          ],
+          [
+            90,
+            1351
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "火の海となつた。猛火は將に宮城",
+        "isTextline": "true",
+        "confidence": 0.802,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3813,
+    "img_height": 1377,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.003.b.jpg",
+    "img_name": "f_002.003.b.jpg"
+  }
+}

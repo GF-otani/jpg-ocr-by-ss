@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3687,
+            78
+          ],
+          [
+            3687,
+            1367
+          ],
+          [
+            3762,
+            78
+          ],
+          [
+            3762,
+            1367
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "と云ふことは思も及ばぬことであ",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3535,
+            72
+          ],
+          [
+            3535,
+            1369
+          ],
+          [
+            3620,
+            72
+          ],
+          [
+            3620,
+            1369
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ります。さればとて又、淨土があ",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3395,
+            73
+          ],
+          [
+            3395,
+            1379
+          ],
+          [
+            3479,
+            73
+          ],
+          [
+            3479,
+            1379
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "るから此世はどうでもよいと云ふ",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3259,
+            79
+          ],
+          [
+            3259,
+            1364
+          ],
+          [
+            3340,
+            79
+          ],
+          [
+            3340,
+            1364
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "のも、餘りに自らを思はざるもの",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3115,
+            75
+          ],
+          [
+            3115,
+            1373
+          ],
+          [
+            3200,
+            75
+          ],
+          [
+            3200,
+            1373
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "であります。現實を知らざる理想",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2970,
+            76
+          ],
+          [
+            2970,
+            1366
+          ],
+          [
+            3055,
+            76
+          ],
+          [
+            3055,
+            1366
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "は一の夢想に過ぎませぬ。私共は",
+        "isTextline": "true",
+        "confidence": 0.913,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2830,
+            68
+          ],
+          [
+            2830,
+            1362
+          ],
+          [
+            2917,
+            68
+          ],
+          [
+            2917,
+            1362
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "どこまでも淨土の光を仰ぎ、この",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2684,
+            0
+          ],
+          [
+            2684,
+            1377
+          ],
+          [
+            2776,
+            0
+          ],
+          [
+            2776,
+            1377
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一光を身に受けつゝ、此の世を莊嚴",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2562,
+            23
+          ],
+          [
+            2562,
+            980
+          ],
+          [
+            2643,
+            23
+          ],
+          [
+            2643,
+            980
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一したいものであります。",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2412,
+            155
+          ],
+          [
+            2412,
+            1370
+          ],
+          [
+            2496,
+            155
+          ],
+          [
+            2496,
+            1370
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "私共は弱い、轉び易く躓き易き",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2268,
+            71
+          ],
+          [
+            2268,
+            1375
+          ],
+          [
+            2353,
+            71
+          ],
+          [
+            2353,
+            1375
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ものであります。私の持ち前の眼",
+        "isTextline": "true",
+        "confidence": 0.912,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2128,
+            47
+          ],
+          [
+            2128,
+            1370
+          ],
+          [
+            2211,
+            47
+          ],
+          [
+            2211,
+            1370
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の屆く世の何と狹きことよ。然し",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1983,
+            64
+          ],
+          [
+            1983,
+            1374
+          ],
+          [
+            2068,
+            64
+          ],
+          [
+            2068,
+            1374
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "如來の明智を賜はるところ、三世",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1840,
+            70
+          ],
+          [
+            1840,
+            1361
+          ],
+          [
+            1929,
+            70
+          ],
+          [
+            1929,
+            1361
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "十方に貫く「なむ、あみだぶつ」の",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1712,
+            0
+          ],
+          [
+            1712,
+            1355
+          ],
+          [
+            1795,
+            0
+          ],
+          [
+            1795,
+            1355
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一世界の如何に廣きことよ。トルス",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1568,
+            77
+          ],
+          [
+            1568,
+            1374
+          ],
+          [
+            1651,
+            77
+          ],
+          [
+            1651,
+            1374
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "トイは晩年になつて「途中で泥溝",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1428,
+            80
+          ],
+          [
+            1428,
+            1362
+          ],
+          [
+            1511,
+            80
+          ],
+          [
+            1511,
+            1362
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "へ落ちたと云つて笑はないでくれ",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1283,
+            33
+          ],
+          [
+            1283,
+            1359
+          ],
+          [
+            1371,
+            33
+          ],
+          [
+            1371,
+            1359
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "終に歸るべき家丈けは忘れないと",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1142,
+            0
+          ],
+          [
+            1142,
+            1346
+          ],
+          [
+            1231,
+            0
+          ],
+          [
+            1231,
+            1346
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "「云ふことを認めてくれ」と、或人へ",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1003,
+            0
+          ],
+          [
+            1003,
+            1368
+          ],
+          [
+            1087,
+            0
+          ],
+          [
+            1087,
+            1368
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一書き送つたと云ふことですが(氏)",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            859,
+            68
+          ],
+          [
+            859,
+            1358
+          ],
+          [
+            943,
+            68
+          ],
+          [
+            943,
+            1358
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "の歸るべき家と云つた内容は異ふ",
+        "isTextline": "true",
+        "confidence": 0.92,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            722,
+            63
+          ],
+          [
+            722,
+            1362
+          ],
+          [
+            804,
+            63
+          ],
+          [
+            804,
+            1362
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "が)味ふべき言葉ではありません",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            577,
+            66
+          ],
+          [
+            577,
+            1363
+          ],
+          [
+            662,
+            66
+          ],
+          [
+            662,
+            1363
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "か。私共は終に歸るべき家を忘れ",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            448,
+            60
+          ],
+          [
+            448,
+            1362
+          ],
+          [
+            529,
+            60
+          ],
+          [
+            529,
+            1362
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "てはなりませぬ。そして家を忘れ",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            315,
+            0
+          ],
+          [
+            315,
+            1355
+          ],
+          [
+            400,
+            0
+          ],
+          [
+            400,
+            1355
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "「ぬことに依つて、愈々今日一日の",
+        "isTextline": "true",
+        "confidence": 0.802,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            186,
+            44
+          ],
+          [
+            186,
+            1358
+          ],
+          [
+            273,
+            44
+          ],
+          [
+            273,
+            1358
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "此處の生活に意を注けさせて頂き",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            40,
+            54
+          ],
+          [
+            40,
+            437
+          ],
+          [
+            160,
+            54
+          ],
+          [
+            160,
+            437
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "ませう。(",
+        "isTextline": "true",
+        "confidence": 0.585,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            98,
+            439
+          ],
+          [
+            98,
+            995
+          ],
+          [
+            162,
+            439
+          ],
+          [
+            162,
+            995
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "大正一二八一四",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            32,
+            440
+          ],
+          [
+            32,
+            900
+          ],
+          [
+            96,
+            440
+          ],
+          [
+            96,
+            900
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "攝津・郡家にて一",
+        "isTextline": "true",
+        "confidence": 0.748,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            37,
+            1000
+          ],
+          [
+            37,
+            1025
+          ],
+          [
+            156,
+            1000
+          ],
+          [
+            156,
+            1025
+          ]
+        ],
+        "id": 29,
+        "isVertical": "false",
+        "text": "({",
+        "isTextline": "true",
+        "confidence": 0.592,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3869,
+    "img_height": 1419,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.005.b.jpg",
+    "img_name": "jpg.005.b.jpg"
+  }
+}

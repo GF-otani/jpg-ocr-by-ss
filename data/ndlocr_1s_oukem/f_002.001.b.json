@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3744,
+            304
+          ],
+          [
+            3744,
+            635
+          ],
+          [
+            3805,
+            304
+          ],
+          [
+            3805,
+            635
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "目次",
+        "isTextline": "true",
+        "confidence": 0.782,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3657,
+            104
+          ],
+          [
+            3657,
+            640
+          ],
+          [
+            3721,
+            104
+          ],
+          [
+            3721,
+            640
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "■天變地異",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3560,
+            108
+          ],
+          [
+            3560,
+            1275
+          ],
+          [
+            3633,
+            108
+          ],
+          [
+            3633,
+            1275
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "圖『大經』の本義(二)多田鼎",
+        "isTextline": "true",
+        "confidence": 0.922,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3478,
+            83
+          ],
+          [
+            3478,
+            1273
+          ],
+          [
+            3546,
+            83
+          ],
+          [
+            3546,
+            1273
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "■潮の音よしゆき",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3388,
+            110
+          ],
+          [
+            3388,
+            1273
+          ],
+          [
+            3461,
+            110
+          ],
+          [
+            3461,
+            1273
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "■灰の帝都を訪へる記多田鼎",
+        "isTextline": "true",
+        "confidence": 0.928,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3304,
+            105
+          ],
+          [
+            3304,
+            1270
+          ],
+          [
+            3374,
+            105
+          ],
+          [
+            3374,
+            1270
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "木犀花恭輔",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3220,
+            106
+          ],
+          [
+            3220,
+            1268
+          ],
+          [
+            3286,
+            106
+          ],
+          [
+            3286,
+            1268
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "■我身に引受けてKT子孃",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3127,
+            106
+          ],
+          [
+            3127,
+            1272
+          ],
+          [
+            3197,
+            106
+          ],
+          [
+            3197,
+            1272
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "■扉を開いて(二)多田鼎",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3048,
+            106
+          ],
+          [
+            3048,
+            506
+          ],
+          [
+            3112,
+            106
+          ],
+          [
+            3112,
+            506
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "■規定",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2799,
+            233
+          ],
+          [
+            2799,
+            875
+          ],
+          [
+            2936,
+            233
+          ],
+          [
+            2936,
+            875
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "天變地異",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2651,
+            130
+          ],
+          [
+            2651,
+            1336
+          ],
+          [
+            2734,
+            130
+          ],
+          [
+            2734,
+            1336
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "私共の世は、常樂の淨土でもな",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2517,
+            0
+          ],
+          [
+            2517,
+            1329
+          ],
+          [
+            2610,
+            0
+          ],
+          [
+            2610,
+            1329
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "く、神の園でもない。私共は殆ど",
+        "isTextline": "true",
+        "confidence": 0.779,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2385,
+            34
+          ],
+          [
+            2385,
+            1328
+          ],
+          [
+            2478,
+            34
+          ],
+          [
+            2478,
+            1328
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "絶間なく、天變にも地異にも脅か",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2288,
+            16
+          ],
+          [
+            2288,
+            678
+          ],
+          [
+            2363,
+            16
+          ],
+          [
+            2363,
+            678
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "されねばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2145,
+            65
+          ],
+          [
+            2145,
+            1334
+          ],
+          [
+            2237,
+            65
+          ],
+          [
+            2237,
+            1334
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "若し私共の靈も淨く、身も行も",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2015,
+            24
+          ],
+          [
+            2015,
+            1325
+          ],
+          [
+            2108,
+            24
+          ],
+          [
+            2108,
+            1325
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "淨かであつたならば、私共の世は",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1889,
+            0
+          ],
+          [
+            1889,
+            1320
+          ],
+          [
+            1975,
+            0
+          ],
+          [
+            1975,
+            1320
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "天人常に充ちた安らかさを喜ぶこ",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1754,
+            0
+          ],
+          [
+            1754,
+            1323
+          ],
+          [
+            1846,
+            0
+          ],
+          [
+            1846,
+            1323
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "とができるけれども、私共の業が",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1621,
+            4
+          ],
+          [
+            1621,
+            1326
+          ],
+          [
+            1718,
+            4
+          ],
+          [
+            1718,
+            1326
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "濁れるがために、私共は此劫濁の",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1498,
+            36
+          ],
+          [
+            1498,
+            1113
+          ],
+          [
+            1584,
+            36
+          ],
+          [
+            1584,
+            1113
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "恐ろしさに慄はねばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1360,
+            115
+          ],
+          [
+            1360,
+            1319
+          ],
+          [
+            1453,
+            115
+          ],
+          [
+            1453,
+            1319
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "外の恐ろしさは、内の濁の姿で",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1229,
+            17
+          ],
+          [
+            1229,
+            1323
+          ],
+          [
+            1323,
+            17
+          ],
+          [
+            1323,
+            1323
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ある。數多の人々は、已むを得ぬ",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1101,
+            0
+          ],
+          [
+            1101,
+            1328
+          ],
+          [
+            1192,
+            0
+          ],
+          [
+            1192,
+            1328
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "運命として泣く。私共は茲に己れ",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            974,
+            0
+          ],
+          [
+            974,
+            1328
+          ],
+          [
+            1062,
+            0
+          ],
+          [
+            1062,
+            1328
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "の業を悲しむ。或る人々は、これ",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            836,
+            27
+          ],
+          [
+            836,
+            1324
+          ],
+          [
+            934,
+            27
+          ],
+          [
+            934,
+            1324
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を神の怒としてをのゝく。私共は",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            28
+          ],
+          [
+            718,
+            848
+          ],
+          [
+            805,
+            28
+          ],
+          [
+            805,
+            848
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "茲に自分の罪を觀る。",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            580,
+            96
+          ],
+          [
+            580,
+            1315
+          ],
+          [
+            673,
+            96
+          ],
+          [
+            673,
+            1315
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "佛は呼ばせたまふ、「己に我國に",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            451,
+            0
+          ],
+          [
+            451,
+            1328
+          ],
+          [
+            540,
+            0
+          ],
+          [
+            540,
+            1328
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "到らば快く安からむ」と。私共は今",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            190,
+            16
+          ],
+          [
+            190,
+            1324
+          ],
+          [
+            283,
+            16
+          ],
+          [
+            283,
+            1324
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "歸處とならせたまふ大悲を仰がね",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            82,
+            14
+          ],
+          [
+            82,
+            406
+          ],
+          [
+            154,
+            14
+          ],
+          [
+            154,
+            406
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "ばならぬ。",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3811,
+    "img_height": 1376,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.001.b.jpg",
+    "img_name": "f_002.001.b.jpg"
+  }
+}

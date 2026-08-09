@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3689,
+            50
+          ],
+          [
+            3689,
+            1344
+          ],
+          [
+            3770,
+            50
+          ],
+          [
+            3770,
+            1344
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "せんだといふ。其恐ろしかつた川",
+        "isTextline": "true",
+        "confidence": 0.793,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3558,
+            0
+          ],
+          [
+            3558,
+            1330
+          ],
+          [
+            3640,
+            0
+          ],
+          [
+            3640,
+            1330
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "が、今は又何事も忘れたやうに、",
+        "isTextline": "true",
+        "confidence": 0.776,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3426,
+            0
+          ],
+          [
+            3426,
+            1346
+          ],
+          [
+            3510,
+            0
+          ],
+          [
+            3510,
+            1346
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "靜かに漣を立てゝ流れてゐる。川",
+        "isTextline": "true",
+        "confidence": 0.811,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3298,
+            52
+          ],
+          [
+            3298,
+            1335
+          ],
+          [
+            3377,
+            52
+          ],
+          [
+            3377,
+            1335
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "よ、爾は何を思つてゐるのであら",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3198,
+            52
+          ],
+          [
+            3198,
+            170
+          ],
+          [
+            3249,
+            52
+          ],
+          [
+            3249,
+            170
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "う。",
+        "isTextline": "true",
+        "confidence": 0.776,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3037,
+            99
+          ],
+          [
+            3037,
+            1343
+          ],
+          [
+            3120,
+            99
+          ],
+          [
+            3120,
+            1343
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "路行く人の歩が、こゝでは遲い。",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2905,
+            0
+          ],
+          [
+            2905,
+            1337
+          ],
+          [
+            2988,
+            0
+          ],
+          [
+            2988,
+            1337
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "其面は何となく悲みに染められて",
+        "isTextline": "true",
+        "confidence": 0.808,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2775,
+            46
+          ],
+          [
+            2775,
+            1345
+          ],
+          [
+            2861,
+            46
+          ],
+          [
+            2861,
+            1345
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "ゐる。死臭―悲しき人間の死其",
+        "isTextline": "true",
+        "confidence": 0.756,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2647,
+            0
+          ],
+          [
+            2647,
+            1347
+          ],
+          [
+            2728,
+            0
+          ],
+          [
+            2728,
+            1347
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一者を誰にも感ぜしむる一種の臭―",
+        "isTextline": "true",
+        "confidence": 0.832,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2512,
+            10
+          ],
+          [
+            2512,
+            1345
+          ],
+          [
+            2597,
+            10
+          ],
+          [
+            2597,
+            1345
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ーが、廣く漲つてゐる。供養の蝦",
+        "isTextline": "true",
+        "confidence": 0.813,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2383,
+            36
+          ],
+          [
+            2383,
+            1346
+          ],
+          [
+            2466,
+            36
+          ],
+          [
+            2466,
+            1346
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "夷菊と線香とを賣る者が、彼方此",
+        "isTextline": "true",
+        "confidence": 0.798,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2256,
+            0
+          ],
+          [
+            2256,
+            1341
+          ],
+          [
+            2335,
+            0
+          ],
+          [
+            2335,
+            1341
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一方にみえる。日蓮宗の太皷の音が",
+        "isTextline": "true",
+        "confidence": 0.829,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2124,
+            0
+          ],
+          [
+            2124,
+            1338
+          ],
+          [
+            2206,
+            0
+          ],
+          [
+            2206,
+            1338
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "斯る境には不似合な調を以て聞こ",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1995,
+            0
+          ],
+          [
+            1995,
+            1344
+          ],
+          [
+            2075,
+            0
+          ],
+          [
+            2075,
+            1344
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "えてきた。私は何時の間にか被服",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1863,
+            0
+          ],
+          [
+            1863,
+            1344
+          ],
+          [
+            1944,
+            0
+          ],
+          [
+            1944,
+            1344
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "一廠の跡に來た。幾回かの焔の旋風",
+        "isTextline": "true",
+        "confidence": 0.786,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1734,
+            0
+          ],
+          [
+            1734,
+            1343
+          ],
+          [
+            1817,
+            0
+          ],
+          [
+            1817,
+            1343
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "に煽りたてられ三萬六千の我同胞",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1603,
+            0
+          ],
+          [
+            1603,
+            1349
+          ],
+          [
+            1684,
+            0
+          ],
+          [
+            1684,
+            1349
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "が狂ひに狂つて終はつた處、世界",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1470,
+            47
+          ],
+          [
+            1470,
+            1347
+          ],
+          [
+            1552,
+            47
+          ],
+          [
+            1552,
+            1347
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "何處の歷史を聞いても、斯る狹き",
+        "isTextline": "true",
+        "confidence": 0.823,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1338,
+            78
+          ],
+          [
+            1338,
+            1349
+          ],
+          [
+            1421,
+            78
+          ],
+          [
+            1421,
+            1349
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "一區域にて、彼の如く短き一時期",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1205,
+            31
+          ],
+          [
+            1205,
+            1345
+          ],
+          [
+            1291,
+            31
+          ],
+          [
+            1291,
+            1345
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "にあつて、かくまで數多の屍骸を",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1081,
+            0
+          ],
+          [
+            1081,
+            1336
+          ],
+          [
+            1160,
+            0
+          ],
+          [
+            1160,
+            1336
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "「積み上げたことはないといはるゝ",
+        "isTextline": "true",
+        "confidence": 0.798,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            946,
+            34
+          ],
+          [
+            946,
+            1343
+          ],
+          [
+            1030,
+            34
+          ],
+          [
+            1030,
+            1343
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "此世の焦熱地獄の跡、かくて斯後",
+        "isTextline": "true",
+        "confidence": 0.691,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            815,
+            0
+          ],
+          [
+            815,
+            1348
+          ],
+          [
+            904,
+            0
+          ],
+          [
+            904,
+            1348
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "永く人間の反省、 謹愼、覺醒、冥",
+        "isTextline": "true",
+        "confidence": 0.761,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            686,
+            0
+          ],
+          [
+            686,
+            1338
+          ],
+          [
+            767,
+            0
+          ],
+          [
+            767,
+            1338
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一想、精進、念佛の道場となるであ",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            37
+          ],
+          [
+            561,
+            1343
+          ],
+          [
+            638,
+            37
+          ],
+          [
+            638,
+            1343
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "らう、否、さうならねばならぬ所",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            427,
+            0
+          ],
+          [
+            427,
+            1348
+          ],
+          [
+            510,
+            0
+          ],
+          [
+            510,
+            1348
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の此地に、私は來た。本所區役所",
+        "isTextline": "true",
+        "confidence": 0.756,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            0
+          ],
+          [
+            300,
+            1321
+          ],
+          [
+            378,
+            0
+          ],
+          [
+            378,
+            1321
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一の催した佛敎聯合會の追吊會は、",
+        "isTextline": "true",
+        "confidence": 0.829,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            172,
+            0
+          ],
+          [
+            172,
+            1347
+          ],
+          [
+            248,
+            0
+          ],
+          [
+            248,
+            1347
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一昨日修められたとのこと。高き白",
+        "isTextline": "true",
+        "confidence": 0.797,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            38,
+            32
+          ],
+          [
+            38,
+            1340
+          ],
+          [
+            118,
+            32
+          ],
+          [
+            118,
+            1340
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "木の卒塔婆は、廣場の中央に立て",
+        "isTextline": "true",
+        "confidence": 0.821,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3799,
+    "img_height": 1356,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.005.c.jpg",
+    "img_name": "f_002.005.c.jpg"
+  }
+}

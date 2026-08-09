@@ -1,0 +1,740 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3682,
+            67
+          ],
+          [
+            3682,
+            1347
+          ],
+          [
+            3766,
+            67
+          ],
+          [
+            3766,
+            1347
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "つて、私共の共々に深く反省せね",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3546,
+            54
+          ],
+          [
+            3546,
+            1341
+          ],
+          [
+            3635,
+            54
+          ],
+          [
+            3635,
+            1341
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "ばならぬ所でありませう。一言に",
+        "isTextline": "true",
+        "confidence": 0.824,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3415,
+            0
+          ],
+          [
+            3415,
+            1347
+          ],
+          [
+            3505,
+            0
+          ],
+          [
+            3505,
+            1347
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "「云へば「借家人根性」であります。",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3281,
+            83
+          ],
+          [
+            3281,
+            1298
+          ],
+          [
+            3369,
+            83
+          ],
+          [
+            3369,
+            1298
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "私も現に借家人でありますが、",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3150,
+            0
+          ],
+          [
+            3150,
+            1351
+          ],
+          [
+            3238,
+            0
+          ],
+          [
+            3238,
+            1351
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "現に目下喧ましい借地借家問題や",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3016,
+            53
+          ],
+          [
+            3016,
+            1340
+          ],
+          [
+            3106,
+            53
+          ],
+          [
+            3106,
+            1340
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "小作問題の如きも、その原因の一",
+        "isTextline": "true",
+        "confidence": 0.78,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2886,
+            71
+          ],
+          [
+            2886,
+            1345
+          ],
+          [
+            2975,
+            71
+          ],
+          [
+            2975,
+            1345
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "つは、この借家人根性に根ざして",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2757,
+            0
+          ],
+          [
+            2757,
+            1329
+          ],
+          [
+            2840,
+            0
+          ],
+          [
+            2840,
+            1329
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "居ると云つてよいでありませう。",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2620,
+            144
+          ],
+          [
+            2620,
+            1351
+          ],
+          [
+            2704,
+            144
+          ],
+          [
+            2704,
+            1351
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "私共は將來に生きて居るのでは",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2492,
+            59
+          ],
+          [
+            2492,
+            1333
+          ],
+          [
+            2577,
+            59
+          ],
+          [
+            2577,
+            1333
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "なくて、現在に生きて居ります。",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2356,
+            0
+          ],
+          [
+            2356,
+            1356
+          ],
+          [
+            2446,
+            0
+          ],
+          [
+            2446,
+            1356
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "假りの住居でもこゝは私共が現在",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2228,
+            70
+          ],
+          [
+            2228,
+            1354
+          ],
+          [
+            2306,
+            70
+          ],
+          [
+            2306,
+            1354
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の生を營んで居るところでありま",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2095,
+            53
+          ],
+          [
+            2095,
+            1351
+          ],
+          [
+            2180,
+            53
+          ],
+          [
+            2180,
+            1351
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "す。將來は兎に角、現在は慥かに",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1963,
+            57
+          ],
+          [
+            1963,
+            1350
+          ],
+          [
+            2050,
+            57
+          ],
+          [
+            2050,
+            1350
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "此の借家に住んで居ります。そし",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1832,
+            71
+          ],
+          [
+            1832,
+            1330
+          ],
+          [
+            1918,
+            71
+          ],
+          [
+            1918,
+            1330
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "て此處が今の我が家であります。",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1701,
+            69
+          ],
+          [
+            1701,
+            1351
+          ],
+          [
+            1785,
+            69
+          ],
+          [
+            1785,
+            1351
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "して見れば出來る丈は此の借家を",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1572,
+            65
+          ],
+          [
+            1572,
+            1352
+          ],
+          [
+            1656,
+            65
+          ],
+          [
+            1656,
+            1352
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "きれいにし住みよくするのが、自",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1441,
+            0
+          ],
+          [
+            1441,
+            1353
+          ],
+          [
+            1526,
+            0
+          ],
+          [
+            1526,
+            1353
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "分を愛する所以ではありませんか",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1177,
+            64
+          ],
+          [
+            1177,
+            1346
+          ],
+          [
+            1265,
+            64
+          ],
+          [
+            1265,
+            1346
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "もの、 どうして自分の立てる所の",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            0
+          ],
+          [
+            1046,
+            1354
+          ],
+          [
+            1132,
+            0
+          ],
+          [
+            1132,
+            1354
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "「此世をどうでもよいなどと云ひ得",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            925,
+            70
+          ],
+          [
+            925,
+            870
+          ],
+          [
+            997,
+            70
+          ],
+          [
+            997,
+            870
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "るものでありませう。",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            145
+          ],
+          [
+            787,
+            1349
+          ],
+          [
+            874,
+            145
+          ],
+          [
+            874,
+            1349
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "寔に此世は「かりずまゐ」ではあ",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            66
+          ],
+          [
+            660,
+            1347
+          ],
+          [
+            743,
+            66
+          ],
+          [
+            743,
+            1347
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "ります。併しそれは「まことのす",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            528,
+            66
+          ],
+          [
+            528,
+            1345
+          ],
+          [
+            612,
+            66
+          ],
+          [
+            612,
+            1345
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "まゐ」の前の「かりずまゐ」であり",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            395,
+            64
+          ],
+          [
+            395,
+            1353
+          ],
+          [
+            478,
+            64
+          ],
+          [
+            478,
+            1353
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ます。私共が入遠のみ親に養ひ育",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            265,
+            69
+          ],
+          [
+            265,
+            1350
+          ],
+          [
+            349,
+            69
+          ],
+          [
+            349,
+            1350
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "てられる處、云はば如來が私に作",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            140,
+            62
+          ],
+          [
+            140,
+            1348
+          ],
+          [
+            220,
+            62
+          ],
+          [
+            220,
+            1348
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "らきかけて下さる尊い道場であり",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            8,
+            64
+          ],
+          [
+            8,
+            1357
+          ],
+          [
+            88,
+            64
+          ],
+          [
+            88,
+            1357
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ます。されば此の世このまゝが淨",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3827,
+    "img_height": 1349,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.004.h.jpg",
+    "img_name": "jpg.004.h.jpg"
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3707,
+            95
+          ],
+          [
+            3707,
+            1176
+          ],
+          [
+            3793,
+            95
+          ],
+          [
+            3793,
+            1176
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "に乘つて、東京にかへつた。",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3445,
+            172
+          ],
+          [
+            3445,
+            1391
+          ],
+          [
+            3532,
+            172
+          ],
+          [
+            3532,
+            1391
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "廿八日、午前三時、眠が不意の",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3316,
+            88
+          ],
+          [
+            3316,
+            1398
+          ],
+          [
+            3399,
+            88
+          ],
+          [
+            3399,
+            1398
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "人聲にさまされた。三河の一同朋",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3178,
+            97
+          ],
+          [
+            3178,
+            1393
+          ],
+          [
+            3265,
+            97
+          ],
+          [
+            3265,
+            1393
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "の疾が急に重くなつたとの知らせ",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3053,
+            94
+          ],
+          [
+            3053,
+            1389
+          ],
+          [
+            3134,
+            94
+          ],
+          [
+            3134,
+            1389
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "であつた。そこで千葉並に此市の",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2916,
+            83
+          ],
+          [
+            2916,
+            1382
+          ],
+          [
+            3004,
+            83
+          ],
+          [
+            3004,
+            1382
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "數多の同朋を訪ふことを控えて、",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2787,
+            90
+          ],
+          [
+            2787,
+            1399
+          ],
+          [
+            2873,
+            90
+          ],
+          [
+            2873,
+            1399
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "急いで歸ることに定めた。唯松澤",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2650,
+            92
+          ],
+          [
+            2650,
+            1399
+          ],
+          [
+            2740,
+            92
+          ],
+          [
+            2740,
+            1399
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "病院の一患者と、下戸塚の一親戚",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2523,
+            98
+          ],
+          [
+            2523,
+            1394
+          ],
+          [
+            2606,
+            98
+          ],
+          [
+            2606,
+            1394
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "とは、如何しても尋ねゝばならぬ",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2393,
+            104
+          ],
+          [
+            2393,
+            1397
+          ],
+          [
+            2477,
+            104
+          ],
+          [
+            2477,
+            1397
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ために、雨を冐して之を訪ひ、午",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2257,
+            91
+          ],
+          [
+            2257,
+            1371
+          ],
+          [
+            2343,
+            91
+          ],
+          [
+            2343,
+            1371
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "後一時五十五分、 新宿を立つた。",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2129,
+            179
+          ],
+          [
+            2129,
+            1397
+          ],
+          [
+            2211,
+            179
+          ],
+          [
+            2211,
+            1397
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "汽車は與瀬で止まつた。其のさ",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1994,
+            100
+          ],
+          [
+            1994,
+            1398
+          ],
+          [
+            2079,
+            100
+          ],
+          [
+            2079,
+            1398
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "きに震害のある處があるとのこと",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1864,
+            100
+          ],
+          [
+            1864,
+            1400
+          ],
+          [
+            1948,
+            100
+          ],
+          [
+            1948,
+            1400
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "であつた。廿町程の間畫のやうな",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1733,
+            99
+          ],
+          [
+            1733,
+            1395
+          ],
+          [
+            1819,
+            99
+          ],
+          [
+            1819,
+            1395
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "山道を歩むで、六時、再び汽車中",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1601,
+            106
+          ],
+          [
+            1601,
+            1397
+          ],
+          [
+            1691,
+            106
+          ],
+          [
+            1691,
+            1397
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "の人となつた。けれども腰を下す",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1474,
+            106
+          ],
+          [
+            1474,
+            1399
+          ],
+          [
+            1559,
+            106
+          ],
+          [
+            1559,
+            1399
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "べき席がない。名古屋まで十四時",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1345,
+            97
+          ],
+          [
+            1345,
+            922
+          ],
+          [
+            1425,
+            97
+          ],
+          [
+            1425,
+            922
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "間立ちづめであつた。",
+        "isTextline": "true",
+        "confidence": 0.802,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1215,
+            186
+          ],
+          [
+            1215,
+            1398
+          ],
+          [
+            1300,
+            186
+          ],
+          [
+            1300,
+            1398
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "名古屋に來て、直に東海道の列",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1083,
+            100
+          ],
+          [
+            1083,
+            1397
+          ],
+          [
+            1170,
+            100
+          ],
+          [
+            1170,
+            1397
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "車に乘かへ、十時、故郷の人とな",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            953,
+            111
+          ],
+          [
+            953,
+            1401
+          ],
+          [
+            1041,
+            111
+          ],
+          [
+            1041,
+            1401
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "つた。病の篤かつた同朋は、此臆",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            821,
+            105
+          ],
+          [
+            821,
+            1396
+          ],
+          [
+            914,
+            105
+          ],
+          [
+            914,
+            1396
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "既に彼世の人となつてあつた。其",
+        "isTextline": "true",
+        "confidence": 0.843,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            694,
+            104
+          ],
+          [
+            694,
+            1196
+          ],
+          [
+            779,
+            104
+          ],
+          [
+            779,
+            1196
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "家を訪うて後、寺に歸つた。",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            561,
+            184
+          ],
+          [
+            561,
+            1399
+          ],
+          [
+            650,
+            184
+          ],
+          [
+            650,
+            1399
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "七日の間の東京は、私に尊い致",
+        "isTextline": "true",
+        "confidence": 0.76,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            433,
+            109
+          ],
+          [
+            433,
+            1397
+          ],
+          [
+            517,
+            109
+          ],
+          [
+            517,
+            1397
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "をあたへた。其激しい轉變の相は、",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            298,
+            113
+          ],
+          [
+            298,
+            1400
+          ],
+          [
+            391,
+            113
+          ],
+          [
+            391,
+            1400
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "私には一生忘れられぬであらう所",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            171,
+            119
+          ],
+          [
+            171,
+            1398
+          ],
+          [
+            261,
+            119
+          ],
+          [
+            261,
+            1398
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "の大切な經典である。 其上、 東古",
+        "isTextline": "true",
+        "confidence": 0.823,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            44,
+            124
+          ],
+          [
+            44,
+            1399
+          ],
+          [
+            125,
+            124
+          ],
+          [
+            125,
+            1399
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "の市民が、電車の車掌も店の人も",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3856,
+    "img_height": 1400,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.008.e.jpg",
+    "img_name": "f_002.008.e.jpg"
+  }
+}

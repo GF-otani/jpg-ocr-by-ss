@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3684,
+            0
+          ],
+          [
+            3684,
+            1343
+          ],
+          [
+            3768,
+            0
+          ],
+          [
+            3768,
+            1343
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "心に入り、廣く此世に流れむため",
+        "isTextline": "true",
+        "confidence": 0.837,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3552,
+            0
+          ],
+          [
+            3552,
+            1349
+          ],
+          [
+            3638,
+            0
+          ],
+          [
+            3638,
+            1349
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一に、先づ低く近く、只今此處にを",
+        "isTextline": "true",
+        "confidence": 0.812,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3424,
+            52
+          ],
+          [
+            3424,
+            1357
+          ],
+          [
+            3508,
+            52
+          ],
+          [
+            3508,
+            1357
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "る此私共に敎へられ聞かしめたま",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3293,
+            0
+          ],
+          [
+            3293,
+            1357
+          ],
+          [
+            3381,
+            0
+          ],
+          [
+            3381,
+            1357
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "「ふ斯『大經』の上である。如來は其",
+        "isTextline": "true",
+        "confidence": 0.808,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3166,
+            0
+          ],
+          [
+            3166,
+            1350
+          ],
+          [
+            3249,
+            0
+          ],
+          [
+            3249,
+            1350
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "御光にも、其御力にも、其御姿の",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3034,
+            53
+          ],
+          [
+            3034,
+            1346
+          ],
+          [
+            3115,
+            53
+          ],
+          [
+            3115,
+            1346
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "面にも、常に其御眞實をあらはさ",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2901,
+            49
+          ],
+          [
+            2901,
+            1355
+          ],
+          [
+            2985,
+            49
+          ],
+          [
+            2985,
+            1355
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "せたまふけれども、 煩惱に蔽はれ",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2775,
+            0
+          ],
+          [
+            2775,
+            1351
+          ],
+          [
+            2859,
+            0
+          ],
+          [
+            2859,
+            1351
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "てゐる此愚かな兒のために、今は",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2643,
+            0
+          ],
+          [
+            2643,
+            1354
+          ],
+          [
+            2728,
+            0
+          ],
+          [
+            2728,
+            1354
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "其全眞實をば、其本願の第十七の",
+        "isTextline": "true",
+        "confidence": 0.807,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2508,
+            0
+          ],
+          [
+            2508,
+            1348
+          ],
+          [
+            2591,
+            0
+          ],
+          [
+            2591,
+            1348
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "「御誓によつて、其本願の御教たる",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2381,
+            0
+          ],
+          [
+            2381,
+            1353
+          ],
+          [
+            2465,
+            0
+          ],
+          [
+            2465,
+            1353
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "『大經』の上に、太陽を見るよりも",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2249,
+            0
+          ],
+          [
+            2249,
+            1358
+          ],
+          [
+            2334,
+            0
+          ],
+          [
+            2334,
+            1358
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "一明らかに示させられた。若し如來",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2118,
+            44
+          ],
+          [
+            2118,
+            1348
+          ],
+          [
+            2199,
+            44
+          ],
+          [
+            2199,
+            1348
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "の眞實が、外に現れたまふならば",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1985,
+            0
+          ],
+          [
+            1985,
+            1345
+          ],
+          [
+            2069,
+            0
+          ],
+          [
+            2069,
+            1345
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "「私共は常に外をさがさねばならぬ",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1855,
+            0
+          ],
+          [
+            1855,
+            1310
+          ],
+          [
+            1937,
+            0
+          ],
+          [
+            1937,
+            1310
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "「若し内に潜みたまふものならば、",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1723,
+            52
+          ],
+          [
+            1723,
+            1348
+          ],
+          [
+            1805,
+            52
+          ],
+          [
+            1805,
+            1348
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "私共は絶えまなく内をながめねば",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1597,
+            55
+          ],
+          [
+            1597,
+            1354
+          ],
+          [
+            1673,
+            55
+          ],
+          [
+            1673,
+            1354
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ならぬ。けれども今はさうではな",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1462,
+            0
+          ],
+          [
+            1462,
+            1351
+          ],
+          [
+            1549,
+            0
+          ],
+          [
+            1549,
+            1351
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一かつた。佛は其御敎を以て私共の",
+        "isTextline": "true",
+        "confidence": 0.853,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1335,
+            35
+          ],
+          [
+            1335,
+            1345
+          ],
+          [
+            1414,
+            35
+          ],
+          [
+            1414,
+            1345
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "外から内に其御心を示して下さる",
+        "isTextline": "true",
+        "confidence": 0.823,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1202,
+            0
+          ],
+          [
+            1202,
+            1349
+          ],
+          [
+            1285,
+            0
+          ],
+          [
+            1285,
+            1349
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "『大經』の御教は、月をさす指にた",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1073,
+            0
+          ],
+          [
+            1073,
+            1354
+          ],
+          [
+            1151,
+            0
+          ],
+          [
+            1151,
+            1354
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "一とへてはならぬ。月の光であつた。",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            938,
+            0
+          ],
+          [
+            938,
+            1347
+          ],
+          [
+            1020,
+            0
+          ],
+          [
+            1020,
+            1347
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一佛が御自分を私共に開き私共にさ",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            812,
+            46
+          ],
+          [
+            812,
+            1345
+          ],
+          [
+            893,
+            46
+          ],
+          [
+            893,
+            1345
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "づけたまふために、此仰せを聞か",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            36
+          ],
+          [
+            672,
+            1345
+          ],
+          [
+            759,
+            36
+          ],
+          [
+            759,
+            1345
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "せたまふのであつた。今は私共は",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            0
+          ],
+          [
+            549,
+            960
+          ],
+          [
+            627,
+            0
+          ],
+          [
+            627,
+            960
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "たゞ聞く一つであつた。",
+        "isTextline": "true",
+        "confidence": 0.817,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            412,
+            44
+          ],
+          [
+            412,
+            1353
+          ],
+          [
+            500,
+            44
+          ],
+          [
+            500,
+            1353
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "『大經』の宗敎は、研究に本づく宗",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            0
+          ],
+          [
+            283,
+            1340
+          ],
+          [
+            369,
+            0
+          ],
+          [
+            369,
+            1340
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一教でなく、修行を先とする宗教で",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            153,
+            0
+          ],
+          [
+            153,
+            1345
+          ],
+          [
+            237,
+            0
+          ],
+          [
+            237,
+            1345
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "「なく、又内觀や祈祷の宗教でもな",
+        "isTextline": "true",
+        "confidence": 0.832,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            26,
+            40
+          ],
+          [
+            26,
+            1342
+          ],
+          [
+            108,
+            40
+          ],
+          [
+            108,
+            1342
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "く、一に聽聞の宗教であつた。か",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3852,
+    "img_height": 1390,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.003.b.jpg",
+    "img_name": "jpg.003.b.jpg"
+  }
+}

@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3695,
+            0
+          ],
+          [
+            3695,
+            1280
+          ],
+          [
+            3773,
+            0
+          ],
+          [
+            3773,
+            1280
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "として使ふのなら、それで好いか",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3564,
+            0
+          ],
+          [
+            3564,
+            1289
+          ],
+          [
+            3644,
+            0
+          ],
+          [
+            3644,
+            1289
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "も知れませぬが、併しそれは餘り",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3432,
+            0
+          ],
+          [
+            3432,
+            1296
+          ],
+          [
+            3514,
+            0
+          ],
+          [
+            3514,
+            1296
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "に如來の語の濫用ではありますま",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3299,
+            0
+          ],
+          [
+            3299,
+            1289
+          ],
+          [
+            3383,
+            0
+          ],
+          [
+            3383,
+            1289
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "いか。死や病を(現に私も病人で",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3171,
+            0
+          ],
+          [
+            3171,
+            1294
+          ],
+          [
+            3257,
+            0
+          ],
+          [
+            3257,
+            1294
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ありますが)除くことの出來ぬ此",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3044,
+            0
+          ],
+          [
+            3044,
+            1291
+          ],
+          [
+            3125,
+            0
+          ],
+          [
+            3125,
+            1291
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "世が、このまゝ淨土だと云ふこと",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2909,
+            0
+          ],
+          [
+            2909,
+            1297
+          ],
+          [
+            2994,
+            0
+          ],
+          [
+            2994,
+            1297
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "は、餘りに如來の御心勞を撥無し",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2782,
+            10
+          ],
+          [
+            2782,
+            1086
+          ],
+          [
+            2860,
+            10
+          ],
+          [
+            2860,
+            1086
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "た言と云はねばなりませぬ。",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2649,
+            90
+          ],
+          [
+            2649,
+            1295
+          ],
+          [
+            2731,
+            90
+          ],
+          [
+            2731,
+            1295
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "茲に若し掃き清められた大通り",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2519,
+            0
+          ],
+          [
+            2519,
+            1294
+          ],
+          [
+            2602,
+            0
+          ],
+          [
+            2602,
+            1294
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の眞中を、禮裝美々しく着飾つて、",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2385,
+            0
+          ],
+          [
+            2385,
+            1295
+          ],
+          [
+            2468,
+            0
+          ],
+          [
+            2468,
+            1295
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "步調を正し、威儀を整へて肅々と",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2257,
+            0
+          ],
+          [
+            2257,
+            1304
+          ],
+          [
+            2339,
+            0
+          ],
+          [
+            2339,
+            1304
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "步を運ぶ偉丈夫を見たならば、人",
+        "isTextline": "true",
+        "confidence": 0.826,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2123,
+            0
+          ],
+          [
+            2123,
+            1299
+          ],
+          [
+            2208,
+            0
+          ],
+          [
+            2208,
+            1299
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "々は先づ畏敬の念を以て、此人を",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1993,
+            0
+          ],
+          [
+            1993,
+            1307
+          ],
+          [
+            2077,
+            0
+          ],
+          [
+            2077,
+            1307
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "仰ぐでありませう。併し若し近寄",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1861,
+            4
+          ],
+          [
+            1861,
+            1299
+          ],
+          [
+            1947,
+            4
+          ],
+          [
+            1947,
+            1299
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "つて、その行先を尋ねた時、「俺は",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1728,
+            0
+          ],
+          [
+            1728,
+            1297
+          ],
+          [
+            1816,
+            0
+          ],
+          [
+            1816,
+            1297
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "行先を知らぬ。只步く丈けだ。」と",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1601,
+            0
+          ],
+          [
+            1601,
+            1305
+          ],
+          [
+            1684,
+            0
+          ],
+          [
+            1684,
+            1305
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "答へたなら什うでせう。人々はそ",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1467,
+            0
+          ],
+          [
+            1467,
+            1300
+          ],
+          [
+            1552,
+            0
+          ],
+          [
+            1552,
+            1300
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "の正氣か否かをさへ疑ひはしない",
+        "isTextline": "true",
+        "confidence": 0.79,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1347,
+            4
+          ],
+          [
+            1347,
+            392
+          ],
+          [
+            1422,
+            4
+          ],
+          [
+            1422,
+            392
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "でせうか。",
+        "isTextline": "true",
+        "confidence": 0.765,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1206,
+            70
+          ],
+          [
+            1206,
+            1300
+          ],
+          [
+            1294,
+            70
+          ],
+          [
+            1294,
+            1300
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "處が實は私共が大ていは行先を",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1076,
+            6
+          ],
+          [
+            1076,
+            1297
+          ],
+          [
+            1164,
+            6
+          ],
+          [
+            1164,
+            1297
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "知らずに歩いて居るのです。それ",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            943,
+            9
+          ],
+          [
+            943,
+            1303
+          ],
+          [
+            1032,
+            9
+          ],
+          [
+            1032,
+            1303
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "ばかりではなく、此人の樣に行儀",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            817,
+            0
+          ],
+          [
+            817,
+            1296
+          ],
+          [
+            903,
+            0
+          ],
+          [
+            903,
+            1296
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "正しくあらうともせずして、「この",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            684,
+            0
+          ],
+          [
+            684,
+            1295
+          ],
+          [
+            769,
+            0
+          ],
+          [
+            769,
+            1295
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "世にし樂しくあらば來生には虫に",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            556,
+            0
+          ],
+          [
+            556,
+            1292
+          ],
+          [
+            637,
+            0
+          ],
+          [
+            637,
+            1292
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "も鳥にも吾れはなりなむ」と詠つ",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            425,
+            0
+          ],
+          [
+            425,
+            1260
+          ],
+          [
+            506,
+            0
+          ],
+          [
+            506,
+            1260
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "た奈良朝時代の享樂者と同じく、",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            293,
+            0
+          ],
+          [
+            293,
+            1297
+          ],
+          [
+            379,
+            0
+          ],
+          [
+            379,
+            1297
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "毎日醉つぱらつて暮して居るので",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            1
+          ],
+          [
+            169,
+            390
+          ],
+          [
+            243,
+            1
+          ],
+          [
+            243,
+            390
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "あります。",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            35,
+            81
+          ],
+          [
+            35,
+            1296
+          ],
+          [
+            117,
+            81
+          ],
+          [
+            117,
+            1296
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "けれども若し今夜のうちに天地",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3825,
+    "img_height": 1376,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.003.d.jpg",
+    "img_name": "jpg.003.d.jpg"
+  }
+}

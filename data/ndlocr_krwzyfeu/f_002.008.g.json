@@ -1,0 +1,818 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3723,
+            69
+          ],
+          [
+            3723,
+            1011
+          ],
+          [
+            3794,
+            69
+          ],
+          [
+            3794,
+            1011
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "すと、涙なしにはゐられませぬ。",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3612,
+            129
+          ],
+          [
+            3612,
+            1372
+          ],
+          [
+            3679,
+            129
+          ],
+          [
+            3679,
+            1372
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "誠のない心にさへ、この悲みで一ぱいにな",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3500,
+            77
+          ],
+          [
+            3500,
+            1373
+          ],
+          [
+            3570,
+            77
+          ],
+          [
+            3570,
+            1373
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "りますのに、御慈悲の御おやの御胸を御いた",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3388,
+            76
+          ],
+          [
+            3388,
+            1368
+          ],
+          [
+            3458,
+            76
+          ],
+          [
+            3458,
+            1368
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "めどほしにしてきたことを、恐多く思はせて",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3280,
+            72
+          ],
+          [
+            3280,
+            1372
+          ],
+          [
+            3347,
+            72
+          ],
+          [
+            3347,
+            1372
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "頂きます。どうか自分たちの力の限、この形",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3165,
+            65
+          ],
+          [
+            3165,
+            1373
+          ],
+          [
+            3235,
+            65
+          ],
+          [
+            3235,
+            1373
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "害にをのゝいた人々の心を、御親のこゝろに",
+        "isTextline": "true",
+        "confidence": 0.842,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3055,
+            79
+          ],
+          [
+            3055,
+            1242
+          ],
+          [
+            3122,
+            79
+          ],
+          [
+            3122,
+            1242
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ふれさせる事に盡くさねばなりませぬ。",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2845,
+            271
+          ],
+          [
+            2845,
+            1053
+          ],
+          [
+            2966,
+            271
+          ],
+          [
+            2966,
+            1053
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "扉を開いて",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2761,
+            863
+          ],
+          [
+            2761,
+            1324
+          ],
+          [
+            2819,
+            863
+          ],
+          [
+            2819,
+            1324
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "多 田 鼎",
+        "isTextline": "true",
+        "confidence": 0.748,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2614,
+            341
+          ],
+          [
+            2614,
+            931
+          ],
+          [
+            2678,
+            341
+          ],
+          [
+            2678,
+            931
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "二、天王祭の夜",
+        "isTextline": "true",
+        "confidence": 0.444,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2496,
+            142
+          ],
+          [
+            2496,
+            1369
+          ],
+          [
+            2570,
+            142
+          ],
+          [
+            2570,
+            1369
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "岡崎の天王祭の夜、菅生川の上の船にてさ",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2390,
+            149
+          ],
+          [
+            2390,
+            1370
+          ],
+          [
+            2462,
+            149
+          ],
+          [
+            2462,
+            1370
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "さぐる煙火が爆發して、數名の小兒が猛火",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2277,
+            149
+          ],
+          [
+            2277,
+            1367
+          ],
+          [
+            2357,
+            149
+          ],
+          [
+            2357,
+            1367
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "のなかで、狂死をした。或若者は、すばや",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2170,
+            146
+          ],
+          [
+            2170,
+            1365
+          ],
+          [
+            2239,
+            146
+          ],
+          [
+            2239,
+            1365
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "く水に飛込むで、死を免れた。亡くなつた",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2055,
+            145
+          ],
+          [
+            2055,
+            1366
+          ],
+          [
+            2130,
+            145
+          ],
+          [
+            2130,
+            1366
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "小兒の母は狂人のやうになつて神を怨むで",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1949,
+            146
+          ],
+          [
+            1949,
+            1369
+          ],
+          [
+            2020,
+            146
+          ],
+          [
+            2020,
+            1369
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ゐる。助かつた若者は偏に神の御庇ぞと立",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1836,
+            147
+          ],
+          [
+            1836,
+            1371
+          ],
+          [
+            1911,
+            147
+          ],
+          [
+            1911,
+            1371
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "んでゐる。私共は之を如何やうに考へたら",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1728,
+            145
+          ],
+          [
+            1728,
+            1288
+          ],
+          [
+            1794,
+            145
+          ],
+          [
+            1794,
+            1288
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "ば善いか、教をねがふ。(岡崎、一同朋)",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1589,
+            164
+          ],
+          [
+            1589,
+            1341
+          ],
+          [
+            1670,
+            164
+          ],
+          [
+            1670,
+            1341
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "聞く所によれば、天王祭の夜、",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1456,
+            87
+          ],
+          [
+            1456,
+            1370
+          ],
+          [
+            1539,
+            87
+          ],
+          [
+            1539,
+            1370
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "煙火の船には、子供を乘せぬとい",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1331,
+            84
+          ],
+          [
+            1331,
+            1347
+          ],
+          [
+            1413,
+            84
+          ],
+          [
+            1413,
+            1347
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "ふのが、前からの定めであつた。",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1195,
+            79
+          ],
+          [
+            1195,
+            1368
+          ],
+          [
+            1276,
+            79
+          ],
+          [
+            1276,
+            1368
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "然るに何時となく此警戒が弛むで",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1069,
+            91
+          ],
+          [
+            1069,
+            1372
+          ],
+          [
+            1148,
+            91
+          ],
+          [
+            1148,
+            1372
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "つひに斯る氣の毒なことができた",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            933,
+            79
+          ],
+          [
+            933,
+            1370
+          ],
+          [
+            1014,
+            79
+          ],
+          [
+            1014,
+            1370
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "固より此度の事の由つて來る其本",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            805,
+            85
+          ],
+          [
+            805,
+            1366
+          ],
+          [
+            884,
+            85
+          ],
+          [
+            884,
+            1366
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "を遠く遠く尋ぬれば、前の世まで",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            670,
+            88
+          ],
+          [
+            670,
+            1370
+          ],
+          [
+            756,
+            88
+          ],
+          [
+            756,
+            1370
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "も遡らねばならぬが、近くは其子",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            545,
+            89
+          ],
+          [
+            545,
+            1366
+          ],
+          [
+            624,
+            89
+          ],
+          [
+            624,
+            1366
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "供及び關係者の油斷が本であつ",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            409,
+            98
+          ],
+          [
+            409,
+            1365
+          ],
+          [
+            496,
+            98
+          ],
+          [
+            496,
+            1365
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "た。然るに此自分の責任を忘れて、",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            283,
+            95
+          ],
+          [
+            283,
+            1368
+          ],
+          [
+            364,
+            95
+          ],
+          [
+            364,
+            1368
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "偏に神を怨むといふことは、大き",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            152,
+            92
+          ],
+          [
+            152,
+            1356
+          ],
+          [
+            235,
+            92
+          ],
+          [
+            235,
+            1356
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "な誤である。天王の神の恩德は、",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            22,
+            89
+          ],
+          [
+            22,
+            1364
+          ],
+          [
+            103,
+            89
+          ],
+          [
+            103,
+            1364
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "斯る油斷の者をも救ふといふこと",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3835,
+    "img_height": 1372,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.008.g.jpg",
+    "img_name": "f_002.008.g.jpg"
+  }
+}

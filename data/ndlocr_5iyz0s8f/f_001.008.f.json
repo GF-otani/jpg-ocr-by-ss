@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3812,
+            0
+          ],
+          [
+            3812,
+            1364
+          ],
+          [
+            3902,
+            0
+          ],
+          [
+            3902,
+            1364
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "共に、善意もない、何もない。其",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3678,
+            0
+          ],
+          [
+            3678,
+            1358
+          ],
+          [
+            3762,
+            0
+          ],
+          [
+            3762,
+            1358
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一右に倒れるのも、左にころぶのも",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3542,
+            39
+          ],
+          [
+            3542,
+            1356
+          ],
+          [
+            3629,
+            39
+          ],
+          [
+            3629,
+            1356
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "此方の事の是非をさばくものでは",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3417,
+            46
+          ],
+          [
+            3417,
+            519
+          ],
+          [
+            3493,
+            46
+          ],
+          [
+            3493,
+            519
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ありませぬ。",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3280,
+            53
+          ],
+          [
+            3280,
+            1351
+          ],
+          [
+            3362,
+            53
+          ],
+          [
+            3362,
+            1351
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "ひよつとすると其女性は、神か",
+        "isTextline": "true",
+        "confidence": 0.879,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3146,
+            12
+          ],
+          [
+            3146,
+            1356
+          ],
+          [
+            3231,
+            12
+          ],
+          [
+            3231,
+            1356
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "佛かの思召が、其箸に現はるゝの",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3017,
+            0
+          ],
+          [
+            3017,
+            1358
+          ],
+          [
+            3100,
+            0
+          ],
+          [
+            3100,
+            1358
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "だといふやうな信念をもつてゐる",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2885,
+            0
+          ],
+          [
+            2885,
+            1367
+          ],
+          [
+            2965,
+            0
+          ],
+          [
+            2965,
+            1367
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "一かも分りませぬ。是が一般のト占",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2749,
+            48
+          ],
+          [
+            2749,
+            1362
+          ],
+          [
+            2836,
+            48
+          ],
+          [
+            2836,
+            1362
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "や御籖の行はるゝ一原因でありま",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2624,
+            0
+          ],
+          [
+            2624,
+            1326
+          ],
+          [
+            2704,
+            0
+          ],
+          [
+            2704,
+            1326
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "せう。けれども此場合において、",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2487,
+            0
+          ],
+          [
+            2487,
+            1352
+          ],
+          [
+            2565,
+            0
+          ],
+          [
+            2565,
+            1352
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "一是が神意又は佛意であると定むる",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2357,
+            59
+          ],
+          [
+            2357,
+            1362
+          ],
+          [
+            2437,
+            59
+          ],
+          [
+            2437,
+            1362
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "ことは、全く人間自らの思惑であ",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2226,
+            52
+          ],
+          [
+            2226,
+            1372
+          ],
+          [
+            2307,
+            52
+          ],
+          [
+            2307,
+            1372
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ることを、私共は忘れてはなりま",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2097,
+            0
+          ],
+          [
+            2097,
+            1377
+          ],
+          [
+            2176,
+            0
+          ],
+          [
+            2176,
+            1377
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "せぬ、私共は動ともすると、自分",
+        "isTextline": "true",
+        "confidence": 0.792,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1959,
+            61
+          ],
+          [
+            1959,
+            1368
+          ],
+          [
+            2042,
+            61
+          ],
+          [
+            2042,
+            1368
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "で自分を欺いて、自分を慰めてゐ",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1831,
+            49
+          ],
+          [
+            1831,
+            1374
+          ],
+          [
+            1920,
+            49
+          ],
+          [
+            1920,
+            1374
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "ることが少なくない。「攝理」、「天",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1700,
+            45
+          ],
+          [
+            1700,
+            1374
+          ],
+          [
+            1789,
+            45
+          ],
+          [
+            1789,
+            1374
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "佑」などの觀念にも、これが多い。",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1565,
+            0
+          ],
+          [
+            1565,
+            1367
+          ],
+          [
+            1650,
+            0
+          ],
+          [
+            1650,
+            1367
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一彼女性は此迷信から夙く脱れねば",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1445,
+            57
+          ],
+          [
+            1445,
+            531
+          ],
+          [
+            1521,
+            57
+          ],
+          [
+            1521,
+            531
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "なりませぬ。",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1300,
+            152
+          ],
+          [
+            1300,
+            1371
+          ],
+          [
+            1390,
+            152
+          ],
+          [
+            1390,
+            1371
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "かくいはゞ貴方は、彼の一女性",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1167,
+            67
+          ],
+          [
+            1167,
+            1372
+          ],
+          [
+            1252,
+            67
+          ],
+          [
+            1252,
+            1372
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "にとつて、唯一の顧問たる一本",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1036,
+            0
+          ],
+          [
+            1036,
+            1366
+          ],
+          [
+            1122,
+            0
+          ],
+          [
+            1122,
+            1366
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "一の箸を奪ふといふことは殘酷であ",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            905,
+            63
+          ],
+          [
+            905,
+            1323
+          ],
+          [
+            988,
+            63
+          ],
+          [
+            988,
+            1323
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "る」と申さるゝかも知れませぬ。",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            776,
+            51
+          ],
+          [
+            776,
+            1360
+          ],
+          [
+            859,
+            51
+          ],
+          [
+            859,
+            1360
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "けれども私共は奪ふだけではない",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            642,
+            0
+          ],
+          [
+            642,
+            1361
+          ],
+          [
+            727,
+            0
+          ],
+          [
+            727,
+            1361
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "「邪見を奪ふのは眞理を與ふるため",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            517,
+            65
+          ],
+          [
+            517,
+            1374
+          ],
+          [
+            599,
+            65
+          ],
+          [
+            599,
+            1374
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "である。『大經』の眞宗は、彼女をし",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            387,
+            0
+          ],
+          [
+            387,
+            1376
+          ],
+          [
+            475,
+            0
+          ],
+          [
+            475,
+            1376
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "て座敷一室の普請の是非をまで明",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            261,
+            0
+          ],
+          [
+            261,
+            1390
+          ],
+          [
+            343,
+            0
+          ],
+          [
+            343,
+            1390
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "らかに教へたまふのである『大經』",
+        "isTextline": "true",
+        "confidence": 0.818,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            124,
+            71
+          ],
+          [
+            124,
+            1383
+          ],
+          [
+            208,
+            71
+          ],
+          [
+            208,
+            1383
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "の宗教は、單に淨土往生のみを勸",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3985,
+    "img_height": 1413,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.008.f.jpg",
+    "img_name": "f_001.008.f.jpg"
+  }
+}

@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3698,
+            0
+          ],
+          [
+            3698,
+            1312
+          ],
+          [
+            3778,
+            0
+          ],
+          [
+            3778,
+            1312
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "本の煙突の外、どこにも煙の上が",
+        "isTextline": "true",
+        "confidence": 0.811,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3567,
+            0
+          ],
+          [
+            3567,
+            1320
+          ],
+          [
+            3651,
+            0
+          ],
+          [
+            3651,
+            1320
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "るのが見えぬ。九時、芝浦に上が",
+        "isTextline": "true",
+        "confidence": 0.778,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3434,
+            0
+          ],
+          [
+            3434,
+            1312
+          ],
+          [
+            3517,
+            0
+          ],
+          [
+            3517,
+            1312
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "つた。一隊の兵卒が岸邊に並んで",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3303,
+            0
+          ],
+          [
+            3303,
+            1286
+          ],
+          [
+            3385,
+            0
+          ],
+          [
+            3385,
+            1286
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ゐた。誰も別段の調べを受けず、",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3165,
+            0
+          ],
+          [
+            3165,
+            1323
+          ],
+          [
+            3247,
+            0
+          ],
+          [
+            3247,
+            1323
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "思ひ思ひに散つた。私は獨り金杉",
+        "isTextline": "true",
+        "confidence": 0.827,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3034,
+            18
+          ],
+          [
+            3034,
+            1324
+          ],
+          [
+            3117,
+            18
+          ],
+          [
+            3117,
+            1324
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "の通に出た。雨のなかを、忙はし",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2905,
+            0
+          ],
+          [
+            2905,
+            1318
+          ],
+          [
+            2983,
+            0
+          ],
+          [
+            2983,
+            1318
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "げに人々の行きかふさま、まるで",
+        "isTextline": "true",
+        "confidence": 0.806,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2770,
+            0
+          ],
+          [
+            2770,
+            1321
+          ],
+          [
+            2855,
+            0
+          ],
+          [
+            2855,
+            1321
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "戰場のやうである。燒け果てた町",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2640,
+            0
+          ],
+          [
+            2640,
+            1324
+          ],
+          [
+            2720,
+            0
+          ],
+          [
+            2720,
+            1324
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "町の電柱に貼つてある愛知佛教會",
+        "isTextline": "true",
+        "confidence": 0.789,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2507,
+            0
+          ],
+          [
+            2507,
+            1324
+          ],
+          [
+            2589,
+            0
+          ],
+          [
+            2589,
+            1324
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "の兒童救護の張札が、私の胸を温",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2386,
+            33
+          ],
+          [
+            2386,
+            237
+          ],
+          [
+            2457,
+            33
+          ],
+          [
+            2457,
+            237
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "めた。",
+        "isTextline": "true",
+        "confidence": 0.724,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2246,
+            95
+          ],
+          [
+            2246,
+            1326
+          ],
+          [
+            2324,
+            95
+          ],
+          [
+            2324,
+            1326
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "私は三田の畑田六司君を訪ひ君",
+        "isTextline": "true",
+        "confidence": 0.819,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2117,
+            25
+          ],
+          [
+            2117,
+            1279
+          ],
+          [
+            2196,
+            25
+          ],
+          [
+            2196,
+            1279
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に送られ麻布第三聯隊を望むで、",
+        "isTextline": "true",
+        "confidence": 0.824,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1984,
+            0
+          ],
+          [
+            1984,
+            1328
+          ],
+          [
+            2063,
+            0
+          ],
+          [
+            2063,
+            1328
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "其兵卒が一日の非常召集に己をす",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1849,
+            0
+          ],
+          [
+            1849,
+            1322
+          ],
+          [
+            1931,
+            0
+          ],
+          [
+            1931,
+            1322
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "てゝ働いた尊き勞作を思ひつゝ新",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1721,
+            0
+          ],
+          [
+            1721,
+            1321
+          ],
+          [
+            1801,
+            0
+          ],
+          [
+            1801,
+            1321
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "宿に向つた。途中、バラツクが多",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1586,
+            19
+          ],
+          [
+            1586,
+            1326
+          ],
+          [
+            1670,
+            19
+          ],
+          [
+            1670,
+            1326
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "く造られかゝつてゐた。慶應醫科",
+        "isTextline": "true",
+        "confidence": 0.827,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1455,
+            0
+          ],
+          [
+            1455,
+            1324
+          ],
+          [
+            1536,
+            0
+          ],
+          [
+            1536,
+            1324
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "大學では、盛に罹災者のための醫",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1326,
+            5
+          ],
+          [
+            1326,
+            756
+          ],
+          [
+            1407,
+            5
+          ],
+          [
+            1407,
+            756
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "療が行はれてゐた。",
+        "isTextline": "true",
+        "confidence": 0.747,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1196,
+            107
+          ],
+          [
+            1196,
+            1328
+          ],
+          [
+            1278,
+            107
+          ],
+          [
+            1278,
+            1328
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "新宿から千駄谷にゆき、三浦家",
+        "isTextline": "true",
+        "confidence": 0.801,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1065,
+            0
+          ],
+          [
+            1065,
+            1322
+          ],
+          [
+            1150,
+            0
+          ],
+          [
+            1150,
+            1322
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "を訪うた。家人一同、震災を免れ",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            931,
+            0
+          ],
+          [
+            931,
+            1326
+          ],
+          [
+            1013,
+            0
+          ],
+          [
+            1013,
+            1326
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "たが、數日を經て、其幼女が疫痢",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            801,
+            27
+          ],
+          [
+            801,
+            1324
+          ],
+          [
+            883,
+            27
+          ],
+          [
+            883,
+            1324
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "のために亡くなつた。第一難の次",
+        "isTextline": "true",
+        "confidence": 0.849,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            673,
+            0
+          ],
+          [
+            673,
+            1332
+          ],
+          [
+            755,
+            0
+          ],
+          [
+            755,
+            1332
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "一の日に、第二難が來ぬと誰が引受",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            542,
+            0
+          ],
+          [
+            542,
+            1325
+          ],
+          [
+            627,
+            0
+          ],
+          [
+            627,
+            1325
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "けやう。此世の平安は、前と後と",
+        "isTextline": "true",
+        "confidence": 0.806,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            30
+          ],
+          [
+            407,
+            1328
+          ],
+          [
+            487,
+            30
+          ],
+          [
+            487,
+            1328
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の波の間の一瞬時であることを私",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            281,
+            0
+          ],
+          [
+            281,
+            846
+          ],
+          [
+            357,
+            0
+          ],
+          [
+            357,
+            846
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "共は忘れてはならぬ。",
+        "isTextline": "true",
+        "confidence": 0.766,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            149,
+            0
+          ],
+          [
+            149,
+            1328
+          ],
+          [
+            229,
+            0
+          ],
+          [
+            229,
+            1328
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一、千駄谷を出て、小石川なる村上",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            1328
+          ],
+          [
+            93,
+            14
+          ],
+          [
+            93,
+            1328
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "專精師の邸に投じた。師は今朝鮮",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3850,
+    "img_height": 1349,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.004.g.jpg",
+    "img_name": "f_002.004.g.jpg"
+  }
+}

@@ -1,0 +1,714 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3632,
+            219
+          ],
+          [
+            3632,
+            1162
+          ],
+          [
+            3761,
+            219
+          ],
+          [
+            3761,
+            1162
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「大經」の本義(i)",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3540,
+            808
+          ],
+          [
+            3540,
+            1262
+          ],
+          [
+            3598,
+            808
+          ],
+          [
+            3598,
+            1262
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "多田鼎",
+        "isTextline": "true",
+        "confidence": 0.326,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3361,
+            259
+          ],
+          [
+            3361,
+            1153
+          ],
+          [
+            3473,
+            259
+          ],
+          [
+            3473,
+            1153
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "二。善知識の本質",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3192,
+            494
+          ],
+          [
+            3192,
+            1038
+          ],
+          [
+            3286,
+            494
+          ],
+          [
+            3286,
+            1038
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "としての法",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3036,
+            120
+          ],
+          [
+            3036,
+            1317
+          ],
+          [
+            3118,
+            120
+          ],
+          [
+            3118,
+            1317
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一たび道を聞くことの大切なこ",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2905,
+            17
+          ],
+          [
+            2905,
+            1325
+          ],
+          [
+            2991,
+            17
+          ],
+          [
+            2991,
+            1325
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "とのわかつた者は、誰しも善き知",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2778,
+            0
+          ],
+          [
+            2778,
+            1276
+          ],
+          [
+            2866,
+            0
+          ],
+          [
+            2866,
+            1276
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "識を求めずにはゐられぬ。私は、",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2649,
+            0
+          ],
+          [
+            2649,
+            1317
+          ],
+          [
+            2730,
+            0
+          ],
+          [
+            2730,
+            1317
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "善知識を求めて、併も會はれぬの",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2521,
+            0
+          ],
+          [
+            2521,
+            1313
+          ],
+          [
+            2597,
+            0
+          ],
+          [
+            2597,
+            1313
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "を悲むでゐる者を多く知つてゐる",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2387,
+            15
+          ],
+          [
+            2387,
+            1316
+          ],
+          [
+            2466,
+            15
+          ],
+          [
+            2466,
+            1316
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "私は之を餘處事として見ることは",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2250,
+            0
+          ],
+          [
+            2250,
+            1325
+          ],
+          [
+            2341,
+            0
+          ],
+          [
+            2341,
+            1325
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "できぬ。『涅槃經』には、一切の梵行",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2128,
+            0
+          ],
+          [
+            2128,
+            1314
+          ],
+          [
+            2205,
+            0
+          ],
+          [
+            2205,
+            1314
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "の因は量ることのできぬ程である",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1994,
+            0
+          ],
+          [
+            1994,
+            1318
+          ],
+          [
+            2079,
+            0
+          ],
+          [
+            2079,
+            1318
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "が、善知識をいへば、皆其中にを",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1863,
+            0
+          ],
+          [
+            1863,
+            1315
+          ],
+          [
+            1943,
+            0
+          ],
+          [
+            1943,
+            1315
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "さまると仰せられ、『華嚴經』には、",
+        "isTextline": "true",
+        "confidence": 0.836,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1733,
+            0
+          ],
+          [
+            1733,
+            1317
+          ],
+          [
+            1816,
+            0
+          ],
+          [
+            1816,
+            1317
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "善知識は我を生むこと父母の如く",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1601,
+            0
+          ],
+          [
+            1601,
+            1311
+          ],
+          [
+            1684,
+            0
+          ],
+          [
+            1684,
+            1311
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "我を養ふこと乳母の如く、菩提の",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1476,
+            7
+          ],
+          [
+            1476,
+            1307
+          ],
+          [
+            1555,
+            7
+          ],
+          [
+            1555,
+            1307
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "分を増さしむと示させられた。さ",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1340,
+            0
+          ],
+          [
+            1340,
+            1323
+          ],
+          [
+            1423,
+            0
+          ],
+          [
+            1423,
+            1323
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "れば善財は次々に數多の善知識を",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1212,
+            0
+          ],
+          [
+            1212,
+            1318
+          ],
+          [
+            1295,
+            0
+          ],
+          [
+            1295,
+            1318
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "訪はせられた。近く我が法然聖人",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            953,
+            0
+          ],
+          [
+            953,
+            1309
+          ],
+          [
+            1032,
+            0
+          ],
+          [
+            1032,
+            1309
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "然聖人にあうて永い間の闇を離れ",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            820,
+            0
+          ],
+          [
+            820,
+            1314
+          ],
+          [
+            905,
+            0
+          ],
+          [
+            905,
+            1314
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "させられた。私共も矢張夙く善知",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            693,
+            0
+          ],
+          [
+            693,
+            1317
+          ],
+          [
+            775,
+            0
+          ],
+          [
+            775,
+            1317
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "識をたづねゝばならぬ。されども",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            558,
+            1
+          ],
+          [
+            558,
+            1308
+          ],
+          [
+            642,
+            1
+          ],
+          [
+            642,
+            1308
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "佛道の善知識は、その小き自分を",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            426,
+            0
+          ],
+          [
+            426,
+            1309
+          ],
+          [
+            511,
+            0
+          ],
+          [
+            511,
+            1309
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "打出さずして、常に其佛から受け",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            300,
+            0
+          ],
+          [
+            300,
+            1306
+          ],
+          [
+            387,
+            0
+          ],
+          [
+            387,
+            1306
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "させられた教を以て、私共を導か",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            169,
+            0
+          ],
+          [
+            169,
+            1309
+          ],
+          [
+            252,
+            0
+          ],
+          [
+            252,
+            1309
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "せらる。即ち善知識が善知識であ",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            40,
+            1
+          ],
+          [
+            40,
+            1307
+          ],
+          [
+            119,
+            1
+          ],
+          [
+            119,
+            1307
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "らせらるゝことは、其人でなくて",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3796,
+    "img_height": 1356,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.001.c.jpg",
+    "img_name": "f_002.001.c.jpg"
+  }
+}

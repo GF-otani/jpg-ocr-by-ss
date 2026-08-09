@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3672,
+            98
+          ],
+          [
+            3672,
+            1262
+          ],
+          [
+            3733,
+            98
+          ],
+          [
+            3733,
+            1262
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "まくらべに岸かむ波のおとたかし夜半の",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3564,
+            98
+          ],
+          [
+            3564,
+            808
+          ],
+          [
+            3624,
+            98
+          ],
+          [
+            3624,
+            808
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "しほどきやゝにきづかふ",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3454,
+            92
+          ],
+          [
+            3454,
+            1263
+          ],
+          [
+            3516,
+            92
+          ],
+          [
+            3516,
+            1263
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "病める身のみちはるかなり御光にあしふ",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3356,
+            96
+          ],
+          [
+            3356,
+            814
+          ],
+          [
+            3414,
+            96
+          ],
+          [
+            3414,
+            814
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "みしめてゆくてたどらむ",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3222,
+            292
+          ],
+          [
+            3222,
+            618
+          ],
+          [
+            3286,
+            292
+          ],
+          [
+            3286,
+            618
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "轉住",
+        "isTextline": "true",
+        "confidence": 0.439,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3091,
+            59
+          ],
+          [
+            3091,
+            1270
+          ],
+          [
+            3155,
+            59
+          ],
+          [
+            3155,
+            1270
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "西ひがしところ定めねしかすがに御名を",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2985,
+            98
+          ],
+          [
+            2985,
+            812
+          ],
+          [
+            3046,
+            98
+          ],
+          [
+            3046,
+            812
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "し思へばちからねきくる",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2875,
+            103
+          ],
+          [
+            2875,
+            1277
+          ],
+          [
+            2943,
+            103
+          ],
+          [
+            2943,
+            1277
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "いけるみのあすはもしらずけふのみは光",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2767,
+            103
+          ],
+          [
+            2767,
+            810
+          ],
+          [
+            2830,
+            103
+          ],
+          [
+            2830,
+            810
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "のうちにいきんとぞ思ふ",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2656,
+            98
+          ],
+          [
+            2656,
+            1273
+          ],
+          [
+            2722,
+            98
+          ],
+          [
+            2722,
+            1273
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "かりそめのわかれと思へど凡夫われたび",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2550,
+            93
+          ],
+          [
+            2550,
+            814
+          ],
+          [
+            2611,
+            93
+          ],
+          [
+            2611,
+            814
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "だちゆくは悲しかりけり",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2441,
+            67
+          ],
+          [
+            2441,
+            1270
+          ],
+          [
+            2505,
+            67
+          ],
+          [
+            2505,
+            1270
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "きそは三河に今日は津のくに明日はまた",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2335,
+            96
+          ],
+          [
+            2335,
+            814
+          ],
+          [
+            2397,
+            96
+          ],
+          [
+            2397,
+            814
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "何處かゆかむ旅の兒吾は",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2072,
+            227
+          ],
+          [
+            2072,
+            1144
+          ],
+          [
+            2197,
+            227
+          ],
+          [
+            2197,
+            1144
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "灰の帝都を訪へる記",
+        "isTextline": "true",
+        "confidence": 0.821,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1984,
+            818
+          ],
+          [
+            1984,
+            1272
+          ],
+          [
+            2046,
+            818
+          ],
+          [
+            2046,
+            1272
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "多田鼎",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1847,
+            289
+          ],
+          [
+            1847,
+            947
+          ],
+          [
+            1916,
+            289
+          ],
+          [
+            1916,
+            947
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "(一) 「玆は壞れる處」",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1693,
+            123
+          ],
+          [
+            1693,
+            1323
+          ],
+          [
+            1775,
+            123
+          ],
+          [
+            1775,
+            1323
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "九月一日、何となく頭の押へつ",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1570,
+            0
+          ],
+          [
+            1570,
+            1321
+          ],
+          [
+            1641,
+            0
+          ],
+          [
+            1641,
+            1321
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "けられるやうな思のする日であつ",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1435,
+            0
+          ],
+          [
+            1435,
+            1327
+          ],
+          [
+            1515,
+            0
+          ],
+          [
+            1515,
+            1327
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "た。私は午前十一時蒲郡をたつて",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1302,
+            19
+          ],
+          [
+            1302,
+            1338
+          ],
+          [
+            1384,
+            19
+          ],
+          [
+            1384,
+            1338
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "刈谷に向つた。それは玉耀會の法",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1176,
+            0
+          ],
+          [
+            1176,
+            1344
+          ],
+          [
+            1253,
+            0
+          ],
+          [
+            1253,
+            1344
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "筵に出るためであつた。汽車が岡",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1046,
+            0
+          ],
+          [
+            1046,
+            1332
+          ],
+          [
+            1126,
+            0
+          ],
+          [
+            1126,
+            1332
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "崎につくと、偶々一同朋が入つて",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            915,
+            0
+          ],
+          [
+            915,
+            1339
+          ],
+          [
+            995,
+            0
+          ],
+          [
+            995,
+            1339
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "こられた。外のことは打忘れて話",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            787,
+            21
+          ],
+          [
+            787,
+            1329
+          ],
+          [
+            865,
+            21
+          ],
+          [
+            865,
+            1329
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "あひながら、刈谷につき、そこにて",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            652,
+            0
+          ],
+          [
+            652,
+            1328
+          ],
+          [
+            739,
+            0
+          ],
+          [
+            739,
+            1328
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "別れ、午後一時、石原氏について",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            531,
+            0
+          ],
+          [
+            531,
+            1338
+          ],
+          [
+            609,
+            0
+          ],
+          [
+            609,
+            1338
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "初めて、正午少しまへに、激しく",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            392,
+            28
+          ],
+          [
+            392,
+            1333
+          ],
+          [
+            483,
+            28
+          ],
+          [
+            483,
+            1333
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "地がゆれて、皆が多く戸外に飛び",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            270,
+            0
+          ],
+          [
+            270,
+            1300
+          ],
+          [
+            347,
+            0
+          ],
+          [
+            347,
+            1300
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "出した程であつたことをきいた。",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            142,
+            0
+          ],
+          [
+            142,
+            1307
+          ],
+          [
+            220,
+            0
+          ],
+          [
+            220,
+            1307
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "されども別に氣にとめなかつた。",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            8,
+            23
+          ],
+          [
+            8,
+            1343
+          ],
+          [
+            89,
+            23
+          ],
+          [
+            89,
+            1343
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "數名の姉妹と共に、『正信偈』の最",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3778,
+    "img_height": 1370,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.003.a.jpg",
+    "img_name": "f_002.003.a.jpg"
+  }
+}

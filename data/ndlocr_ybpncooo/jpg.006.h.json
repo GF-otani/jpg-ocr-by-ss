@@ -1,0 +1,792 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3634,
+            152
+          ],
+          [
+            3634,
+            671
+          ],
+          [
+            3761,
+            152
+          ],
+          [
+            3761,
+            671
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "花束",
+        "isTextline": "true",
+        "confidence": 0.646,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3550,
+            763
+          ],
+          [
+            3550,
+            1213
+          ],
+          [
+            3611,
+            763
+          ],
+          [
+            3611,
+            1213
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "多田鼎",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3440,
+            114
+          ],
+          [
+            3440,
+            1213
+          ],
+          [
+            3504,
+            114
+          ],
+          [
+            3504,
+            1213
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "若し念佛する者は、當に知るべし、此人",
+        "isTextline": "true",
+        "confidence": 0.731,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3351,
+            123
+          ],
+          [
+            3351,
+            1220
+          ],
+          [
+            3418,
+            123
+          ],
+          [
+            3418,
+            1220
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "は、これ人中の分陀利華なり。-『觀經』",
+        "isTextline": "true",
+        "confidence": 0.785,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3351,
+            55
+          ],
+          [
+            3351,
+            1221
+          ],
+          [
+            3505,
+            55
+          ],
+          [
+            3505,
+            1221
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "は、これ人中の分陀利華なり。|『觀經』",
+        "isTextline": "true",
+        "confidence": 0.0,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3246,
+            331
+          ],
+          [
+            3246,
+            345
+          ],
+          [
+            3308,
+            331
+          ],
+          [
+            3308,
+            345
+          ]
+        ],
+        "id": 5,
+        "isVertical": "false",
+        "text": "B..",
+        "isTextline": "true",
+        "confidence": 0.356,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3066,
+            0
+          ],
+          [
+            3066,
+            1284
+          ],
+          [
+            3151,
+            0
+          ],
+          [
+            3151,
+            1284
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "小田七五三吉、此人は今は此世",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2937,
+            0
+          ],
+          [
+            2937,
+            1280
+          ],
+          [
+            3019,
+            0
+          ],
+          [
+            3019,
+            1280
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "にをらぬ。けれども私の友人とし",
+        "isTextline": "true",
+        "confidence": 0.829,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2804,
+            0
+          ],
+          [
+            2804,
+            1280
+          ],
+          [
+            2885,
+            0
+          ],
+          [
+            2885,
+            1280
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "て、いつまでも、この善き人をか",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2675,
+            0
+          ],
+          [
+            2675,
+            1282
+          ],
+          [
+            2758,
+            0
+          ],
+          [
+            2758,
+            1282
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "ぞへることのできることは、私に",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2541,
+            0
+          ],
+          [
+            2541,
+            726
+          ],
+          [
+            2618,
+            0
+          ],
+          [
+            2618,
+            726
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "とつての誇である。",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2407,
+            85
+          ],
+          [
+            2407,
+            1279
+          ],
+          [
+            2489,
+            85
+          ],
+          [
+            2489,
+            1279
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "彼の七十五年の一生は、まこと",
+        "isTextline": "true",
+        "confidence": 0.828,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2277,
+            0
+          ],
+          [
+            2277,
+            1284
+          ],
+          [
+            2357,
+            0
+          ],
+          [
+            2357,
+            1284
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "に淚と汗との旅であつた。若いと",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2146,
+            0
+          ],
+          [
+            2146,
+            1291
+          ],
+          [
+            2229,
+            0
+          ],
+          [
+            2229,
+            1291
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "きに北海道にわたつて、 北見あた",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2019,
+            0
+          ],
+          [
+            2019,
+            1296
+          ],
+          [
+            2100,
+            0
+          ],
+          [
+            2100,
+            1296
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "りにさすらつて、二十年近くの月",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1881,
+            0
+          ],
+          [
+            1881,
+            1276
+          ],
+          [
+            1969,
+            0
+          ],
+          [
+            1969,
+            1276
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "日を苦しむだ。故郷の三谷にかへ",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1756,
+            0
+          ],
+          [
+            1756,
+            1256
+          ],
+          [
+            1840,
+            0
+          ],
+          [
+            1840,
+            1256
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "つてから、妻に先だゝれた彼は、",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1624,
+            0
+          ],
+          [
+            1624,
+            1297
+          ],
+          [
+            1708,
+            0
+          ],
+          [
+            1708,
+            1297
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "實の子供にも離れて、甥の家に住",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1496,
+            0
+          ],
+          [
+            1496,
+            1297
+          ],
+          [
+            1577,
+            0
+          ],
+          [
+            1577,
+            1297
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "み、其一家の溫かな情のなかに其",
+        "isTextline": "true",
+        "confidence": 0.815,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1361,
+            0
+          ],
+          [
+            1361,
+            1300
+          ],
+          [
+            1450,
+            0
+          ],
+          [
+            1450,
+            1300
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "晩年を送つたが、彼は決して其情",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1234,
+            0
+          ],
+          [
+            1234,
+            1300
+          ],
+          [
+            1317,
+            0
+          ],
+          [
+            1317,
+            1300
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "に甘へる人ではなかつた。甥の店",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1101,
+            8
+          ],
+          [
+            1101,
+            1298
+          ],
+          [
+            1186,
+            8
+          ],
+          [
+            1186,
+            1298
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "の手傳をしながら、其田畑の世話",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            973,
+            0
+          ],
+          [
+            973,
+            1301
+          ],
+          [
+            1050,
+            0
+          ],
+          [
+            1050,
+            1301
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "をも自分の受持として、追々に衰",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            839,
+            0
+          ],
+          [
+            839,
+            1293
+          ],
+          [
+            927,
+            0
+          ],
+          [
+            927,
+            1293
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "へゆく老いの身を顧みずに、命が",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            712,
+            0
+          ],
+          [
+            712,
+            739
+          ],
+          [
+            789,
+            0
+          ],
+          [
+            789,
+            739
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "けになつて働いた。",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            554,
+            57
+          ],
+          [
+            554,
+            1304
+          ],
+          [
+            640,
+            57
+          ],
+          [
+            640,
+            1304
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "父祖から受けた血に注がれて來",
+        "isTextline": "true",
+        "confidence": 0.812,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            423,
+            1
+          ],
+          [
+            423,
+            1302
+          ],
+          [
+            503,
+            1
+          ],
+          [
+            503,
+            1302
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "た法縁は、彼をして夙くから道心",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            0
+          ],
+          [
+            294,
+            1307
+          ],
+          [
+            378,
+            0
+          ],
+          [
+            378,
+            1307
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "を催させた。わけて永の間の苦勞",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            162,
+            0
+          ],
+          [
+            162,
+            1259
+          ],
+          [
+            243,
+            0
+          ],
+          [
+            243,
+            1259
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "によつて、人生其者の底までを、",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            27,
+            0
+          ],
+          [
+            27,
+            1295
+          ],
+          [
+            110,
+            0
+          ],
+          [
+            110,
+            1295
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "其深く窪みながらも鋭い眼を以て",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3837,
+    "img_height": 1350,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.006.h.jpg",
+    "img_name": "jpg.006.h.jpg"
+  }
+}

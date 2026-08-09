@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3651,
+            21
+          ],
+          [
+            3651,
+            1332
+          ],
+          [
+            3731,
+            21
+          ],
+          [
+            3731,
+            1332
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "たまはなかつた。法善寺の小き假",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3520,
+            0
+          ],
+          [
+            3520,
+            1287
+          ],
+          [
+            3604,
+            0
+          ],
+          [
+            3604,
+            1287
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "小屋をたづねた。中山理賢師が、",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3392,
+            0
+          ],
+          [
+            3392,
+            1326
+          ],
+          [
+            3475,
+            0
+          ],
+          [
+            3475,
+            1326
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "聊かの屈託も見せずに、帝都にお",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3262,
+            0
+          ],
+          [
+            3262,
+            1328
+          ],
+          [
+            3344,
+            0
+          ],
+          [
+            3344,
+            1328
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "ける宗門の復興について教へられ",
+        "isTextline": "true",
+        "confidence": 0.799,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3131,
+            21
+          ],
+          [
+            3131,
+            1319
+          ],
+          [
+            3217,
+            21
+          ],
+          [
+            3217,
+            1319
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "たことは、私の感謝にたへぬ所で",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3014,
+            29
+          ],
+          [
+            3014,
+            323
+          ],
+          [
+            3085,
+            29
+          ],
+          [
+            3085,
+            323
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "あつた。",
+        "isTextline": "true",
+        "confidence": 0.731,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2871,
+            16
+          ],
+          [
+            2871,
+            1325
+          ],
+          [
+            2955,
+            16
+          ],
+          [
+            2955,
+            1325
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "松葉・入谷の町々を經て、東本願",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2740,
+            0
+          ],
+          [
+            2740,
+            1328
+          ],
+          [
+            2825,
+            0
+          ],
+          [
+            2825,
+            1328
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "寺に參つた。全く燒け失せた跡に",
+        "isTextline": "true",
+        "confidence": 0.811,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2610,
+            0
+          ],
+          [
+            2610,
+            1328
+          ],
+          [
+            2691,
+            0
+          ],
+          [
+            2691,
+            1328
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "假の本堂、假の寺務所がたてられ",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2483,
+            0
+          ],
+          [
+            2483,
+            1323
+          ],
+          [
+            2565,
+            0
+          ],
+          [
+            2565,
+            1323
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "て、係の人々は、命がけになつて",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2349,
+            21
+          ],
+          [
+            2349,
+            1333
+          ],
+          [
+            2437,
+            21
+          ],
+          [
+            2437,
+            1333
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "慰問、救護、託兒、吊葬などに努",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2216,
+            3
+          ],
+          [
+            2216,
+            1332
+          ],
+          [
+            2305,
+            3
+          ],
+          [
+            2305,
+            1332
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "めてゐられた。大谷勝眞、井澤勝",
+        "isTextline": "true",
+        "confidence": 0.861,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2088,
+            0
+          ],
+          [
+            2088,
+            1328
+          ],
+          [
+            2176,
+            0
+          ],
+          [
+            2176,
+            1328
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "什の兩氏にあうた。 罹災者を迎ふ",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1961,
+            0
+          ],
+          [
+            1961,
+            1322
+          ],
+          [
+            2045,
+            0
+          ],
+          [
+            2045,
+            1322
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "べき數多の假小屋が、境内にたて",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1822,
+            9
+          ],
+          [
+            1822,
+            1325
+          ],
+          [
+            1914,
+            9
+          ],
+          [
+            1914,
+            1325
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "られてあつた。一時間程、宗門の",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1701,
+            0
+          ],
+          [
+            1701,
+            1333
+          ],
+          [
+            1782,
+            0
+          ],
+          [
+            1782,
+            1333
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "救護事業の大要を聞き、辭して淺",
+        "isTextline": "true",
+        "confidence": 0.732,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1566,
+            0
+          ],
+          [
+            1566,
+            1325
+          ],
+          [
+            1654,
+            0
+          ],
+          [
+            1654,
+            1325
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "草觀音に詣でた。參詣が仲見世の",
+        "isTextline": "true",
+        "confidence": 0.821,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1437,
+            6
+          ],
+          [
+            1437,
+            1331
+          ],
+          [
+            1522,
+            6
+          ],
+          [
+            1522,
+            1331
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "通を埋めてゐた。 そこを出でゝ隅",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1308,
+            10
+          ],
+          [
+            1308,
+            1322
+          ],
+          [
+            1393,
+            10
+          ],
+          [
+            1393,
+            1322
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "田川の邊にいで、小やかな假屋に",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1176,
+            0
+          ],
+          [
+            1176,
+            1324
+          ],
+          [
+            1264,
+            0
+          ],
+          [
+            1264,
+            1324
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ゐた一知人を訪うて後、待乳山に",
+        "isTextline": "true",
+        "confidence": 0.805,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1051,
+            0
+          ],
+          [
+            1051,
+            1327
+          ],
+          [
+            1136,
+            0
+          ],
+          [
+            1136,
+            1327
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "登つた。丘の上には、こゝで亡く",
+        "isTextline": "true",
+        "confidence": 0.824,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            916,
+            11
+          ],
+          [
+            916,
+            1324
+          ],
+          [
+            1004,
+            11
+          ],
+          [
+            1004,
+            1324
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "なつた者の遺骨が、二つの箱に納",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            788,
+            14
+          ],
+          [
+            788,
+            1316
+          ],
+          [
+            874,
+            14
+          ],
+          [
+            874,
+            1316
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "められてあつたが、誰も吊ふ者が",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            660,
+            0
+          ],
+          [
+            660,
+            1327
+          ],
+          [
+            745,
+            0
+          ],
+          [
+            745,
+            1327
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "なかつた。太陽は今將に西に落ち",
+        "isTextline": "true",
+        "confidence": 0.834,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            530,
+            0
+          ],
+          [
+            530,
+            1324
+          ],
+          [
+            617,
+            0
+          ],
+          [
+            617,
+            1324
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "て、殘照が寂しげに灰の荒野に流",
+        "isTextline": "true",
+        "confidence": 0.787,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            397,
+            0
+          ],
+          [
+            397,
+            1325
+          ],
+          [
+            487,
+            0
+          ],
+          [
+            487,
+            1325
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "れてゐた。淺草から乘合の自働車",
+        "isTextline": "true",
+        "confidence": 0.833,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            268,
+            0
+          ],
+          [
+            268,
+            1320
+          ],
+          [
+            352,
+            0
+          ],
+          [
+            352,
+            1320
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "につめられて下谷に出た。夜にな",
+        "isTextline": "true",
+        "confidence": 0.823,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            139,
+            0
+          ],
+          [
+            139,
+            1314
+          ],
+          [
+            226,
+            0
+          ],
+          [
+            226,
+            1314
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "つた。電燈は點ぜられてあるとは",
+        "isTextline": "true",
+        "confidence": 0.761,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            1337
+          ],
+          [
+            96,
+            5
+          ],
+          [
+            96,
+            1337
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "いへ、まだ少い。今宵は明月であ",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3779,
+    "img_height": 1385,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.007.b.jpg",
+    "img_name": "f_002.007.b.jpg"
+  }
+}

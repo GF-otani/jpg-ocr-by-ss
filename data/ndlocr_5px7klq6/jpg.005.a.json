@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3696,
+            56
+          ],
+          [
+            3696,
+            1376
+          ],
+          [
+            3781,
+            56
+          ],
+          [
+            3781,
+            1376
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "土ではないが、如來の一聲に目ざ",
+        "isTextline": "true",
+        "confidence": 0.87,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3565,
+            79
+          ],
+          [
+            3565,
+            1371
+          ],
+          [
+            3649,
+            79
+          ],
+          [
+            3649,
+            1371
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "むる時直ちに淨土の次の室となる",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3430,
+            78
+          ],
+          [
+            3430,
+            1381
+          ],
+          [
+            3519,
+            78
+          ],
+          [
+            3519,
+            1381
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "のであります。今、此の世に生き",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3309,
+            77
+          ],
+          [
+            3309,
+            1371
+          ],
+          [
+            3389,
+            77
+          ],
+          [
+            3389,
+            1371
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "こゝに親のみ名に遇ふ。どうして",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3177,
+            52
+          ],
+          [
+            3177,
+            1381
+          ],
+          [
+            3263,
+            52
+          ],
+          [
+            3263,
+            1381
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "此の世をおろそかに出來ませうぞ",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3050,
+            86
+          ],
+          [
+            3050,
+            1378
+          ],
+          [
+            3132,
+            86
+          ],
+          [
+            3132,
+            1378
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "「よろづのこと、みなもて、そら",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2927,
+            77
+          ],
+          [
+            2927,
+            1372
+          ],
+          [
+            3001,
+            77
+          ],
+          [
+            3001,
+            1372
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ごと、たはごと、まことあること",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2789,
+            57
+          ],
+          [
+            2789,
+            1378
+          ],
+          [
+            2872,
+            57
+          ],
+          [
+            2872,
+            1378
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "なき」を知り徹して而も雄々しく、",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2656,
+            5
+          ],
+          [
+            2656,
+            1375
+          ],
+          [
+            2742,
+            5
+          ],
+          [
+            2742,
+            1375
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一最後まで大地を踏んで立たせ給う",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2521,
+            74
+          ],
+          [
+            2521,
+            1386
+          ],
+          [
+            2610,
+            74
+          ],
+          [
+            2610,
+            1386
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "た祖聖九十年の生涯が、たゞ念佛",
+        "isTextline": "true",
+        "confidence": 0.914,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2389,
+            63
+          ],
+          [
+            2389,
+            1374
+          ],
+          [
+            2475,
+            63
+          ],
+          [
+            2475,
+            1374
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "のみぞまことにておはします」と",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2261,
+            57
+          ],
+          [
+            2261,
+            1373
+          ],
+          [
+            2349,
+            57
+          ],
+          [
+            2349,
+            1373
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "如來のみ名一つに根ざしてあつた",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2138,
+            78
+          ],
+          [
+            2138,
+            1378
+          ],
+          [
+            2216,
+            78
+          ],
+          [
+            2216,
+            1378
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ことを思はねばなりませぬ。而し",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1999,
+            69
+          ],
+          [
+            1999,
+            1380
+          ],
+          [
+            2088,
+            69
+          ],
+          [
+            2088,
+            1380
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "て又祖聖の崇敬せられた聖德太子",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1869,
+            68
+          ],
+          [
+            1869,
+            1376
+          ],
+          [
+            1959,
+            68
+          ],
+          [
+            1959,
+            1376
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "が一生の間、國家社會のため偉大",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1743,
+            71
+          ],
+          [
+            1743,
+            1373
+          ],
+          [
+            1823,
+            71
+          ],
+          [
+            1823,
+            1373
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "なる功業をお立て下されたに拘は",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1609,
+            49
+          ],
+          [
+            1609,
+            1379
+          ],
+          [
+            1697,
+            49
+          ],
+          [
+            1697,
+            1379
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "らず、その根本信念は「世間虚假",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1480,
+            0
+          ],
+          [
+            1480,
+            1373
+          ],
+          [
+            1567,
+            0
+          ],
+          [
+            1567,
+            1373
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "「唯佛是眞」に在つた處に深い啓示",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1350,
+            24
+          ],
+          [
+            1350,
+            1371
+          ],
+          [
+            1435,
+            24
+          ],
+          [
+            1435,
+            1371
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "を見ねばなりませぬ。即ち太子の",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1215,
+            0
+          ],
+          [
+            1215,
+            1380
+          ],
+          [
+            1308,
+            0
+          ],
+          [
+            1308,
+            1380
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "一偉績、祖聖の勸化は、小さな人間",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1091,
+            72
+          ],
+          [
+            1091,
+            1373
+          ],
+          [
+            1174,
+            72
+          ],
+          [
+            1174,
+            1373
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "の持ち前の心の引き伸ばしではな",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            956,
+            62
+          ],
+          [
+            956,
+            1370
+          ],
+          [
+            1046,
+            62
+          ],
+          [
+            1046,
+            1370
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "くて、彼土から此處へ貫き通す如",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            833,
+            0
+          ],
+          [
+            833,
+            1361
+          ],
+          [
+            917,
+            0
+          ],
+          [
+            917,
+            1361
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "一來の願力のはたらきであつたこと",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            703,
+            6
+          ],
+          [
+            703,
+            972
+          ],
+          [
+            786,
+            6
+          ],
+          [
+            786,
+            972
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "を仰がねばなりませぬ。",
+        "isTextline": "true",
+        "confidence": 0.907,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            595,
+            325
+          ],
+          [
+            595,
+            395
+          ],
+          [
+            676,
+            325
+          ],
+          [
+            676,
+            395
+          ]
+        ],
+        "id": 24,
+        "isVertical": "false",
+        "text": "11",
+        "isTextline": "true",
+        "confidence": 0.343,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            116
+          ],
+          [
+            432,
+            1358
+          ],
+          [
+            525,
+            116
+          ],
+          [
+            525,
+            1358
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "淨土は要らぬ、この世を淨土と",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            0
+          ],
+          [
+            308,
+            1369
+          ],
+          [
+            395,
+            0
+          ],
+          [
+            395,
+            1369
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一思ふ、と云ふことは、實はそれ自",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            180,
+            53
+          ],
+          [
+            180,
+            1326
+          ],
+          [
+            267,
+            53
+          ],
+          [
+            267,
+            1326
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "身意味をなさぬことであります。",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            45,
+            0
+          ],
+          [
+            45,
+            1353
+          ],
+          [
+            132,
+            0
+          ],
+          [
+            132,
+            1353
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "一理想なくして而も理想を實現する",
+        "isTextline": "true",
+        "confidence": 0.863,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3883,
+    "img_height": 1405,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.005.a.jpg",
+    "img_name": "jpg.005.a.jpg"
+  }
+}

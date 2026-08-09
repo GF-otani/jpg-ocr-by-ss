@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3714,
+            0
+          ],
+          [
+            3714,
+            1358
+          ],
+          [
+            3804,
+            0
+          ],
+          [
+            3804,
+            1358
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "「が壞れて「明日」が亡びて仕舞ふと",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3586,
+            56
+          ],
+          [
+            3586,
+            1364
+          ],
+          [
+            3672,
+            56
+          ],
+          [
+            3672,
+            1364
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "したらどうでせう。今夜安心して",
+        "isTextline": "true",
+        "confidence": 0.89,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3448,
+            0
+          ],
+          [
+            3448,
+            1379
+          ],
+          [
+            3542,
+            0
+          ],
+          [
+            3542,
+            1379
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "「寢につくことの出來るのは「明日」",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3317,
+            0
+          ],
+          [
+            3317,
+            1379
+          ],
+          [
+            3399,
+            0
+          ],
+          [
+            3399,
+            1379
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一を豫定して居るからでありませう",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3181,
+            0
+          ],
+          [
+            3181,
+            1381
+          ],
+          [
+            3271,
+            0
+          ],
+          [
+            3271,
+            1381
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "一行先が分らなければ實際坐ても立",
+        "isTextline": "true",
+        "confidence": 0.869,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3053,
+            77
+          ],
+          [
+            3053,
+            1380
+          ],
+          [
+            3140,
+            77
+          ],
+          [
+            3140,
+            1380
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "つても居られぬ筈であります。こ",
+        "isTextline": "true",
+        "confidence": 0.878,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2921,
+            90
+          ],
+          [
+            2921,
+            1388
+          ],
+          [
+            3009,
+            90
+          ],
+          [
+            3009,
+            1388
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "ゝに氣のついた人は、人知れず苦",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2792,
+            73
+          ],
+          [
+            2792,
+            1339
+          ],
+          [
+            2876,
+            73
+          ],
+          [
+            2876,
+            1339
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "しみます。そのために祈つたり、",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2657,
+            71
+          ],
+          [
+            2657,
+            1380
+          ],
+          [
+            2742,
+            71
+          ],
+          [
+            2742,
+            1380
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "占つて見て貰つたり、それが當つ",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2530,
+            78
+          ],
+          [
+            2530,
+            1392
+          ],
+          [
+            2614,
+            78
+          ],
+          [
+            2614,
+            1392
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "たとか當らぬとか、さま〴〵な悲",
+        "isTextline": "true",
+        "confidence": 0.875,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2396,
+            78
+          ],
+          [
+            2396,
+            1399
+          ],
+          [
+            2482,
+            78
+          ],
+          [
+            2482,
+            1399
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "喜劇を演ずるに至りますが、是等",
+        "isTextline": "true",
+        "confidence": 0.884,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2264,
+            82
+          ],
+          [
+            2264,
+            1386
+          ],
+          [
+            2347,
+            82
+          ],
+          [
+            2347,
+            1386
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "はやゝ眼を醒まさうとする人々の",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2132,
+            79
+          ],
+          [
+            2132,
+            1401
+          ],
+          [
+            2223,
+            79
+          ],
+          [
+            2223,
+            1401
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "要求でありますから、 その誤は氣",
+        "isTextline": "true",
+        "confidence": 0.882,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2002,
+            84
+          ],
+          [
+            2002,
+            1400
+          ],
+          [
+            2088,
+            84
+          ],
+          [
+            2088,
+            1400
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の毒でありますが、その苦みは哂",
+        "isTextline": "true",
+        "confidence": 0.905,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1875,
+            90
+          ],
+          [
+            1875,
+            1399
+          ],
+          [
+            1959,
+            90
+          ],
+          [
+            1959,
+            1399
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ふべきではありませぬ。たゞ私共",
+        "isTextline": "true",
+        "confidence": 0.892,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1739,
+            84
+          ],
+          [
+            1739,
+            1402
+          ],
+          [
+            1822,
+            84
+          ],
+          [
+            1822,
+            1402
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "は自分の手製で未來を彼是と思議",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1614,
+            84
+          ],
+          [
+            1614,
+            1403
+          ],
+          [
+            1696,
+            84
+          ],
+          [
+            1696,
+            1403
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "することが、却つて迷を深める所",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1480,
+            81
+          ],
+          [
+            1480,
+            1396
+          ],
+          [
+            1562,
+            81
+          ],
+          [
+            1562,
+            1396
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "以であることを知つて、早く佛の",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1349,
+            79
+          ],
+          [
+            1349,
+            1361
+          ],
+          [
+            1431,
+            79
+          ],
+          [
+            1431,
+            1361
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "眞實の語に聞かねばなりませぬ。",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1215,
+            174
+          ],
+          [
+            1215,
+            1404
+          ],
+          [
+            1301,
+            174
+          ],
+          [
+            1301,
+            1404
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "如來は實に大光明にてましま",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1088,
+            87
+          ],
+          [
+            1088,
+            1400
+          ],
+          [
+            1170,
+            87
+          ],
+          [
+            1170,
+            1400
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "す。そのみ光に依つて私は今私の",
+        "isTextline": "true",
+        "confidence": 0.904,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            961,
+            97
+          ],
+          [
+            961,
+            1404
+          ],
+          [
+            1040,
+            97
+          ],
+          [
+            1040,
+            1404
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "相を知らしめられるのであります",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            827,
+            84
+          ],
+          [
+            827,
+            1405
+          ],
+          [
+            912,
+            84
+          ],
+          [
+            912,
+            1405
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "私は如何にして此處に居るかをも",
+        "isTextline": "true",
+        "confidence": 0.886,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            698,
+            90
+          ],
+          [
+            698,
+            1407
+          ],
+          [
+            784,
+            90
+          ],
+          [
+            784,
+            1407
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "知らなかつた。如來は「久遠の昔",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            568,
+            100
+          ],
+          [
+            568,
+            1397
+          ],
+          [
+            651,
+            100
+          ],
+          [
+            651,
+            1397
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "より世々生々流轉の旅の子である",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            432,
+            93
+          ],
+          [
+            432,
+            1403
+          ],
+          [
+            523,
+            93
+          ],
+          [
+            523,
+            1403
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "ぞ」と敎へ給ふ。 私は如何になり",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            309,
+            95
+          ],
+          [
+            309,
+            1400
+          ],
+          [
+            395,
+            95
+          ],
+          [
+            395,
+            1400
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "行くかを知らなかつた。如來はこ",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            175,
+            118
+          ],
+          [
+            175,
+            1398
+          ],
+          [
+            265,
+            118
+          ],
+          [
+            265,
+            1398
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ゝに因果の理法を示して自ら私の",
+        "isTextline": "true",
+        "confidence": 0.839,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            49,
+            105
+          ],
+          [
+            49,
+            1378
+          ],
+          [
+            135,
+            105
+          ],
+          [
+            135,
+            1378
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "ための願行を修め、「之を受けよ」",
+        "isTextline": "true",
+        "confidence": 0.911,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3849,
+    "img_height": 1420,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\jpg.004.e.jpg",
+    "img_name": "jpg.004.e.jpg"
+  }
+}

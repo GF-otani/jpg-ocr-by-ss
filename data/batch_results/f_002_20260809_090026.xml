@@ -1,0 +1,1967 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>f_002</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <orgName ref="sample" />
+        </publisher>
+        <pubPlace>The Internet</pubPlace>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>著者名</author>
+          <title>書名</title>
+          <pubPlace>出版地</pubPlace>
+          <publisher>出版社</publisher>
+          <date>出版年</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="f_002.001.a" facs="jpg/001Midorigo09.jpg" ulx="0" uly="0" lrx="4511" lry="6245">
+      <zone xml:id="f_002.001.a.001" ulx="3910" uly="578" lrx="3979" lry="1462" />
+      <zone xml:id="f_002.001.a.002" ulx="3762" uly="571" lrx="3833" lry="1459" />
+      <zone xml:id="f_002.001.a.003" ulx="3616" uly="575" lrx="3682" lry="1459" />
+      <zone xml:id="f_002.001.a.004" ulx="3464" uly="575" lrx="3535" lry="1460" />
+      <zone xml:id="f_002.001.a.005" ulx="3309" uly="1095" lrx="3378" lry="1498" />
+      <zone xml:id="f_002.001.a.006" ulx="1460" uly="1009" lrx="3049" lry="1354" />
+      <zone xml:id="f_002.001.a.007" ulx="1545" uly="1453" lrx="2897" lry="1564" />
+      <zone xml:id="f_002.001.a.008" ulx="1014" uly="513" lrx="1079" lry="1443" />
+      <zone xml:id="f_002.001.a.009" ulx="866" uly="518" lrx="930" lry="1448" />
+      <zone xml:id="f_002.001.a.010" ulx="718" uly="561" lrx="784" lry="1441" />
+      <zone xml:id="f_002.001.a.011" ulx="574" uly="501" lrx="636" lry="1445" />
+      <zone xml:id="f_002.001.a.012" ulx="419" uly="1082" lrx="485" lry="1478" />
+    </surface>
+    <surface xml:id="f_002.001.b" facs="jpg/001Midorigo09.jpg" ulx="0" uly="0" lrx="4511" lry="6245">
+      <zone xml:id="f_002.001.b.001" ulx="3984" uly="2167" lrx="4045" lry="2498" />
+      <zone xml:id="f_002.001.b.002" ulx="3897" uly="1967" lrx="3961" lry="2503" />
+      <zone xml:id="f_002.001.b.003" ulx="3800" uly="1971" lrx="3873" lry="3138" />
+      <zone xml:id="f_002.001.b.004" ulx="3718" uly="1946" lrx="3786" lry="3136" />
+      <zone xml:id="f_002.001.b.005" ulx="3628" uly="1973" lrx="3701" lry="3136" />
+      <zone xml:id="f_002.001.b.006" ulx="3544" uly="1968" lrx="3614" lry="3133" />
+      <zone xml:id="f_002.001.b.007" ulx="3460" uly="1969" lrx="3526" lry="3131" />
+      <zone xml:id="f_002.001.b.008" ulx="3367" uly="1969" lrx="3437" lry="3135" />
+      <zone xml:id="f_002.001.b.009" ulx="3288" uly="1969" lrx="3352" lry="2369" />
+      <zone xml:id="f_002.001.b.010" ulx="3039" uly="2096" lrx="3176" lry="2738" />
+      <zone xml:id="f_002.001.b.011" ulx="2891" uly="1993" lrx="2974" lry="3199" />
+      <zone xml:id="f_002.001.b.012" ulx="2757" uly="1863" lrx="2850" lry="3192" />
+      <zone xml:id="f_002.001.b.013" ulx="2625" uly="1897" lrx="2718" lry="3191" />
+      <zone xml:id="f_002.001.b.014" ulx="2528" uly="1879" lrx="2603" lry="2541" />
+      <zone xml:id="f_002.001.b.015" ulx="2385" uly="1928" lrx="2477" lry="3197" />
+      <zone xml:id="f_002.001.b.016" ulx="2255" uly="1887" lrx="2348" lry="3188" />
+      <zone xml:id="f_002.001.b.017" ulx="2129" uly="1863" lrx="2215" lry="3183" />
+      <zone xml:id="f_002.001.b.018" ulx="1994" uly="1863" lrx="2086" lry="3186" />
+      <zone xml:id="f_002.001.b.019" ulx="1861" uly="1867" lrx="1958" lry="3189" />
+      <zone xml:id="f_002.001.b.020" ulx="1738" uly="1899" lrx="1824" lry="2976" />
+      <zone xml:id="f_002.001.b.021" ulx="1600" uly="1978" lrx="1693" lry="3182" />
+      <zone xml:id="f_002.001.b.022" ulx="1469" uly="1880" lrx="1563" lry="3186" />
+      <zone xml:id="f_002.001.b.023" ulx="1341" uly="1863" lrx="1432" lry="3191" />
+      <zone xml:id="f_002.001.b.024" ulx="1214" uly="1863" lrx="1302" lry="3191" />
+      <zone xml:id="f_002.001.b.025" ulx="1076" uly="1890" lrx="1174" lry="3187" />
+      <zone xml:id="f_002.001.b.026" ulx="958" uly="1891" lrx="1045" lry="2711" />
+      <zone xml:id="f_002.001.b.027" ulx="820" uly="1959" lrx="913" lry="3178" />
+      <zone xml:id="f_002.001.b.028" ulx="691" uly="1863" lrx="780" lry="3191" />
+      <zone xml:id="f_002.001.b.029" ulx="430" uly="1879" lrx="523" lry="3187" />
+      <zone xml:id="f_002.001.b.030" ulx="322" uly="1877" lrx="394" lry="2269" />
+    </surface>
+    <surface xml:id="f_002.001.c" facs="jpg/001Midorigo09.jpg" ulx="0" uly="0" lrx="4511" lry="6245">
+      <zone xml:id="f_002.001.c.001" ulx="3883" uly="3460" lrx="4012" lry="4403" />
+      <zone xml:id="f_002.001.c.002" ulx="3791" uly="4049" lrx="3849" lry="4503" />
+      <zone xml:id="f_002.001.c.003" ulx="3612" uly="3500" lrx="3724" lry="4394" />
+      <zone xml:id="f_002.001.c.004" ulx="3443" uly="3735" lrx="3537" lry="4279" />
+      <zone xml:id="f_002.001.c.005" ulx="3287" uly="3361" lrx="3369" lry="4558" />
+      <zone xml:id="f_002.001.c.006" ulx="3156" uly="3258" lrx="3242" lry="4566" />
+      <zone xml:id="f_002.001.c.007" ulx="3029" uly="3241" lrx="3117" lry="4517" />
+      <zone xml:id="f_002.001.c.008" ulx="2900" uly="3241" lrx="2981" lry="4558" />
+      <zone xml:id="f_002.001.c.009" ulx="2772" uly="3241" lrx="2848" lry="4554" />
+      <zone xml:id="f_002.001.c.010" ulx="2638" uly="3256" lrx="2717" lry="4557" />
+      <zone xml:id="f_002.001.c.011" ulx="2501" uly="3241" lrx="2592" lry="4566" />
+      <zone xml:id="f_002.001.c.012" ulx="2379" uly="3241" lrx="2456" lry="4555" />
+      <zone xml:id="f_002.001.c.013" ulx="2245" uly="3241" lrx="2330" lry="4559" />
+      <zone xml:id="f_002.001.c.014" ulx="2114" uly="3241" lrx="2194" lry="4556" />
+      <zone xml:id="f_002.001.c.015" ulx="1984" uly="3241" lrx="2067" lry="4558" />
+      <zone xml:id="f_002.001.c.016" ulx="1852" uly="3241" lrx="1935" lry="4552" />
+      <zone xml:id="f_002.001.c.017" ulx="1727" uly="3248" lrx="1806" lry="4548" />
+      <zone xml:id="f_002.001.c.018" ulx="1591" uly="3241" lrx="1674" lry="4564" />
+      <zone xml:id="f_002.001.c.019" ulx="1463" uly="3241" lrx="1546" lry="4559" />
+      <zone xml:id="f_002.001.c.020" ulx="1204" uly="3241" lrx="1283" lry="4550" />
+      <zone xml:id="f_002.001.c.021" ulx="1071" uly="3241" lrx="1156" lry="4555" />
+      <zone xml:id="f_002.001.c.022" ulx="944" uly="3241" lrx="1026" lry="4558" />
+      <zone xml:id="f_002.001.c.023" ulx="809" uly="3242" lrx="893" lry="4549" />
+      <zone xml:id="f_002.001.c.024" ulx="677" uly="3241" lrx="762" lry="4550" />
+      <zone xml:id="f_002.001.c.025" ulx="551" uly="3241" lrx="638" lry="4547" />
+      <zone xml:id="f_002.001.c.026" ulx="420" uly="3241" lrx="503" lry="4550" />
+      <zone xml:id="f_002.001.c.027" ulx="291" uly="3242" lrx="370" lry="4548" />
+    </surface>
+    <surface xml:id="f_002.001.d" facs="jpg/001Midorigo09.jpg" ulx="0" uly="0" lrx="4511" lry="6245">
+      <zone xml:id="f_002.001.d.001" ulx="3926" uly="4654" lrx="4008" lry="5914" />
+      <zone xml:id="f_002.001.d.002" ulx="3809" uly="4626" lrx="3885" lry="4846" />
+      <zone xml:id="f_002.001.d.003" ulx="3666" uly="4597" lrx="3754" lry="5914" />
+      <zone xml:id="f_002.001.d.004" ulx="3545" uly="4597" lrx="3625" lry="5918" />
+      <zone xml:id="f_002.001.d.005" ulx="3412" uly="4597" lrx="3496" lry="5878" />
+      <zone xml:id="f_002.001.d.006" ulx="3277" uly="4597" lrx="3371" lry="5919" />
+      <zone xml:id="f_002.001.d.007" ulx="3151" uly="4605" lrx="3235" lry="5910" />
+      <zone xml:id="f_002.001.d.008" ulx="3019" uly="4597" lrx="3106" lry="5923" />
+      <zone xml:id="f_002.001.d.009" ulx="2895" uly="4597" lrx="2975" lry="5915" />
+      <zone xml:id="f_002.001.d.010" ulx="2764" uly="4597" lrx="2847" lry="5914" />
+      <zone xml:id="f_002.001.d.011" ulx="2630" uly="4597" lrx="2714" lry="5909" />
+      <zone xml:id="f_002.001.d.012" ulx="2502" uly="4597" lrx="2588" lry="5917" />
+      <zone xml:id="f_002.001.d.013" ulx="2367" uly="4597" lrx="2457" lry="5917" />
+      <zone xml:id="f_002.001.d.014" ulx="2240" uly="4621" lrx="2325" lry="5910" />
+      <zone xml:id="f_002.001.d.015" ulx="2114" uly="4597" lrx="2190" lry="5873" />
+      <zone xml:id="f_002.001.d.016" ulx="1977" uly="4597" lrx="2063" lry="5904" />
+      <zone xml:id="f_002.001.d.017" ulx="1851" uly="4609" lrx="1931" lry="5910" />
+      <zone xml:id="f_002.001.d.018" ulx="1714" uly="4597" lrx="1802" lry="5904" />
+      <zone xml:id="f_002.001.d.019" ulx="1592" uly="4597" lrx="1675" lry="5894" />
+      <zone xml:id="f_002.001.d.020" ulx="1461" uly="4597" lrx="1543" lry="5898" />
+      <zone xml:id="f_002.001.d.021" ulx="1329" uly="4597" lrx="1413" lry="5908" />
+      <zone xml:id="f_002.001.d.022" ulx="1198" uly="4597" lrx="1288" lry="5909" />
+      <zone xml:id="f_002.001.d.023" ulx="1071" uly="4597" lrx="1152" lry="5874" />
+      <zone xml:id="f_002.001.d.024" ulx="937" uly="4597" lrx="1020" lry="5910" />
+      <zone xml:id="f_002.001.d.025" ulx="807" uly="4597" lrx="889" lry="5904" />
+      <zone xml:id="f_002.001.d.026" ulx="682" uly="4597" lrx="765" lry="5904" />
+      <zone xml:id="f_002.001.d.027" ulx="546" uly="4597" lrx="632" lry="5909" />
+      <zone xml:id="f_002.001.d.028" ulx="417" uly="4597" lrx="499" lry="5910" />
+      <zone xml:id="f_002.001.d.029" ulx="290" uly="4597" lrx="372" lry="5908" />
+    </surface>
+    <surface xml:id="f_002.002.e" facs="jpg/001Midorigo10.jpg" ulx="0" uly="0" lrx="4514" lry="6257">
+      <zone xml:id="f_002.002.e.001" ulx="4123" uly="424" lrx="4210" lry="1763" />
+      <zone xml:id="f_002.002.e.002" ulx="3990" uly="424" lrx="4084" lry="1767" />
+      <zone xml:id="f_002.002.e.003" ulx="3846" uly="455" lrx="3946" lry="1771" />
+      <zone xml:id="f_002.002.e.004" ulx="3718" uly="454" lrx="3815" lry="1765" />
+      <zone xml:id="f_002.002.e.005" ulx="3590" uly="424" lrx="3679" lry="1768" />
+      <zone xml:id="f_002.002.e.006" ulx="3457" uly="424" lrx="3549" lry="1737" />
+      <zone xml:id="f_002.002.e.007" ulx="3324" uly="441" lrx="3413" lry="1778" />
+      <zone xml:id="f_002.002.e.008" ulx="3193" uly="424" lrx="3287" lry="1782" />
+      <zone xml:id="f_002.002.e.009" ulx="3065" uly="463" lrx="3148" lry="1775" />
+      <zone xml:id="f_002.002.e.010" ulx="2927" uly="456" lrx="3015" lry="1774" />
+      <zone xml:id="f_002.002.e.011" ulx="2796" uly="424" lrx="2891" lry="1780" />
+      <zone xml:id="f_002.002.e.012" ulx="2669" uly="424" lrx="2753" lry="1780" />
+      <zone xml:id="f_002.002.e.013" ulx="2533" uly="473" lrx="2626" lry="1787" />
+      <zone xml:id="f_002.002.e.014" ulx="2403" uly="454" lrx="2498" lry="1739" />
+      <zone xml:id="f_002.002.e.015" ulx="2272" uly="424" lrx="2363" lry="1771" />
+      <zone xml:id="f_002.002.e.016" ulx="2146" uly="424" lrx="2234" lry="1750" />
+      <zone xml:id="f_002.002.e.017" ulx="2011" uly="472" lrx="2099" lry="1787" />
+      <zone xml:id="f_002.002.e.018" ulx="1884" uly="480" lrx="1972" lry="1779" />
+      <zone xml:id="f_002.002.e.019" ulx="1751" uly="424" lrx="1841" lry="1785" />
+      <zone xml:id="f_002.002.e.020" ulx="1620" uly="479" lrx="1711" lry="1780" />
+      <zone xml:id="f_002.002.e.021" ulx="1488" uly="424" lrx="1575" lry="1786" />
+      <zone xml:id="f_002.002.e.022" ulx="1361" uly="484" lrx="1450" lry="1797" />
+      <zone xml:id="f_002.002.e.023" ulx="1225" uly="495" lrx="1316" lry="1796" />
+      <zone xml:id="f_002.002.e.024" ulx="1097" uly="493" lrx="1187" lry="1803" />
+      <zone xml:id="f_002.002.e.025" ulx="966" uly="424" lrx="1058" lry="1796" />
+      <zone xml:id="f_002.002.e.026" ulx="828" uly="424" lrx="933" lry="1806" />
+      <zone xml:id="f_002.002.e.027" ulx="701" uly="498" lrx="798" lry="1803" />
+      <zone xml:id="f_002.002.e.028" ulx="576" uly="477" lrx="668" lry="1765" />
+      <zone xml:id="f_002.002.e.029" ulx="442" uly="500" lrx="533" lry="1808" />
+    </surface>
+    <surface xml:id="f_002.002.f" facs="jpg/001Midorigo10.jpg" ulx="0" uly="0" lrx="4514" lry="6257">
+      <zone xml:id="f_002.002.f.001" ulx="4140" uly="1831" lrx="4228" lry="3139" />
+      <zone xml:id="f_002.002.f.002" ulx="4006" uly="1831" lrx="4097" lry="3143" />
+      <zone xml:id="f_002.002.f.003" ulx="3866" uly="1831" lrx="3962" lry="3142" />
+      <zone xml:id="f_002.002.f.004" ulx="3739" uly="1831" lrx="3829" lry="3140" />
+      <zone xml:id="f_002.002.f.005" ulx="3604" uly="1831" lrx="3696" lry="3143" />
+      <zone xml:id="f_002.002.f.006" ulx="3474" uly="1831" lrx="3564" lry="3149" />
+      <zone xml:id="f_002.002.f.007" ulx="3338" uly="1831" lrx="3428" lry="3154" />
+      <zone xml:id="f_002.002.f.008" ulx="3214" uly="1831" lrx="3304" lry="3156" />
+      <zone xml:id="f_002.002.f.009" ulx="3074" uly="1831" lrx="3171" lry="3153" />
+      <zone xml:id="f_002.002.f.010" ulx="2942" uly="1836" lrx="3032" lry="3158" />
+      <zone xml:id="f_002.002.f.011" ulx="2813" uly="1831" lrx="2904" lry="3158" />
+      <zone xml:id="f_002.002.f.012" ulx="2683" uly="1831" lrx="2774" lry="3144" />
+      <zone xml:id="f_002.002.f.013" ulx="2551" uly="1835" lrx="2640" lry="3162" />
+      <zone xml:id="f_002.002.f.014" ulx="2418" uly="1831" lrx="2504" lry="3152" />
+      <zone xml:id="f_002.002.f.015" ulx="2290" uly="1831" lrx="2378" lry="3152" />
+      <zone xml:id="f_002.002.f.016" ulx="2163" uly="1831" lrx="2248" lry="3160" />
+      <zone xml:id="f_002.002.f.017" ulx="2021" uly="1848" lrx="2113" lry="3158" />
+      <zone xml:id="f_002.002.f.018" ulx="1899" uly="1831" lrx="1986" lry="3162" />
+      <zone xml:id="f_002.002.f.019" ulx="1770" uly="1857" lrx="1846" lry="2321" />
+      <zone xml:id="f_002.002.f.020" ulx="1631" uly="1926" lrx="1728" lry="3169" />
+      <zone xml:id="f_002.002.f.021" ulx="1510" uly="1831" lrx="1596" lry="3168" />
+      <zone xml:id="f_002.002.f.022" ulx="1378" uly="1831" lrx="1462" lry="3162" />
+      <zone xml:id="f_002.002.f.023" ulx="1248" uly="1831" lrx="1336" lry="3170" />
+      <zone xml:id="f_002.002.f.024" ulx="1113" uly="1831" lrx="1196" lry="3161" />
+      <zone xml:id="f_002.002.f.025" ulx="987" uly="1831" lrx="1073" lry="3167" />
+      <zone xml:id="f_002.002.f.026" ulx="855" uly="1831" lrx="941" lry="3170" />
+      <zone xml:id="f_002.002.f.027" ulx="716" uly="1855" lrx="803" lry="3162" />
+      <zone xml:id="f_002.002.f.028" ulx="595" uly="1831" lrx="682" lry="3166" />
+      <zone xml:id="f_002.002.f.029" ulx="459" uly="1856" lrx="548" lry="3129" />
+    </surface>
+    <surface xml:id="f_002.002.g" facs="jpg/001Midorigo10.jpg" ulx="0" uly="0" lrx="4514" lry="6257">
+      <zone xml:id="f_002.002.g.001" ulx="4148" uly="3189" lrx="4234" lry="4520" />
+      <zone xml:id="f_002.002.g.002" ulx="4016" uly="3189" lrx="4097" lry="4513" />
+      <zone xml:id="f_002.002.g.003" ulx="3882" uly="3189" lrx="3968" lry="4517" />
+      <zone xml:id="f_002.002.g.004" ulx="3747" uly="3189" lrx="3837" lry="4527" />
+      <zone xml:id="f_002.002.g.005" ulx="3617" uly="3189" lrx="3703" lry="4517" />
+      <zone xml:id="f_002.002.g.006" ulx="3482" uly="3201" lrx="3566" lry="4525" />
+      <zone xml:id="f_002.002.g.007" ulx="3353" uly="3189" lrx="3439" lry="4528" />
+      <zone xml:id="f_002.002.g.008" ulx="3220" uly="3189" lrx="3306" lry="4526" />
+      <zone xml:id="f_002.002.g.009" ulx="3089" uly="3189" lrx="3175" lry="4526" />
+      <zone xml:id="f_002.002.g.010" ulx="2955" uly="3189" lrx="3039" lry="4531" />
+      <zone xml:id="f_002.002.g.011" ulx="2830" uly="3189" lrx="2916" lry="4531" />
+      <zone xml:id="f_002.002.g.012" ulx="2691" uly="3189" lrx="2777" lry="4534" />
+      <zone xml:id="f_002.002.g.013" ulx="2564" uly="3207" lrx="2645" lry="4531" />
+      <zone xml:id="f_002.002.g.014" ulx="2432" uly="3189" lrx="2517" lry="4533" />
+      <zone xml:id="f_002.002.g.015" ulx="2306" uly="3195" lrx="2383" lry="4133" />
+      <zone xml:id="f_002.002.g.016" ulx="2173" uly="3299" lrx="2252" lry="4529" />
+      <zone xml:id="f_002.002.g.017" ulx="2039" uly="3189" lrx="2120" lry="4525" />
+      <zone xml:id="f_002.002.g.018" ulx="1910" uly="3189" lrx="1997" lry="4531" />
+      <zone xml:id="f_002.002.g.019" ulx="1780" uly="3189" lrx="1863" lry="4532" />
+      <zone xml:id="f_002.002.g.020" ulx="1649" uly="3224" lrx="1730" lry="4535" />
+      <zone xml:id="f_002.002.g.021" ulx="1517" uly="3189" lrx="1604" lry="4535" />
+      <zone xml:id="f_002.002.g.022" ulx="1388" uly="3189" lrx="1470" lry="4527" />
+      <zone xml:id="f_002.002.g.023" ulx="1259" uly="3233" lrx="1339" lry="4532" />
+      <zone xml:id="f_002.002.g.024" ulx="1122" uly="3233" lrx="1209" lry="4542" />
+      <zone xml:id="f_002.002.g.025" ulx="995" uly="3189" lrx="1080" lry="4541" />
+      <zone xml:id="f_002.002.g.026" ulx="864" uly="3189" lrx="953" lry="4537" />
+      <zone xml:id="f_002.002.g.027" ulx="733" uly="3234" lrx="818" lry="4541" />
+      <zone xml:id="f_002.002.g.028" ulx="604" uly="3189" lrx="693" lry="4542" />
+      <zone xml:id="f_002.002.g.029" ulx="471" uly="3236" lrx="555" lry="4539" />
+    </surface>
+    <surface xml:id="f_002.002.h" facs="jpg/001Midorigo10.jpg" ulx="0" uly="0" lrx="4514" lry="6257">
+      <zone xml:id="f_002.002.h.001" ulx="4149" uly="4575" lrx="4232" lry="5874" />
+      <zone xml:id="f_002.002.h.002" ulx="4015" uly="4577" lrx="4098" lry="5870" />
+      <zone xml:id="f_002.002.h.003" ulx="3882" uly="4574" lrx="3962" lry="5879" />
+      <zone xml:id="f_002.002.h.004" ulx="3754" uly="4574" lrx="3833" lry="5880" />
+      <zone xml:id="f_002.002.h.005" ulx="3617" uly="4574" lrx="3704" lry="5882" />
+      <zone xml:id="f_002.002.h.006" ulx="3490" uly="4574" lrx="3570" lry="5883" />
+      <zone xml:id="f_002.002.h.007" ulx="3352" uly="4574" lrx="3439" lry="5891" />
+      <zone xml:id="f_002.002.h.008" ulx="3223" uly="4574" lrx="3307" lry="5890" />
+      <zone xml:id="f_002.002.h.009" ulx="3086" uly="4574" lrx="3174" lry="5892" />
+      <zone xml:id="f_002.002.h.010" ulx="2968" uly="4582" lrx="3038" lry="5045" />
+      <zone xml:id="f_002.002.h.011" ulx="2824" uly="4669" lrx="2908" lry="5878" />
+      <zone xml:id="f_002.002.h.012" ulx="2699" uly="4574" lrx="2779" lry="5879" />
+      <zone xml:id="f_002.002.h.013" ulx="2568" uly="4575" lrx="2649" lry="5885" />
+      <zone xml:id="f_002.002.h.014" ulx="2442" uly="4574" lrx="2522" lry="5892" />
+      <zone xml:id="f_002.002.h.015" ulx="2326" uly="4574" lrx="2392" lry="5885" />
+      <zone xml:id="f_002.002.h.016" ulx="2093" uly="4818" lrx="2190" lry="5378" />
+      <zone xml:id="f_002.002.h.017" ulx="1987" uly="5373" lrx="2034" lry="5824" />
+      <zone xml:id="f_002.002.h.018" ulx="1871" uly="4861" lrx="1924" lry="5302" />
+      <zone xml:id="f_002.002.h.019" ulx="1715" uly="4663" lrx="1780" lry="5824" />
+      <zone xml:id="f_002.002.h.020" ulx="1607" uly="4660" lrx="1668" lry="5367" />
+      <zone xml:id="f_002.002.h.021" ulx="1489" uly="4663" lrx="1556" lry="5824" />
+      <zone xml:id="f_002.002.h.022" ulx="1387" uly="4668" lrx="1444" lry="5368" />
+      <zone xml:id="f_002.002.h.023" ulx="1264" uly="4664" lrx="1328" lry="5821" />
+      <zone xml:id="f_002.002.h.024" ulx="1152" uly="4666" lrx="1218" lry="5371" />
+      <zone xml:id="f_002.002.h.025" ulx="1033" uly="4668" lrx="1099" lry="5834" />
+      <zone xml:id="f_002.002.h.026" ulx="926" uly="4669" lrx="987" lry="5375" />
+      <zone xml:id="f_002.002.h.027" ulx="815" uly="4672" lrx="879" lry="5822" />
+      <zone xml:id="f_002.002.h.028" ulx="709" uly="4672" lrx="769" lry="5369" />
+      <zone xml:id="f_002.002.h.029" ulx="586" uly="4668" lrx="651" lry="5828" />
+      <zone xml:id="f_002.002.h.030" ulx="484" uly="4672" lrx="541" lry="5368" />
+    </surface>
+    <surface xml:id="f_002.003.a" facs="jpg/001Midorigo11.jpg" ulx="0" uly="0" lrx="4513" lry="6249">
+      <zone xml:id="f_002.003.a.001" ulx="3920" uly="599" lrx="3981" lry="1763" />
+      <zone xml:id="f_002.003.a.002" ulx="3812" uly="599" lrx="3872" lry="1309" />
+      <zone xml:id="f_002.003.a.003" ulx="3702" uly="593" lrx="3764" lry="1764" />
+      <zone xml:id="f_002.003.a.004" ulx="3604" uly="597" lrx="3662" lry="1315" />
+      <zone xml:id="f_002.003.a.005" ulx="3470" uly="793" lrx="3534" lry="1119" />
+      <zone xml:id="f_002.003.a.006" ulx="3339" uly="560" lrx="3403" lry="1771" />
+      <zone xml:id="f_002.003.a.007" ulx="3233" uly="599" lrx="3294" lry="1313" />
+      <zone xml:id="f_002.003.a.008" ulx="3123" uly="604" lrx="3191" lry="1778" />
+      <zone xml:id="f_002.003.a.009" ulx="3015" uly="604" lrx="3078" lry="1311" />
+      <zone xml:id="f_002.003.a.010" ulx="2904" uly="599" lrx="2970" lry="1774" />
+      <zone xml:id="f_002.003.a.011" ulx="2798" uly="594" lrx="2859" lry="1315" />
+      <zone xml:id="f_002.003.a.012" ulx="2689" uly="568" lrx="2753" lry="1771" />
+      <zone xml:id="f_002.003.a.013" ulx="2583" uly="597" lrx="2645" lry="1315" />
+      <zone xml:id="f_002.003.a.014" ulx="2320" uly="728" lrx="2445" lry="1645" />
+      <zone xml:id="f_002.003.a.015" ulx="2232" uly="1319" lrx="2294" lry="1773" />
+      <zone xml:id="f_002.003.a.016" ulx="2095" uly="790" lrx="2164" lry="1448" />
+      <zone xml:id="f_002.003.a.017" ulx="1941" uly="624" lrx="2023" lry="1824" />
+      <zone xml:id="f_002.003.a.018" ulx="1818" uly="501" lrx="1889" lry="1822" />
+      <zone xml:id="f_002.003.a.019" ulx="1683" uly="501" lrx="1763" lry="1828" />
+      <zone xml:id="f_002.003.a.020" ulx="1550" uly="520" lrx="1632" lry="1839" />
+      <zone xml:id="f_002.003.a.021" ulx="1424" uly="501" lrx="1501" lry="1845" />
+      <zone xml:id="f_002.003.a.022" ulx="1294" uly="501" lrx="1374" lry="1833" />
+      <zone xml:id="f_002.003.a.023" ulx="1163" uly="501" lrx="1243" lry="1840" />
+      <zone xml:id="f_002.003.a.024" ulx="1035" uly="522" lrx="1113" lry="1830" />
+      <zone xml:id="f_002.003.a.025" ulx="900" uly="501" lrx="987" lry="1829" />
+      <zone xml:id="f_002.003.a.026" ulx="779" uly="501" lrx="857" lry="1839" />
+      <zone xml:id="f_002.003.a.027" ulx="640" uly="529" lrx="731" lry="1834" />
+      <zone xml:id="f_002.003.a.028" ulx="518" uly="501" lrx="595" lry="1801" />
+      <zone xml:id="f_002.003.a.029" ulx="390" uly="501" lrx="468" lry="1808" />
+      <zone xml:id="f_002.003.a.030" ulx="256" uly="524" lrx="337" lry="1844" />
+    </surface>
+    <surface xml:id="f_002.003.b" facs="jpg/001Midorigo11.jpg" ulx="0" uly="0" lrx="4513" lry="6249">
+      <zone xml:id="f_002.003.b.001" ulx="3902" uly="1864" lrx="3983" lry="3199" />
+      <zone xml:id="f_002.003.b.002" ulx="3770" uly="1890" lrx="3853" lry="3201" />
+      <zone xml:id="f_002.003.b.003" ulx="3639" uly="1864" lrx="3724" lry="3200" />
+      <zone xml:id="f_002.003.b.004" ulx="3511" uly="1864" lrx="3592" lry="2899" />
+      <zone xml:id="f_002.003.b.005" ulx="3378" uly="1935" lrx="3458" lry="3159" />
+      <zone xml:id="f_002.003.b.006" ulx="3248" uly="1864" lrx="3331" lry="3210" />
+      <zone xml:id="f_002.003.b.007" ulx="3121" uly="1864" lrx="3205" lry="3207" />
+      <zone xml:id="f_002.003.b.008" ulx="2988" uly="1864" lrx="3070" lry="3200" />
+      <zone xml:id="f_002.003.b.009" ulx="2857" uly="1864" lrx="2941" lry="3206" />
+      <zone xml:id="f_002.003.b.010" ulx="2727" uly="1864" lrx="2812" lry="3194" />
+      <zone xml:id="f_002.003.b.011" ulx="2600" uly="1864" lrx="2683" lry="3203" />
+      <zone xml:id="f_002.003.b.012" ulx="2464" uly="1869" lrx="2552" lry="3206" />
+      <zone xml:id="f_002.003.b.013" ulx="2337" uly="1878" lrx="2418" lry="3203" />
+      <zone xml:id="f_002.003.b.014" ulx="2208" uly="1864" lrx="2290" lry="3203" />
+      <zone xml:id="f_002.003.b.015" ulx="2076" uly="1864" lrx="2161" lry="3197" />
+      <zone xml:id="f_002.003.b.016" ulx="1940" uly="1864" lrx="2023" lry="3197" />
+      <zone xml:id="f_002.003.b.017" ulx="1805" uly="1864" lrx="1888" lry="3196" />
+      <zone xml:id="f_002.003.b.018" ulx="1675" uly="1864" lrx="1763" lry="3206" />
+      <zone xml:id="f_002.003.b.019" ulx="1543" uly="1864" lrx="1632" lry="3167" />
+      <zone xml:id="f_002.003.b.020" ulx="1411" uly="1900" lrx="1498" lry="3213" />
+      <zone xml:id="f_002.003.b.021" ulx="1284" uly="1864" lrx="1368" lry="3174" />
+      <zone xml:id="f_002.003.b.022" ulx="1153" uly="1906" lrx="1233" lry="3209" />
+      <zone xml:id="f_002.003.b.023" ulx="1025" uly="1864" lrx="1106" lry="3208" />
+      <zone xml:id="f_002.003.b.024" ulx="893" uly="1864" lrx="973" lry="3200" />
+      <zone xml:id="f_002.003.b.025" ulx="765" uly="1864" lrx="849" lry="3195" />
+      <zone xml:id="f_002.003.b.026" ulx="630" uly="1864" lrx="721" lry="3213" />
+      <zone xml:id="f_002.003.b.027" ulx="506" uly="1864" lrx="592" lry="3208" />
+      <zone xml:id="f_002.003.b.028" ulx="378" uly="1864" lrx="460" lry="3208" />
+      <zone xml:id="f_002.003.b.029" ulx="249" uly="1891" lrx="331" lry="3215" />
+    </surface>
+    <surface xml:id="f_002.003.c" facs="jpg/001Midorigo11.jpg" ulx="0" uly="0" lrx="4513" lry="6249">
+      <zone xml:id="f_002.003.c.001" ulx="3906" uly="3243" lrx="3984" lry="4562" />
+      <zone xml:id="f_002.003.c.002" ulx="3769" uly="3243" lrx="3852" lry="4556" />
+      <zone xml:id="f_002.003.c.003" ulx="3644" uly="3243" lrx="3721" lry="4549" />
+      <zone xml:id="f_002.003.c.004" ulx="3521" uly="3280" lrx="3592" lry="3475" />
+      <zone xml:id="f_002.003.c.005" ulx="3378" uly="3330" lrx="3465" lry="4556" />
+      <zone xml:id="f_002.003.c.006" ulx="3252" uly="3243" lrx="3333" lry="4563" />
+      <zone xml:id="f_002.003.c.007" ulx="3125" uly="3243" lrx="3201" lry="4559" />
+      <zone xml:id="f_002.003.c.008" ulx="2989" uly="3243" lrx="3073" lry="4553" />
+      <zone xml:id="f_002.003.c.009" ulx="2868" uly="3275" lrx="2941" lry="4173" />
+      <zone xml:id="f_002.003.c.010" ulx="2730" uly="3349" lrx="2810" lry="4559" />
+      <zone xml:id="f_002.003.c.011" ulx="2601" uly="3243" lrx="2687" lry="4571" />
+      <zone xml:id="f_002.003.c.012" ulx="2468" uly="3243" lrx="2550" lry="4567" />
+      <zone xml:id="f_002.003.c.013" ulx="2341" uly="3243" lrx="2421" lry="4574" />
+      <zone xml:id="f_002.003.c.014" ulx="2207" uly="3243" lrx="2290" lry="4572" />
+      <zone xml:id="f_002.003.c.015" ulx="2080" uly="3243" lrx="2160" lry="4531" />
+      <zone xml:id="f_002.003.c.016" ulx="1811" uly="3355" lrx="1892" lry="4568" />
+      <zone xml:id="f_002.003.c.017" ulx="1683" uly="3243" lrx="1763" lry="4568" />
+      <zone xml:id="f_002.003.c.018" ulx="1551" uly="3243" lrx="1628" lry="4571" />
+      <zone xml:id="f_002.003.c.019" ulx="1422" uly="3264" lrx="1501" lry="4574" />
+      <zone xml:id="f_002.003.c.020" ulx="1292" uly="3243" lrx="1369" lry="4571" />
+      <zone xml:id="f_002.003.c.021" ulx="1160" uly="3243" lrx="1245" lry="4529" />
+      <zone xml:id="f_002.003.c.022" ulx="1032" uly="3243" lrx="1108" lry="4564" />
+      <zone xml:id="f_002.003.c.023" ulx="897" uly="3243" lrx="976" lry="4567" />
+      <zone xml:id="f_002.003.c.024" ulx="770" uly="3243" lrx="851" lry="4568" />
+      <zone xml:id="f_002.003.c.025" ulx="639" uly="3243" lrx="717" lry="4562" />
+      <zone xml:id="f_002.003.c.026" ulx="507" uly="3275" lrx="590" lry="4540" />
+      <zone xml:id="f_002.003.c.027" ulx="377" uly="3243" lrx="456" lry="4575" />
+      <zone xml:id="f_002.003.c.028" ulx="256" uly="3274" lrx="331" lry="4577" />
+    </surface>
+    <surface xml:id="f_002.003.d" facs="jpg/001Midorigo11.jpg" ulx="0" uly="0" lrx="4513" lry="6249">
+      <zone xml:id="f_002.003.d.001" ulx="3900" uly="4600" lrx="3984" lry="5901" />
+      <zone xml:id="f_002.003.d.002" ulx="3772" uly="4600" lrx="3854" lry="5911" />
+      <zone xml:id="f_002.003.d.003" ulx="3640" uly="4600" lrx="3724" lry="5902" />
+      <zone xml:id="f_002.003.d.004" ulx="3508" uly="4600" lrx="3591" lry="5911" />
+      <zone xml:id="f_002.003.d.005" ulx="3379" uly="4600" lrx="3460" lry="5910" />
+      <zone xml:id="f_002.003.d.006" ulx="3249" uly="4600" lrx="3329" lry="5913" />
+      <zone xml:id="f_002.003.d.007" ulx="3118" uly="4600" lrx="3200" lry="5918" />
+      <zone xml:id="f_002.003.d.008" ulx="2987" uly="4600" lrx="3068" lry="5918" />
+      <zone xml:id="f_002.003.d.009" ulx="2857" uly="4614" lrx="2936" lry="5906" />
+      <zone xml:id="f_002.003.d.010" ulx="2727" uly="4600" lrx="2807" lry="5912" />
+      <zone xml:id="f_002.003.d.011" ulx="2598" uly="4610" lrx="2678" lry="5903" />
+      <zone xml:id="f_002.003.d.012" ulx="2466" uly="4600" lrx="2548" lry="5911" />
+      <zone xml:id="f_002.003.d.013" ulx="2337" uly="4600" lrx="2414" lry="5912" />
+      <zone xml:id="f_002.003.d.014" ulx="2204" uly="4600" lrx="2287" lry="5907" />
+      <zone xml:id="f_002.003.d.015" ulx="2074" uly="4656" lrx="2154" lry="5919" />
+      <zone xml:id="f_002.003.d.016" ulx="1941" uly="4600" lrx="2025" lry="5917" />
+      <zone xml:id="f_002.003.d.017" ulx="1812" uly="4600" lrx="1895" lry="5920" />
+      <zone xml:id="f_002.003.d.018" ulx="1685" uly="4633" lrx="1761" lry="5880" />
+      <zone xml:id="f_002.003.d.019" ulx="1550" uly="4613" lrx="1633" lry="5706" />
+      <zone xml:id="f_002.003.d.020" ulx="1417" uly="4710" lrx="1502" lry="5919" />
+      <zone xml:id="f_002.003.d.021" ulx="1292" uly="4600" lrx="1374" lry="5921" />
+      <zone xml:id="f_002.003.d.022" ulx="1160" uly="4625" lrx="1243" lry="5896" />
+      <zone xml:id="f_002.003.d.023" ulx="1029" uly="4600" lrx="1111" lry="5919" />
+      <zone xml:id="f_002.003.d.024" ulx="898" uly="4600" lrx="980" lry="5879" />
+      <zone xml:id="f_002.003.d.025" ulx="768" uly="4600" lrx="848" lry="5894" />
+      <zone xml:id="f_002.003.d.026" ulx="635" uly="4623" lrx="721" lry="5920" />
+      <zone xml:id="f_002.003.d.027" ulx="505" uly="4619" lrx="588" lry="5191" />
+      <zone xml:id="f_002.003.d.028" ulx="377" uly="4607" lrx="459" lry="5925" />
+      <zone xml:id="f_002.003.d.029" ulx="246" uly="4630" lrx="332" lry="5919" />
+    </surface>
+    <surface xml:id="f_002.004.e" facs="jpg/001Midorigo12.jpg" ulx="0" uly="0" lrx="4512" lry="6252">
+      <zone xml:id="f_002.004.e.001" ulx="4153" uly="546" lrx="4228" lry="1863" />
+      <zone xml:id="f_002.004.e.002" ulx="4009" uly="546" lrx="4099" lry="1862" />
+      <zone xml:id="f_002.004.e.003" ulx="3885" uly="546" lrx="3972" lry="1868" />
+      <zone xml:id="f_002.004.e.004" ulx="3750" uly="546" lrx="3835" lry="1859" />
+      <zone xml:id="f_002.004.e.005" ulx="3612" uly="550" lrx="3703" lry="1858" />
+      <zone xml:id="f_002.004.e.006" ulx="3481" uly="546" lrx="3570" lry="1850" />
+      <zone xml:id="f_002.004.e.007" ulx="3354" uly="546" lrx="3442" lry="1868" />
+      <zone xml:id="f_002.004.e.008" ulx="3219" uly="560" lrx="3304" lry="1871" />
+      <zone xml:id="f_002.004.e.009" ulx="3090" uly="562" lrx="3174" lry="1867" />
+      <zone xml:id="f_002.004.e.010" ulx="2966" uly="546" lrx="3046" lry="1865" />
+      <zone xml:id="f_002.004.e.011" ulx="2828" uly="546" lrx="2913" lry="1868" />
+      <zone xml:id="f_002.004.e.012" ulx="2698" uly="561" lrx="2781" lry="1873" />
+      <zone xml:id="f_002.004.e.013" ulx="2569" uly="546" lrx="2654" lry="1872" />
+      <zone xml:id="f_002.004.e.014" ulx="2438" uly="546" lrx="2522" lry="1856" />
+      <zone xml:id="f_002.004.e.015" ulx="2306" uly="546" lrx="2393" lry="1867" />
+      <zone xml:id="f_002.004.e.016" ulx="2178" uly="582" lrx="2258" lry="1872" />
+      <zone xml:id="f_002.004.e.017" ulx="2044" uly="546" lrx="2133" lry="1863" />
+      <zone xml:id="f_002.004.e.018" ulx="1919" uly="546" lrx="1999" lry="1876" />
+      <zone xml:id="f_002.004.e.019" ulx="1783" uly="566" lrx="1864" lry="1872" />
+      <zone xml:id="f_002.004.e.020" ulx="1653" uly="546" lrx="1736" lry="1875" />
+      <zone xml:id="f_002.004.e.021" ulx="1527" uly="546" lrx="1604" lry="1870" />
+      <zone xml:id="f_002.004.e.022" ulx="1391" uly="593" lrx="1475" lry="1871" />
+      <zone xml:id="f_002.004.e.023" ulx="1266" uly="546" lrx="1344" lry="1871" />
+      <zone xml:id="f_002.004.e.024" ulx="1133" uly="546" lrx="1216" lry="1876" />
+      <zone xml:id="f_002.004.e.025" ulx="1001" uly="585" lrx="1084" lry="1874" />
+      <zone xml:id="f_002.004.e.026" ulx="866" uly="844" lrx="934" lry="1372" />
+      <zone xml:id="f_002.004.e.027" ulx="743" uly="546" lrx="826" lry="1871" />
+      <zone xml:id="f_002.004.e.028" ulx="612" uly="546" lrx="700" lry="1871" />
+      <zone xml:id="f_002.004.e.029" ulx="486" uly="546" lrx="566" lry="1879" />
+    </surface>
+    <surface xml:id="f_002.004.f" facs="jpg/001Midorigo12.jpg" ulx="0" uly="0" lrx="4512" lry="6252">
+      <zone xml:id="f_002.004.f.001" ulx="4157" uly="1909" lrx="4242" lry="3222" />
+      <zone xml:id="f_002.004.f.002" ulx="4028" uly="1909" lrx="4116" lry="3231" />
+      <zone xml:id="f_002.004.f.003" ulx="3893" uly="1909" lrx="3982" lry="3210" />
+      <zone xml:id="f_002.004.f.004" ulx="3756" uly="1909" lrx="3855" lry="3234" />
+      <zone xml:id="f_002.004.f.005" ulx="3628" uly="1909" lrx="3716" lry="3227" />
+      <zone xml:id="f_002.004.f.006" ulx="3493" uly="1936" lrx="3580" lry="2579" />
+      <zone xml:id="f_002.004.f.007" ulx="3362" uly="2022" lrx="3451" lry="3230" />
+      <zone xml:id="f_002.004.f.008" ulx="3231" uly="1909" lrx="3315" lry="3231" />
+      <zone xml:id="f_002.004.f.009" ulx="3103" uly="1925" lrx="3187" lry="3191" />
+      <zone xml:id="f_002.004.f.010" ulx="2972" uly="1909" lrx="3060" lry="3242" />
+      <zone xml:id="f_002.004.f.011" ulx="2837" uly="1909" lrx="2925" lry="3232" />
+      <zone xml:id="f_002.004.f.012" ulx="2709" uly="1909" lrx="2793" lry="3234" />
+      <zone xml:id="f_002.004.f.013" ulx="2577" uly="1909" lrx="2662" lry="3235" />
+      <zone xml:id="f_002.004.f.014" ulx="2447" uly="1909" lrx="2529" lry="3239" />
+      <zone xml:id="f_002.004.f.015" ulx="2316" uly="1909" lrx="2397" lry="3241" />
+      <zone xml:id="f_002.004.f.016" ulx="2183" uly="1934" lrx="2267" lry="3204" />
+      <zone xml:id="f_002.004.f.017" ulx="2053" uly="1909" lrx="2143" lry="3245" />
+      <zone xml:id="f_002.004.f.018" ulx="1923" uly="1909" lrx="2004" lry="3235" />
+      <zone xml:id="f_002.004.f.019" ulx="1789" uly="1948" lrx="1872" lry="2675" />
+      <zone xml:id="f_002.004.f.020" ulx="1657" uly="2025" lrx="1744" lry="3241" />
+      <zone xml:id="f_002.004.f.021" ulx="1529" uly="1909" lrx="1618" lry="3245" />
+      <zone xml:id="f_002.004.f.022" ulx="1397" uly="1909" lrx="1482" lry="3239" />
+      <zone xml:id="f_002.004.f.023" ulx="1270" uly="1909" lrx="1351" lry="3246" />
+      <zone xml:id="f_002.004.f.024" ulx="1139" uly="1909" lrx="1225" lry="3251" />
+      <zone xml:id="f_002.004.f.025" ulx="1008" uly="1909" lrx="1090" lry="3221" />
+      <zone xml:id="f_002.004.f.026" ulx="875" uly="1909" lrx="958" lry="3253" />
+      <zone xml:id="f_002.004.f.027" ulx="754" uly="1953" lrx="828" lry="2162" />
+      <zone xml:id="f_002.004.f.028" ulx="617" uly="2041" lrx="700" lry="3241" />
+      <zone xml:id="f_002.004.f.029" ulx="485" uly="1958" lrx="568" lry="3238" />
+    </surface>
+    <surface xml:id="f_002.004.g" facs="jpg/001Midorigo12.jpg" ulx="0" uly="0" lrx="4512" lry="6252">
+      <zone xml:id="f_002.004.g.001" ulx="4169" uly="3280" lrx="4249" lry="4592" />
+      <zone xml:id="f_002.004.g.002" ulx="4038" uly="3280" lrx="4122" lry="4600" />
+      <zone xml:id="f_002.004.g.003" ulx="3905" uly="3280" lrx="3988" lry="4592" />
+      <zone xml:id="f_002.004.g.004" ulx="3774" uly="3280" lrx="3856" lry="4566" />
+      <zone xml:id="f_002.004.g.005" ulx="3636" uly="3280" lrx="3718" lry="4603" />
+      <zone xml:id="f_002.004.g.006" ulx="3505" uly="3298" lrx="3588" lry="4604" />
+      <zone xml:id="f_002.004.g.007" ulx="3376" uly="3280" lrx="3454" lry="4598" />
+      <zone xml:id="f_002.004.g.008" ulx="3241" uly="3280" lrx="3326" lry="4601" />
+      <zone xml:id="f_002.004.g.009" ulx="3111" uly="3280" lrx="3191" lry="4604" />
+      <zone xml:id="f_002.004.g.010" ulx="2978" uly="3280" lrx="3060" lry="4604" />
+      <zone xml:id="f_002.004.g.011" ulx="2857" uly="3313" lrx="2928" lry="3517" />
+      <zone xml:id="f_002.004.g.012" ulx="2717" uly="3375" lrx="2795" lry="4606" />
+      <zone xml:id="f_002.004.g.013" ulx="2588" uly="3305" lrx="2667" lry="4559" />
+      <zone xml:id="f_002.004.g.014" ulx="2455" uly="3280" lrx="2534" lry="4608" />
+      <zone xml:id="f_002.004.g.015" ulx="2320" uly="3280" lrx="2402" lry="4602" />
+      <zone xml:id="f_002.004.g.016" ulx="2192" uly="3280" lrx="2272" lry="4601" />
+      <zone xml:id="f_002.004.g.017" ulx="2057" uly="3299" lrx="2141" lry="4606" />
+      <zone xml:id="f_002.004.g.018" ulx="1926" uly="3280" lrx="2007" lry="4604" />
+      <zone xml:id="f_002.004.g.019" ulx="1797" uly="3285" lrx="1878" lry="4036" />
+      <zone xml:id="f_002.004.g.020" ulx="1667" uly="3387" lrx="1749" lry="4608" />
+      <zone xml:id="f_002.004.g.021" ulx="1536" uly="3280" lrx="1621" lry="4602" />
+      <zone xml:id="f_002.004.g.022" ulx="1402" uly="3280" lrx="1484" lry="4606" />
+      <zone xml:id="f_002.004.g.023" ulx="1272" uly="3307" lrx="1354" lry="4604" />
+      <zone xml:id="f_002.004.g.024" ulx="1144" uly="3280" lrx="1226" lry="4612" />
+      <zone xml:id="f_002.004.g.025" ulx="1013" uly="3280" lrx="1098" lry="4605" />
+      <zone xml:id="f_002.004.g.026" ulx="878" uly="3310" lrx="958" lry="4608" />
+      <zone xml:id="f_002.004.g.027" ulx="752" uly="3280" lrx="828" lry="4126" />
+      <zone xml:id="f_002.004.g.028" ulx="620" uly="3280" lrx="700" lry="4608" />
+      <zone xml:id="f_002.004.g.029" ulx="486" uly="3294" lrx="564" lry="4608" />
+    </surface>
+    <surface xml:id="f_002.004.h" facs="jpg/001Midorigo12.jpg" ulx="0" uly="0" lrx="4512" lry="6252">
+      <zone xml:id="f_002.004.h.001" ulx="4168" uly="4620" lrx="4248" lry="5954" />
+      <zone xml:id="f_002.004.h.002" ulx="4036" uly="4620" lrx="4116" lry="5955" />
+      <zone xml:id="f_002.004.h.003" ulx="3898" uly="4620" lrx="3986" lry="5956" />
+      <zone xml:id="f_002.004.h.004" ulx="3765" uly="4662" lrx="3852" lry="5914" />
+      <zone xml:id="f_002.004.h.005" ulx="3636" uly="4667" lrx="3716" lry="5567" />
+      <zone xml:id="f_002.004.h.006" ulx="3499" uly="4730" lrx="3586" lry="5930" />
+      <zone xml:id="f_002.004.h.007" ulx="3371" uly="4620" lrx="3452" lry="5947" />
+      <zone xml:id="f_002.004.h.008" ulx="3234" uly="4620" lrx="3319" lry="5955" />
+      <zone xml:id="f_002.004.h.009" ulx="3108" uly="4645" lrx="3187" lry="5957" />
+      <zone xml:id="f_002.004.h.010" ulx="2982" uly="4670" lrx="3055" lry="5134" />
+      <zone xml:id="f_002.004.h.011" ulx="2832" uly="4922" lrx="2904" lry="5827" />
+      <zone xml:id="f_002.004.h.012" ulx="2715" uly="4748" lrx="2793" lry="5953" />
+      <zone xml:id="f_002.004.h.013" ulx="2580" uly="4620" lrx="2664" lry="5963" />
+      <zone xml:id="f_002.004.h.014" ulx="2445" uly="4661" lrx="2532" lry="5959" />
+      <zone xml:id="f_002.004.h.015" ulx="2313" uly="4620" lrx="2398" lry="5963" />
+      <zone xml:id="f_002.004.h.016" ulx="2184" uly="4672" lrx="2268" lry="5954" />
+      <zone xml:id="f_002.004.h.017" ulx="2057" uly="4664" lrx="2139" lry="5962" />
+      <zone xml:id="f_002.004.h.018" ulx="1923" uly="4620" lrx="2006" lry="5960" />
+      <zone xml:id="f_002.004.h.019" ulx="1796" uly="4620" lrx="1872" lry="5955" />
+      <zone xml:id="f_002.004.h.020" ulx="1661" uly="4661" lrx="1744" lry="5953" />
+      <zone xml:id="f_002.004.h.021" ulx="1532" uly="4643" lrx="1615" lry="5920" />
+      <zone xml:id="f_002.004.h.022" ulx="1399" uly="4666" lrx="1483" lry="5953" />
+      <zone xml:id="f_002.004.h.023" ulx="1272" uly="4665" lrx="1353" lry="5932" />
+      <zone xml:id="f_002.004.h.024" ulx="1142" uly="4620" lrx="1223" lry="5967" />
+      <zone xml:id="f_002.004.h.025" ulx="1010" uly="4620" lrx="1095" lry="5963" />
+      <zone xml:id="f_002.004.h.026" ulx="877" uly="4665" lrx="965" lry="5935" />
+      <zone xml:id="f_002.004.h.027" ulx="748" uly="4620" lrx="830" lry="5961" />
+      <zone xml:id="f_002.004.h.028" ulx="618" uly="4652" lrx="704" lry="5959" />
+      <zone xml:id="f_002.004.h.029" ulx="493" uly="4677" lrx="567" lry="5313" />
+    </surface>
+    <surface xml:id="f_002.005.a" facs="jpg/001Midorigo13.jpg" ulx="0" uly="0" lrx="4515" lry="6242">
+      <zone xml:id="f_002.005.a.001" ulx="3947" uly="613" lrx="4023" lry="1828" />
+      <zone xml:id="f_002.005.a.002" ulx="3812" uly="524" lrx="3897" lry="1861" />
+      <zone xml:id="f_002.005.a.003" ulx="3681" uly="565" lrx="3767" lry="1824" />
+      <zone xml:id="f_002.005.a.004" ulx="3558" uly="511" lrx="3639" lry="1859" />
+      <zone xml:id="f_002.005.a.005" ulx="3422" uly="559" lrx="3507" lry="1863" />
+      <zone xml:id="f_002.005.a.006" ulx="3293" uly="534" lrx="3382" lry="1829" />
+      <zone xml:id="f_002.005.a.007" ulx="3164" uly="508" lrx="3248" lry="1839" />
+      <zone xml:id="f_002.005.a.008" ulx="3031" uly="508" lrx="3120" lry="1854" />
+      <zone xml:id="f_002.005.a.009" ulx="2903" uly="560" lrx="2989" lry="1861" />
+      <zone xml:id="f_002.005.a.010" ulx="2776" uly="565" lrx="2859" lry="1861" />
+      <zone xml:id="f_002.005.a.011" ulx="2641" uly="555" lrx="2726" lry="1863" />
+      <zone xml:id="f_002.005.a.012" ulx="2512" uly="565" lrx="2596" lry="1865" />
+      <zone xml:id="f_002.005.a.013" ulx="2386" uly="508" lrx="2467" lry="1864" />
+      <zone xml:id="f_002.005.a.014" ulx="2255" uly="508" lrx="2340" lry="1864" />
+      <zone xml:id="f_002.005.a.015" ulx="2123" uly="508" lrx="2209" lry="1859" />
+      <zone xml:id="f_002.005.a.016" ulx="1992" uly="562" lrx="2075" lry="1858" />
+      <zone xml:id="f_002.005.a.017" ulx="1868" uly="508" lrx="1949" lry="1867" />
+      <zone xml:id="f_002.005.a.018" ulx="1734" uly="508" lrx="1818" lry="1866" />
+      <zone xml:id="f_002.005.a.019" ulx="1604" uly="565" lrx="1687" lry="1865" />
+      <zone xml:id="f_002.005.a.020" ulx="1474" uly="508" lrx="1559" lry="1837" />
+      <zone xml:id="f_002.005.a.021" ulx="1345" uly="508" lrx="1428" lry="1855" />
+      <zone xml:id="f_002.005.a.022" ulx="1227" uly="560" lrx="1293" lry="773" />
+      <zone xml:id="f_002.005.a.023" ulx="1082" uly="614" lrx="1169" lry="1858" />
+      <zone xml:id="f_002.005.a.024" ulx="958" uly="508" lrx="1041" lry="1859" />
+      <zone xml:id="f_002.005.a.025" ulx="821" uly="508" lrx="907" lry="1857" />
+      <zone xml:id="f_002.005.a.026" ulx="697" uly="547" lrx="779" lry="1860" />
+      <zone xml:id="f_002.005.a.027" ulx="565" uly="508" lrx="651" lry="1864" />
+      <zone xml:id="f_002.005.a.028" ulx="441" uly="508" lrx="520" lry="1825" />
+      <zone xml:id="f_002.005.a.029" ulx="307" uly="546" lrx="389" lry="1859" />
+    </surface>
+    <surface xml:id="f_002.005.b" facs="jpg/001Midorigo13.jpg" ulx="0" uly="0" lrx="4515" lry="6242">
+      <zone xml:id="f_002.005.b.001" ulx="3941" uly="1929" lrx="4026" lry="3215" />
+      <zone xml:id="f_002.005.b.002" ulx="3810" uly="1919" lrx="3895" lry="3218" />
+      <zone xml:id="f_002.005.b.003" ulx="3681" uly="1933" lrx="3765" lry="3222" />
+      <zone xml:id="f_002.005.b.004" ulx="3550" uly="1932" lrx="3634" lry="3224" />
+      <zone xml:id="f_002.005.b.005" ulx="3429" uly="1920" lrx="3505" lry="2573" />
+      <zone xml:id="f_002.005.b.006" ulx="3288" uly="2021" lrx="3372" lry="3224" />
+      <zone xml:id="f_002.005.b.007" ulx="3158" uly="1925" lrx="3243" lry="3223" />
+      <zone xml:id="f_002.005.b.008" ulx="3027" uly="1929" lrx="3112" lry="3222" />
+      <zone xml:id="f_002.005.b.009" ulx="2898" uly="1862" lrx="2986" lry="3217" />
+      <zone xml:id="f_002.005.b.010" ulx="2770" uly="1934" lrx="2850" lry="3183" />
+      <zone xml:id="f_002.005.b.011" ulx="2633" uly="1903" lrx="2717" lry="3221" />
+      <zone xml:id="f_002.005.b.012" ulx="2503" uly="1933" lrx="2586" lry="3223" />
+      <zone xml:id="f_002.005.b.013" ulx="2377" uly="1935" lrx="2460" lry="3221" />
+      <zone xml:id="f_002.005.b.014" ulx="2247" uly="1933" lrx="2329" lry="3222" />
+      <zone xml:id="f_002.005.b.015" ulx="2112" uly="1936" lrx="2195" lry="3221" />
+      <zone xml:id="f_002.005.b.016" ulx="1984" uly="1923" lrx="2069" lry="3226" />
+      <zone xml:id="f_002.005.b.017" ulx="1853" uly="1929" lrx="1935" lry="3226" />
+      <zone xml:id="f_002.005.b.018" ulx="1723" uly="1927" lrx="1805" lry="3225" />
+      <zone xml:id="f_002.005.b.019" ulx="1597" uly="1922" lrx="1679" lry="3221" />
+      <zone xml:id="f_002.005.b.020" ulx="1461" uly="1930" lrx="1546" lry="3215" />
+      <zone xml:id="f_002.005.b.021" ulx="1327" uly="1919" lrx="1414" lry="3218" />
+      <zone xml:id="f_002.005.b.022" ulx="1203" uly="1905" lrx="1285" lry="3177" />
+      <zone xml:id="f_002.005.b.023" ulx="1075" uly="1862" lrx="1159" lry="3214" />
+      <zone xml:id="f_002.005.b.024" ulx="940" uly="1929" lrx="1028" lry="3214" />
+      <zone xml:id="f_002.005.b.025" ulx="809" uly="1913" lrx="901" lry="3219" />
+      <zone xml:id="f_002.005.b.026" ulx="678" uly="1925" lrx="768" lry="3218" />
+      <zone xml:id="f_002.005.b.027" ulx="555" uly="1930" lrx="640" lry="3208" />
+      <zone xml:id="f_002.005.b.028" ulx="425" uly="1917" lrx="511" lry="3211" />
+      <zone xml:id="f_002.005.b.029" ulx="294" uly="1862" lrx="380" lry="3211" />
+    </surface>
+    <surface xml:id="f_002.005.c" facs="jpg/001Midorigo13.jpg" ulx="0" uly="0" lrx="4515" lry="6242">
+      <zone xml:id="f_002.005.c.001" ulx="3940" uly="3289" lrx="4021" lry="4583" />
+      <zone xml:id="f_002.005.c.002" ulx="3809" uly="3239" lrx="3891" lry="4569" />
+      <zone xml:id="f_002.005.c.003" ulx="3677" uly="3239" lrx="3761" lry="4585" />
+      <zone xml:id="f_002.005.c.004" ulx="3549" uly="3291" lrx="3628" lry="4574" />
+      <zone xml:id="f_002.005.c.005" ulx="3449" uly="3291" lrx="3500" lry="3409" />
+      <zone xml:id="f_002.005.c.006" ulx="3288" uly="3338" lrx="3371" lry="4582" />
+      <zone xml:id="f_002.005.c.007" ulx="3156" uly="3239" lrx="3239" lry="4576" />
+      <zone xml:id="f_002.005.c.008" ulx="3026" uly="3285" lrx="3112" lry="4584" />
+      <zone xml:id="f_002.005.c.009" ulx="2898" uly="3239" lrx="2979" lry="4586" />
+      <zone xml:id="f_002.005.c.010" ulx="2763" uly="3249" lrx="2848" lry="4584" />
+      <zone xml:id="f_002.005.c.011" ulx="2634" uly="3275" lrx="2717" lry="4585" />
+      <zone xml:id="f_002.005.c.012" ulx="2507" uly="3239" lrx="2586" lry="4580" />
+      <zone xml:id="f_002.005.c.013" ulx="2375" uly="3239" lrx="2457" lry="4577" />
+      <zone xml:id="f_002.005.c.014" ulx="2246" uly="3239" lrx="2326" lry="4583" />
+      <zone xml:id="f_002.005.c.015" ulx="2114" uly="3239" lrx="2195" lry="4583" />
+      <zone xml:id="f_002.005.c.016" ulx="1985" uly="3239" lrx="2068" lry="4582" />
+      <zone xml:id="f_002.005.c.017" ulx="1854" uly="3239" lrx="1935" lry="4588" />
+      <zone xml:id="f_002.005.c.018" ulx="1721" uly="3286" lrx="1803" lry="4586" />
+      <zone xml:id="f_002.005.c.019" ulx="1589" uly="3317" lrx="1672" lry="4588" />
+      <zone xml:id="f_002.005.c.020" ulx="1456" uly="3270" lrx="1542" lry="4584" />
+      <zone xml:id="f_002.005.c.021" ulx="1332" uly="3239" lrx="1411" lry="4575" />
+      <zone xml:id="f_002.005.c.022" ulx="1197" uly="3273" lrx="1281" lry="4582" />
+      <zone xml:id="f_002.005.c.023" ulx="1066" uly="3239" lrx="1155" lry="4587" />
+      <zone xml:id="f_002.005.c.024" ulx="937" uly="3239" lrx="1018" lry="4577" />
+      <zone xml:id="f_002.005.c.025" ulx="812" uly="3276" lrx="889" lry="4582" />
+      <zone xml:id="f_002.005.c.026" ulx="678" uly="3239" lrx="761" lry="4587" />
+      <zone xml:id="f_002.005.c.027" ulx="551" uly="3239" lrx="629" lry="4560" />
+      <zone xml:id="f_002.005.c.028" ulx="423" uly="3239" lrx="499" lry="4586" />
+      <zone xml:id="f_002.005.c.029" ulx="289" uly="3271" lrx="369" lry="4579" />
+    </surface>
+    <surface xml:id="f_002.005.d" facs="jpg/001Midorigo13.jpg" ulx="0" uly="0" lrx="4515" lry="6242">
+      <zone xml:id="f_002.005.d.001" ulx="3936" uly="4639" lrx="4019" lry="5919" />
+      <zone xml:id="f_002.005.d.002" ulx="3810" uly="4595" lrx="3891" lry="5930" />
+      <zone xml:id="f_002.005.d.003" ulx="3675" uly="4595" lrx="3758" lry="5925" />
+      <zone xml:id="f_002.005.d.004" ulx="3547" uly="4595" lrx="3628" lry="5929" />
+      <zone xml:id="f_002.005.d.005" ulx="3415" uly="4595" lrx="3498" lry="5931" />
+      <zone xml:id="f_002.005.d.006" ulx="3287" uly="4595" lrx="3368" lry="5933" />
+      <zone xml:id="f_002.005.d.007" ulx="3154" uly="4649" lrx="3237" lry="5932" />
+      <zone xml:id="f_002.005.d.008" ulx="3024" uly="4637" lrx="3105" lry="5936" />
+      <zone xml:id="f_002.005.d.009" ulx="2897" uly="4595" lrx="2979" lry="5927" />
+      <zone xml:id="f_002.005.d.010" ulx="2764" uly="4640" lrx="2847" lry="5887" />
+      <zone xml:id="f_002.005.d.011" ulx="2633" uly="4595" lrx="2716" lry="5929" />
+      <zone xml:id="f_002.005.d.012" ulx="2502" uly="4595" lrx="2588" lry="5937" />
+      <zone xml:id="f_002.005.d.013" ulx="2376" uly="4595" lrx="2455" lry="5813" />
+      <zone xml:id="f_002.005.d.014" ulx="2242" uly="4732" lrx="2321" lry="5929" />
+      <zone xml:id="f_002.005.d.015" ulx="2112" uly="4595" lrx="2196" lry="5930" />
+      <zone xml:id="f_002.005.d.016" ulx="1982" uly="4595" lrx="2069" lry="5936" />
+      <zone xml:id="f_002.005.d.017" ulx="1845" uly="4649" lrx="1932" lry="5932" />
+      <zone xml:id="f_002.005.d.018" ulx="1720" uly="4595" lrx="1799" lry="5928" />
+      <zone xml:id="f_002.005.d.019" ulx="1590" uly="4646" lrx="1670" lry="5917" />
+      <zone xml:id="f_002.005.d.020" ulx="1458" uly="4595" lrx="1538" lry="5935" />
+      <zone xml:id="f_002.005.d.021" ulx="1328" uly="4610" lrx="1408" lry="5928" />
+      <zone xml:id="f_002.005.d.022" ulx="1199" uly="4595" lrx="1279" lry="5917" />
+      <zone xml:id="f_002.005.d.023" ulx="1069" uly="4595" lrx="1147" lry="5922" />
+      <zone xml:id="f_002.005.d.024" ulx="939" uly="4646" lrx="1017" lry="5928" />
+      <zone xml:id="f_002.005.d.025" ulx="805" uly="4645" lrx="887" lry="5920" />
+      <zone xml:id="f_002.005.d.026" ulx="677" uly="4595" lrx="761" lry="5889" />
+      <zone xml:id="f_002.005.d.027" ulx="548" uly="4641" lrx="627" lry="5927" />
+      <zone xml:id="f_002.005.d.028" ulx="414" uly="4648" lrx="497" lry="5930" />
+      <zone xml:id="f_002.005.d.029" ulx="290" uly="4595" lrx="371" lry="5937" />
+    </surface>
+    <surface xml:id="f_002.006.e" facs="jpg/001Midorigo14.jpg" ulx="0" uly="0" lrx="4516" lry="6256">
+      <zone xml:id="f_002.006.e.001" ulx="4109" uly="516" lrx="4198" lry="1815" />
+      <zone xml:id="f_002.006.e.002" ulx="3980" uly="512" lrx="4070" lry="1811" />
+      <zone xml:id="f_002.006.e.003" ulx="3843" uly="507" lrx="3935" lry="1815" />
+      <zone xml:id="f_002.006.e.004" ulx="3714" uly="523" lrx="3803" lry="1819" />
+      <zone xml:id="f_002.006.e.005" ulx="3584" uly="514" lrx="3674" lry="1819" />
+      <zone xml:id="f_002.006.e.006" ulx="3450" uly="502" lrx="3543" lry="1818" />
+      <zone xml:id="f_002.006.e.007" ulx="3306" uly="516" lrx="3406" lry="1787" />
+      <zone xml:id="f_002.006.e.008" ulx="3167" uly="517" lrx="3272" lry="1825" />
+      <zone xml:id="f_002.006.e.009" ulx="3043" uly="533" lrx="3140" lry="1825" />
+      <zone xml:id="f_002.006.e.010" ulx="2906" uly="524" lrx="3005" lry="1803" />
+      <zone xml:id="f_002.006.e.011" ulx="2777" uly="526" lrx="2872" lry="1825" />
+      <zone xml:id="f_002.006.e.012" ulx="2652" uly="530" lrx="2739" lry="1618" />
+      <zone xml:id="f_002.006.e.013" ulx="2520" uly="617" lrx="2607" lry="1821" />
+      <zone xml:id="f_002.006.e.014" ulx="2387" uly="537" lrx="2479" lry="1805" />
+      <zone xml:id="f_002.006.e.015" ulx="2252" uly="534" lrx="2350" lry="1822" />
+      <zone xml:id="f_002.006.e.016" ulx="2125" uly="543" lrx="2216" lry="1825" />
+      <zone xml:id="f_002.006.e.017" ulx="1994" uly="542" lrx="2085" lry="1822" />
+      <zone xml:id="f_002.006.e.018" ulx="1863" uly="542" lrx="1957" lry="1824" />
+      <zone xml:id="f_002.006.e.019" ulx="1737" uly="541" lrx="1824" lry="1823" />
+      <zone xml:id="f_002.006.e.020" ulx="1604" uly="548" lrx="1696" lry="1825" />
+      <zone xml:id="f_002.006.e.021" ulx="1474" uly="544" lrx="1564" lry="1824" />
+      <zone xml:id="f_002.006.e.022" ulx="1348" uly="549" lrx="1437" lry="1825" />
+      <zone xml:id="f_002.006.e.023" ulx="1217" uly="552" lrx="1305" lry="1807" />
+      <zone xml:id="f_002.006.e.024" ulx="1087" uly="552" lrx="1176" lry="1825" />
+      <zone xml:id="f_002.006.e.025" ulx="961" uly="558" lrx="1039" lry="945" />
+      <zone xml:id="f_002.006.e.026" ulx="827" uly="821" lrx="891" lry="1407" />
+      <zone xml:id="f_002.006.e.027" ulx="740" uly="783" lrx="807" lry="1085" />
+      <zone xml:id="f_002.006.e.028" ulx="609" uly="696" lrx="677" lry="1825" />
+      <zone xml:id="f_002.006.e.029" ulx="500" uly="700" lrx="568" lry="1825" />
+      <zone xml:id="f_002.006.e.030" ulx="436" uly="700" lrx="495" lry="857" />
+    </surface>
+    <surface xml:id="f_002.006.f" facs="jpg/001Midorigo14.jpg" ulx="0" uly="0" lrx="4516" lry="6256">
+      <zone xml:id="f_002.006.f.001" ulx="4141" uly="2017" lrx="4210" lry="3192" />
+      <zone xml:id="f_002.006.f.002" ulx="4031" uly="2017" lrx="4098" lry="2698" />
+      <zone xml:id="f_002.006.f.003" ulx="3940" uly="2277" lrx="4004" lry="2405" />
+      <zone xml:id="f_002.006.f.004" ulx="3806" uly="2023" lrx="3876" lry="3185" />
+      <zone xml:id="f_002.006.f.005" ulx="3695" uly="2020" lrx="3771" lry="3195" />
+      <zone xml:id="f_002.006.f.006" ulx="3589" uly="2026" lrx="3658" lry="3196" />
+      <zone xml:id="f_002.006.f.007" ulx="3480" uly="2025" lrx="3547" lry="3200" />
+      <zone xml:id="f_002.006.f.008" ulx="3365" uly="2024" lrx="3435" lry="2903" />
+      <zone xml:id="f_002.006.f.009" ulx="3278" uly="2286" lrx="3342" lry="2412" />
+      <zone xml:id="f_002.006.f.010" ulx="3135" uly="2027" lrx="3210" lry="3198" />
+      <zone xml:id="f_002.006.f.011" ulx="3031" uly="2029" lrx="3102" lry="3201" />
+      <zone xml:id="f_002.006.f.012" ulx="2917" uly="2031" lrx="2986" lry="2839" />
+      <zone xml:id="f_002.006.f.013" ulx="2807" uly="2032" lrx="2881" lry="3106" />
+      <zone xml:id="f_002.006.f.014" ulx="2722" uly="2295" lrx="2784" lry="2426" />
+      <zone xml:id="f_002.006.f.015" ulx="2585" uly="2039" lrx="2662" lry="3207" />
+      <zone xml:id="f_002.006.f.016" ulx="2476" uly="2042" lrx="2551" lry="3206" />
+      <zone xml:id="f_002.006.f.017" ulx="2367" uly="2039" lrx="2439" lry="3045" />
+      <zone xml:id="f_002.006.f.018" ulx="2258" uly="2039" lrx="2332" lry="3205" />
+      <zone xml:id="f_002.006.f.019" ulx="2148" uly="2038" lrx="2224" lry="3204" />
+      <zone xml:id="f_002.006.f.020" ulx="2040" uly="2045" lrx="2107" lry="2462" />
+      <zone xml:id="f_002.006.f.021" ulx="1955" uly="2300" lrx="2015" lry="2430" />
+      <zone xml:id="f_002.006.f.022" ulx="1820" uly="2041" lrx="1892" lry="3208" />
+      <zone xml:id="f_002.006.f.023" ulx="1710" uly="2045" lrx="1788" lry="3206" />
+      <zone xml:id="f_002.006.f.024" ulx="1607" uly="2060" lrx="1677" lry="3207" />
+      <zone xml:id="f_002.006.f.025" ulx="1501" uly="2061" lrx="1561" lry="2272" />
+      <zone xml:id="f_002.006.f.026" ulx="1392" uly="2054" lrx="1463" lry="3189" />
+      <zone xml:id="f_002.006.f.027" ulx="1283" uly="2053" lrx="1356" lry="3192" />
+      <zone xml:id="f_002.006.f.028" ulx="1176" uly="2058" lrx="1245" lry="2932" />
+      <zone xml:id="f_002.006.f.029" ulx="1092" uly="2315" lrx="1152" lry="2441" />
+      <zone xml:id="f_002.006.f.030" ulx="970" uly="2055" lrx="1038" lry="3208" />
+      <zone xml:id="f_002.006.f.031" ulx="861" uly="2061" lrx="928" lry="3207" />
+      <zone xml:id="f_002.006.f.032" ulx="753" uly="2069" lrx="820" lry="3209" />
+      <zone xml:id="f_002.006.f.033" ulx="644" uly="2063" lrx="716" lry="3207" />
+      <zone xml:id="f_002.006.f.034" ulx="560" uly="2063" lrx="617" lry="2286" />
+      <zone xml:id="f_002.006.f.035" ulx="461" uly="2060" lrx="513" lry="3210" />
+    </surface>
+    <surface xml:id="f_002.006.g" facs="jpg/001Midorigo14.jpg" ulx="0" uly="0" lrx="4516" lry="6256">
+      <zone xml:id="f_002.006.g.001" ulx="4183" uly="3389" lrx="4242" lry="3610" />
+      <zone xml:id="f_002.006.g.002" ulx="4090" uly="3647" lrx="4154" lry="3774" />
+      <zone xml:id="f_002.006.g.003" ulx="3957" uly="3388" lrx="4020" lry="4562" />
+      <zone xml:id="f_002.006.g.004" ulx="3858" uly="3385" lrx="3906" lry="3479" />
+      <zone xml:id="f_002.006.g.005" ulx="3737" uly="3389" lrx="3801" lry="4561" />
+      <zone xml:id="f_002.006.g.006" ulx="3623" uly="3394" lrx="3688" lry="4535" />
+      <zone xml:id="f_002.006.g.007" ulx="3513" uly="3393" lrx="3577" lry="4539" />
+      <zone xml:id="f_002.006.g.008" ulx="3406" uly="3394" lrx="3467" lry="4559" />
+      <zone xml:id="f_002.006.g.009" ulx="3296" uly="3395" lrx="3359" lry="4403" />
+      <zone xml:id="f_002.006.g.010" ulx="3205" uly="3655" lrx="3266" lry="3783" />
+      <zone xml:id="f_002.006.g.011" ulx="3071" uly="3396" lrx="3135" lry="4572" />
+      <zone xml:id="f_002.006.g.012" ulx="2962" uly="3403" lrx="3027" lry="4571" />
+      <zone xml:id="f_002.006.g.013" ulx="2852" uly="3399" lrx="2917" lry="4564" />
+      <zone xml:id="f_002.006.g.014" ulx="2742" uly="3403" lrx="2803" lry="3885" />
+      <zone xml:id="f_002.006.g.015" ulx="2632" uly="3404" lrx="2695" lry="4569" />
+      <zone xml:id="f_002.006.g.016" ulx="2522" uly="3404" lrx="2584" lry="3953" />
+      <zone xml:id="f_002.006.g.017" ulx="2433" uly="3667" lrx="2495" lry="3795" />
+      <zone xml:id="f_002.006.g.018" ulx="2300" uly="3408" lrx="2366" lry="4344" />
+      <zone xml:id="f_002.006.g.019" ulx="2191" uly="3406" lrx="2259" lry="4579" />
+      <zone xml:id="f_002.006.g.020" ulx="2083" uly="3414" lrx="2147" lry="4579" />
+      <zone xml:id="f_002.006.g.021" ulx="1974" uly="3412" lrx="2036" lry="4026" />
+      <zone xml:id="f_002.006.g.022" ulx="1861" uly="3410" lrx="1926" lry="4571" />
+      <zone xml:id="f_002.006.g.023" ulx="1755" uly="3411" lrx="1822" lry="4579" />
+      <zone xml:id="f_002.006.g.024" ulx="1662" uly="3416" lrx="1718" lry="3505" />
+      <zone xml:id="f_002.006.g.025" ulx="1569" uly="3674" lrx="1632" lry="3803" />
+      <zone xml:id="f_002.006.g.026" ulx="1438" uly="3415" lrx="1501" lry="4587" />
+      <zone xml:id="f_002.006.g.027" ulx="1331" uly="3424" lrx="1399" lry="4581" />
+      <zone xml:id="f_002.006.g.028" ulx="1224" uly="3423" lrx="1291" lry="4550" />
+      <zone xml:id="f_002.006.g.029" ulx="1113" uly="3418" lrx="1179" lry="4582" />
+      <zone xml:id="f_002.006.g.030" ulx="1005" uly="3426" lrx="1066" lry="3706" />
+      <zone xml:id="f_002.006.g.031" ulx="917" uly="3681" lrx="981" lry="3879" />
+      <zone xml:id="f_002.006.g.032" ulx="783" uly="3424" lrx="848" lry="4592" />
+      <zone xml:id="f_002.006.g.033" ulx="676" uly="3430" lrx="744" lry="4585" />
+      <zone xml:id="f_002.006.g.034" ulx="567" uly="3427" lrx="631" lry="4107" />
+      <zone xml:id="f_002.006.g.035" ulx="458" uly="3431" lrx="523" lry="4596" />
+    </surface>
+    <surface xml:id="f_002.006.h" facs="jpg/001Midorigo14.jpg" ulx="0" uly="0" lrx="4516" lry="6256">
+      <zone xml:id="f_002.006.h.001" ulx="4152" uly="4759" lrx="4220" lry="5921" />
+      <zone xml:id="f_002.006.h.002" ulx="4043" uly="4757" lrx="4104" lry="5302" />
+      <zone xml:id="f_002.006.h.003" ulx="3953" uly="5013" lrx="4018" lry="5208" />
+      <zone xml:id="f_002.006.h.004" ulx="3818" uly="4751" lrx="3884" lry="5924" />
+      <zone xml:id="f_002.006.h.005" ulx="3710" uly="4762" lrx="3776" lry="5926" />
+      <zone xml:id="f_002.006.h.006" ulx="3602" uly="4761" lrx="3665" lry="5370" />
+      <zone xml:id="f_002.006.h.007" ulx="3492" uly="4759" lrx="3558" lry="5920" />
+      <zone xml:id="f_002.006.h.008" ulx="3378" uly="4758" lrx="3446" lry="5699" />
+      <zone xml:id="f_002.006.h.009" ulx="3237" uly="4892" lrx="3306" lry="5866" />
+      <zone xml:id="f_002.006.h.010" ulx="3079" uly="4645" lrx="3160" lry="5872" />
+      <zone xml:id="f_002.006.h.011" ulx="2953" uly="4631" lrx="3029" lry="5924" />
+      <zone xml:id="f_002.006.h.012" ulx="2814" uly="4630" lrx="2895" lry="5929" />
+      <zone xml:id="f_002.006.h.013" ulx="2687" uly="4630" lrx="2768" lry="5934" />
+      <zone xml:id="f_002.006.h.014" ulx="2551" uly="4630" lrx="2636" lry="5934" />
+      <zone xml:id="f_002.006.h.015" ulx="2421" uly="4630" lrx="2503" lry="5935" />
+      <zone xml:id="f_002.006.h.016" ulx="2287" uly="4630" lrx="2370" lry="5939" />
+      <zone xml:id="f_002.006.h.017" ulx="2163" uly="4630" lrx="2238" lry="5931" />
+      <zone xml:id="f_002.006.h.018" ulx="2030" uly="4637" lrx="2107" lry="5930" />
+      <zone xml:id="f_002.006.h.019" ulx="1900" uly="4630" lrx="1978" lry="5938" />
+      <zone xml:id="f_002.006.h.020" ulx="1770" uly="4630" lrx="1845" lry="5929" />
+      <zone xml:id="f_002.006.h.021" ulx="1639" uly="4630" lrx="1719" lry="5928" />
+      <zone xml:id="f_002.006.h.022" ulx="1506" uly="4630" lrx="1584" lry="5939" />
+      <zone xml:id="f_002.006.h.023" ulx="1380" uly="4630" lrx="1455" lry="5291" />
+      <zone xml:id="f_002.006.h.024" ulx="1242" uly="4632" lrx="1327" lry="5904" />
+      <zone xml:id="f_002.006.h.025" ulx="1116" uly="4634" lrx="1199" lry="5949" />
+      <zone xml:id="f_002.006.h.026" ulx="991" uly="4630" lrx="1066" lry="5946" />
+      <zone xml:id="f_002.006.h.027" ulx="858" uly="4630" lrx="938" lry="5944" />
+      <zone xml:id="f_002.006.h.028" ulx="731" uly="4738" lrx="812" lry="5946" />
+      <zone xml:id="f_002.006.h.029" ulx="597" uly="4630" lrx="677" lry="5951" />
+      <zone xml:id="f_002.006.h.030" ulx="466" uly="4644" lrx="546" lry="5957" />
+    </surface>
+    <surface xml:id="f_002.007.a" facs="jpg/001Midorigo15.jpg" ulx="0" uly="0" lrx="4515" lry="6252">
+      <zone xml:id="f_002.007.a.001" ulx="3931" uly="448" lrx="4013" lry="1791" />
+      <zone xml:id="f_002.007.a.002" ulx="3801" uly="431" lrx="3886" lry="1785" />
+      <zone xml:id="f_002.007.a.003" ulx="3673" uly="431" lrx="3757" lry="1791" />
+      <zone xml:id="f_002.007.a.004" ulx="3540" uly="431" lrx="3626" lry="1793" />
+      <zone xml:id="f_002.007.a.005" ulx="3416" uly="479" lrx="3495" lry="1764" />
+      <zone xml:id="f_002.007.a.006" ulx="3282" uly="431" lrx="3368" lry="1792" />
+      <zone xml:id="f_002.007.a.007" ulx="3152" uly="431" lrx="3236" lry="1793" />
+      <zone xml:id="f_002.007.a.008" ulx="3025" uly="431" lrx="3105" lry="1785" />
+      <zone xml:id="f_002.007.a.009" ulx="2890" uly="493" lrx="2976" lry="1792" />
+      <zone xml:id="f_002.007.a.010" ulx="2762" uly="501" lrx="2844" lry="1791" />
+      <zone xml:id="f_002.007.a.011" ulx="2632" uly="431" lrx="2717" lry="1792" />
+      <zone xml:id="f_002.007.a.012" ulx="2502" uly="484" lrx="2583" lry="1780" />
+      <zone xml:id="f_002.007.a.013" ulx="2380" uly="440" lrx="2456" lry="1213" />
+      <zone xml:id="f_002.007.a.014" ulx="2243" uly="502" lrx="2328" lry="1755" />
+      <zone xml:id="f_002.007.a.015" ulx="2111" uly="431" lrx="2202" lry="1794" />
+      <zone xml:id="f_002.007.a.016" ulx="1985" uly="462" lrx="2069" lry="1791" />
+      <zone xml:id="f_002.007.a.017" ulx="1849" uly="431" lrx="1934" lry="1790" />
+      <zone xml:id="f_002.007.a.018" ulx="1725" uly="477" lrx="1809" lry="1785" />
+      <zone xml:id="f_002.007.a.019" ulx="1592" uly="457" lrx="1680" lry="1782" />
+      <zone xml:id="f_002.007.a.020" ulx="1462" uly="451" lrx="1547" lry="1787" />
+      <zone xml:id="f_002.007.a.021" ulx="1334" uly="455" lrx="1419" lry="1784" />
+      <zone xml:id="f_002.007.a.022" ulx="1206" uly="431" lrx="1290" lry="1786" />
+      <zone xml:id="f_002.007.a.023" ulx="1075" uly="452" lrx="1160" lry="1783" />
+      <zone xml:id="f_002.007.a.024" ulx="949" uly="431" lrx="1034" lry="1781" />
+      <zone xml:id="f_002.007.a.025" ulx="832" uly="477" lrx="906" lry="769" />
+      <zone xml:id="f_002.007.a.026" ulx="690" uly="509" lrx="777" lry="1774" />
+      <zone xml:id="f_002.007.a.027" ulx="557" uly="431" lrx="645" lry="1771" />
+      <zone xml:id="f_002.007.a.028" ulx="436" uly="431" lrx="515" lry="1770" />
+      <zone xml:id="f_002.007.a.029" ulx="303" uly="473" lrx="392" lry="1773" />
+    </surface>
+    <surface xml:id="f_002.007.b" facs="jpg/001Midorigo15.jpg" ulx="0" uly="0" lrx="4515" lry="6252">
+      <zone xml:id="f_002.007.b.001" ulx="3927" uly="1851" lrx="4007" lry="3162" />
+      <zone xml:id="f_002.007.b.002" ulx="3796" uly="1830" lrx="3880" lry="3117" />
+      <zone xml:id="f_002.007.b.003" ulx="3668" uly="1830" lrx="3751" lry="3156" />
+      <zone xml:id="f_002.007.b.004" ulx="3538" uly="1830" lrx="3620" lry="3158" />
+      <zone xml:id="f_002.007.b.005" ulx="3407" uly="1851" lrx="3493" lry="3149" />
+      <zone xml:id="f_002.007.b.006" ulx="3290" uly="1859" lrx="3361" lry="2153" />
+      <zone xml:id="f_002.007.b.007" ulx="3147" uly="1846" lrx="3231" lry="3155" />
+      <zone xml:id="f_002.007.b.008" ulx="3016" uly="1830" lrx="3101" lry="3158" />
+      <zone xml:id="f_002.007.b.009" ulx="2886" uly="1830" lrx="2967" lry="3158" />
+      <zone xml:id="f_002.007.b.010" ulx="2759" uly="1830" lrx="2841" lry="3153" />
+      <zone xml:id="f_002.007.b.011" ulx="2625" uly="1851" lrx="2713" lry="3163" />
+      <zone xml:id="f_002.007.b.012" ulx="2492" uly="1833" lrx="2581" lry="3162" />
+      <zone xml:id="f_002.007.b.013" ulx="2364" uly="1830" lrx="2452" lry="3158" />
+      <zone xml:id="f_002.007.b.014" ulx="2237" uly="1830" lrx="2321" lry="3152" />
+      <zone xml:id="f_002.007.b.015" ulx="2098" uly="1839" lrx="2190" lry="3155" />
+      <zone xml:id="f_002.007.b.016" ulx="1977" uly="1830" lrx="2058" lry="3163" />
+      <zone xml:id="f_002.007.b.017" ulx="1842" uly="1830" lrx="1930" lry="3155" />
+      <zone xml:id="f_002.007.b.018" ulx="1713" uly="1836" lrx="1798" lry="3161" />
+      <zone xml:id="f_002.007.b.019" ulx="1584" uly="1840" lrx="1669" lry="3152" />
+      <zone xml:id="f_002.007.b.020" ulx="1452" uly="1830" lrx="1540" lry="3154" />
+      <zone xml:id="f_002.007.b.021" ulx="1327" uly="1830" lrx="1412" lry="3157" />
+      <zone xml:id="f_002.007.b.022" ulx="1192" uly="1841" lrx="1280" lry="3154" />
+      <zone xml:id="f_002.007.b.023" ulx="1064" uly="1844" lrx="1150" lry="3146" />
+      <zone xml:id="f_002.007.b.024" ulx="936" uly="1830" lrx="1021" lry="3157" />
+      <zone xml:id="f_002.007.b.025" ulx="806" uly="1830" lrx="893" lry="3154" />
+      <zone xml:id="f_002.007.b.026" ulx="673" uly="1830" lrx="763" lry="3155" />
+      <zone xml:id="f_002.007.b.027" ulx="544" uly="1830" lrx="628" lry="3150" />
+      <zone xml:id="f_002.007.b.028" ulx="415" uly="1830" lrx="502" lry="3144" />
+      <zone xml:id="f_002.007.b.029" ulx="280" uly="1835" lrx="372" lry="3167" />
+    </surface>
+    <surface xml:id="f_002.007.c" facs="jpg/001Midorigo15.jpg" ulx="0" uly="0" lrx="4515" lry="6252">
+      <zone xml:id="f_002.007.c.001" ulx="3923" uly="3185" lrx="4005" lry="4524" />
+      <zone xml:id="f_002.007.c.002" ulx="3792" uly="3185" lrx="3873" lry="4127" />
+      <zone xml:id="f_002.007.c.003" ulx="3660" uly="3272" lrx="3746" lry="4522" />
+      <zone xml:id="f_002.007.c.004" ulx="3536" uly="3185" lrx="3615" lry="4519" />
+      <zone xml:id="f_002.007.c.005" ulx="3401" uly="3185" lrx="3483" lry="4519" />
+      <zone xml:id="f_002.007.c.006" ulx="3269" uly="3185" lrx="3351" lry="4520" />
+      <zone xml:id="f_002.007.c.007" ulx="3141" uly="3228" lrx="3223" lry="4492" />
+      <zone xml:id="f_002.007.c.008" ulx="3011" uly="3185" lrx="3096" lry="4523" />
+      <zone xml:id="f_002.007.c.009" ulx="2878" uly="3185" lrx="2961" lry="4524" />
+      <zone xml:id="f_002.007.c.010" ulx="2757" uly="3227" lrx="2831" lry="3866" />
+      <zone xml:id="f_002.007.c.011" ulx="2621" uly="3308" lrx="2707" lry="4525" />
+      <zone xml:id="f_002.007.c.012" ulx="2491" uly="3185" lrx="2576" lry="4521" />
+      <zone xml:id="f_002.007.c.013" ulx="2365" uly="3194" lrx="2443" lry="3961" />
+      <zone xml:id="f_002.007.c.014" ulx="2229" uly="3484" lrx="2302" lry="4017" />
+      <zone xml:id="f_002.007.c.015" ulx="2095" uly="3308" lrx="2182" lry="4524" />
+      <zone xml:id="f_002.007.c.016" ulx="1967" uly="3185" lrx="2051" lry="4522" />
+      <zone xml:id="f_002.007.c.017" ulx="1839" uly="3225" lrx="1919" lry="4518" />
+      <zone xml:id="f_002.007.c.018" ulx="1706" uly="3210" lrx="1790" lry="4518" />
+      <zone xml:id="f_002.007.c.019" ulx="1578" uly="3185" lrx="1661" lry="4043" />
+      <zone xml:id="f_002.007.c.020" ulx="1442" uly="3305" lrx="1529" lry="4519" />
+      <zone xml:id="f_002.007.c.021" ulx="1318" uly="3213" lrx="1398" lry="4522" />
+      <zone xml:id="f_002.007.c.022" ulx="1183" uly="3185" lrx="1271" lry="4523" />
+      <zone xml:id="f_002.007.c.023" ulx="1058" uly="3185" lrx="1145" lry="4514" />
+      <zone xml:id="f_002.007.c.024" ulx="920" uly="3200" lrx="1008" lry="4513" />
+      <zone xml:id="f_002.007.c.025" ulx="796" uly="3185" lrx="881" lry="4521" />
+      <zone xml:id="f_002.007.c.026" ulx="667" uly="3185" lrx="755" lry="4512" />
+      <zone xml:id="f_002.007.c.027" ulx="534" uly="3185" lrx="617" lry="4518" />
+      <zone xml:id="f_002.007.c.028" ulx="401" uly="3198" lrx="489" lry="4517" />
+      <zone xml:id="f_002.007.c.029" ulx="301" uly="3214" lrx="354" lry="4130" />
+    </surface>
+    <surface xml:id="f_002.007.d" facs="jpg/001Midorigo15.jpg" ulx="0" uly="0" lrx="4515" lry="6252">
+      <zone xml:id="f_002.007.d.001" ulx="3925" uly="4598" lrx="4008" lry="5869" />
+      <zone xml:id="f_002.007.d.002" ulx="3791" uly="4598" lrx="3878" lry="5867" />
+      <zone xml:id="f_002.007.d.003" ulx="3666" uly="4598" lrx="3749" lry="5863" />
+      <zone xml:id="f_002.007.d.004" ulx="3536" uly="4598" lrx="3619" lry="5865" />
+      <zone xml:id="f_002.007.d.005" ulx="3403" uly="4598" lrx="3488" lry="5866" />
+      <zone xml:id="f_002.007.d.006" ulx="3276" uly="4598" lrx="3358" lry="5870" />
+      <zone xml:id="f_002.007.d.007" ulx="3146" uly="4598" lrx="3231" lry="5866" />
+      <zone xml:id="f_002.007.d.008" ulx="3012" uly="4598" lrx="3093" lry="5872" />
+      <zone xml:id="f_002.007.d.009" ulx="2881" uly="4598" lrx="2965" lry="5865" />
+      <zone xml:id="f_002.007.d.010" ulx="2755" uly="4598" lrx="2837" lry="5868" />
+      <zone xml:id="f_002.007.d.011" ulx="2623" uly="4598" lrx="2706" lry="5832" />
+      <zone xml:id="f_002.007.d.012" ulx="2492" uly="4598" lrx="2576" lry="5874" />
+      <zone xml:id="f_002.007.d.013" ulx="2359" uly="4598" lrx="2442" lry="5872" />
+      <zone xml:id="f_002.007.d.014" ulx="2231" uly="4598" lrx="2316" lry="5840" />
+      <zone xml:id="f_002.007.d.015" ulx="2100" uly="4598" lrx="2183" lry="5835" />
+      <zone xml:id="f_002.007.d.016" ulx="1967" uly="4598" lrx="2049" lry="5872" />
+      <zone xml:id="f_002.007.d.017" ulx="1840" uly="4598" lrx="1918" lry="5877" />
+      <zone xml:id="f_002.007.d.018" ulx="1709" uly="4598" lrx="1793" lry="5878" />
+      <zone xml:id="f_002.007.d.019" ulx="1604" uly="4598" lrx="1677" lry="4793" />
+      <zone xml:id="f_002.007.d.020" ulx="1445" uly="4626" lrx="1529" lry="5862" />
+      <zone xml:id="f_002.007.d.021" ulx="1317" uly="4598" lrx="1406" lry="5861" />
+      <zone xml:id="f_002.007.d.022" ulx="1186" uly="4598" lrx="1267" lry="5873" />
+      <zone xml:id="f_002.007.d.023" ulx="1053" uly="4598" lrx="1138" lry="5869" />
+      <zone xml:id="f_002.007.d.024" ulx="927" uly="4598" lrx="1007" lry="5868" />
+      <zone xml:id="f_002.007.d.025" ulx="797" uly="4598" lrx="879" lry="5840" />
+      <zone xml:id="f_002.007.d.026" ulx="668" uly="4598" lrx="751" lry="5833" />
+      <zone xml:id="f_002.007.d.027" ulx="532" uly="4598" lrx="616" lry="5870" />
+      <zone xml:id="f_002.007.d.028" ulx="402" uly="4598" lrx="482" lry="5315" />
+      <zone xml:id="f_002.007.d.029" ulx="274" uly="4622" lrx="354" lry="5873" />
+    </surface>
+    <surface xml:id="f_002.008.e" facs="jpg/001Midorigo16.jpg" ulx="0" uly="0" lrx="4517" lry="6259">
+      <zone xml:id="f_002.008.e.001" ulx="4137" uly="519" lrx="4223" lry="1600" />
+      <zone xml:id="f_002.008.e.002" ulx="3875" uly="596" lrx="3962" lry="1815" />
+      <zone xml:id="f_002.008.e.003" ulx="3746" uly="512" lrx="3829" lry="1822" />
+      <zone xml:id="f_002.008.e.004" ulx="3608" uly="521" lrx="3695" lry="1817" />
+      <zone xml:id="f_002.008.e.005" ulx="3483" uly="518" lrx="3564" lry="1813" />
+      <zone xml:id="f_002.008.e.006" ulx="3346" uly="507" lrx="3434" lry="1806" />
+      <zone xml:id="f_002.008.e.007" ulx="3217" uly="514" lrx="3303" lry="1823" />
+      <zone xml:id="f_002.008.e.008" ulx="3080" uly="516" lrx="3170" lry="1823" />
+      <zone xml:id="f_002.008.e.009" ulx="2953" uly="522" lrx="3036" lry="1818" />
+      <zone xml:id="f_002.008.e.010" ulx="2823" uly="528" lrx="2907" lry="1821" />
+      <zone xml:id="f_002.008.e.011" ulx="2687" uly="515" lrx="2773" lry="1795" />
+      <zone xml:id="f_002.008.e.012" ulx="2559" uly="603" lrx="2641" lry="1821" />
+      <zone xml:id="f_002.008.e.013" ulx="2424" uly="524" lrx="2509" lry="1822" />
+      <zone xml:id="f_002.008.e.014" ulx="2294" uly="524" lrx="2378" lry="1824" />
+      <zone xml:id="f_002.008.e.015" ulx="2163" uly="523" lrx="2249" lry="1819" />
+      <zone xml:id="f_002.008.e.016" ulx="2031" uly="530" lrx="2121" lry="1821" />
+      <zone xml:id="f_002.008.e.017" ulx="1904" uly="530" lrx="1989" lry="1823" />
+      <zone xml:id="f_002.008.e.018" ulx="1775" uly="521" lrx="1855" lry="1346" />
+      <zone xml:id="f_002.008.e.019" ulx="1645" uly="610" lrx="1730" lry="1822" />
+      <zone xml:id="f_002.008.e.020" ulx="1513" uly="524" lrx="1600" lry="1821" />
+      <zone xml:id="f_002.008.e.021" ulx="1383" uly="535" lrx="1471" lry="1825" />
+      <zone xml:id="f_002.008.e.022" ulx="1251" uly="529" lrx="1344" lry="1820" />
+      <zone xml:id="f_002.008.e.023" ulx="1124" uly="528" lrx="1209" lry="1620" />
+      <zone xml:id="f_002.008.e.024" ulx="991" uly="608" lrx="1080" lry="1823" />
+      <zone xml:id="f_002.008.e.025" ulx="863" uly="533" lrx="947" lry="1821" />
+      <zone xml:id="f_002.008.e.026" ulx="728" uly="537" lrx="821" lry="1824" />
+      <zone xml:id="f_002.008.e.027" ulx="601" uly="543" lrx="691" lry="1822" />
+      <zone xml:id="f_002.008.e.028" ulx="474" uly="548" lrx="555" lry="1823" />
+    </surface>
+    <surface xml:id="f_002.008.f" facs="jpg/001Midorigo16.jpg" ulx="0" uly="0" lrx="4517" lry="6259">
+      <zone xml:id="f_002.008.f.001" ulx="4151" uly="1832" lrx="4231" lry="3180" />
+      <zone xml:id="f_002.008.f.002" ulx="4013" uly="1879" lrx="4099" lry="3179" />
+      <zone xml:id="f_002.008.f.003" ulx="3883" uly="1880" lrx="3965" lry="3179" />
+      <zone xml:id="f_002.008.f.004" ulx="3754" uly="1901" lrx="3837" lry="3185" />
+      <zone xml:id="f_002.008.f.005" ulx="3614" uly="1894" lrx="3703" lry="3183" />
+      <zone xml:id="f_002.008.f.006" ulx="3484" uly="1900" lrx="3569" lry="3181" />
+      <zone xml:id="f_002.008.f.007" ulx="3348" uly="1888" lrx="3436" lry="2453" />
+      <zone xml:id="f_002.008.f.008" ulx="3194" uly="1980" lrx="3307" lry="2726" />
+      <zone xml:id="f_002.008.f.009" ulx="3186" uly="2709" lrx="3317" lry="2997" />
+      <zone xml:id="f_002.008.f.010" ulx="3194" uly="2982" lrx="3314" lry="3002" />
+      <zone xml:id="f_002.008.f.011" ulx="3185" uly="2714" lrx="3248" lry="2975" />
+      <zone xml:id="f_002.008.f.012" ulx="2982" uly="2127" lrx="3087" lry="2687" />
+      <zone xml:id="f_002.008.f.013" ulx="2902" uly="2682" lrx="2961" lry="3004" />
+      <zone xml:id="f_002.008.f.014" ulx="2776" uly="2026" lrx="2842" lry="3072" />
+      <zone xml:id="f_002.008.f.015" ulx="2656" uly="2028" lrx="2720" lry="3068" />
+      <zone xml:id="f_002.008.f.016" ulx="2534" uly="2028" lrx="2601" lry="3070" />
+      <zone xml:id="f_002.008.f.017" ulx="2411" uly="2025" lrx="2477" lry="3073" />
+      <zone xml:id="f_002.008.f.018" ulx="2290" uly="2027" lrx="2355" lry="3068" />
+      <zone xml:id="f_002.008.f.019" ulx="2156" uly="2029" lrx="2222" lry="3070" />
+      <zone xml:id="f_002.008.f.020" ulx="2038" uly="2032" lrx="2103" lry="3073" />
+      <zone xml:id="f_002.008.f.021" ulx="1920" uly="2028" lrx="1987" lry="3072" />
+      <zone xml:id="f_002.008.f.022" ulx="1800" uly="2031" lrx="1863" lry="3073" />
+      <zone xml:id="f_002.008.f.023" ulx="1680" uly="2026" lrx="1745" lry="3075" />
+      <zone xml:id="f_002.008.f.024" ulx="1499" uly="2071" lrx="1600" lry="2860" />
+      <zone xml:id="f_002.008.f.025" ulx="1417" uly="2426" lrx="1481" lry="3147" />
+      <zone xml:id="f_002.008.f.026" ulx="1231" uly="1974" lrx="1294" lry="3178" />
+      <zone xml:id="f_002.008.f.027" ulx="1123" uly="1919" lrx="1190" lry="3180" />
+      <zone xml:id="f_002.008.f.028" ulx="1013" uly="1906" lrx="1076" lry="3181" />
+      <zone xml:id="f_002.008.f.029" ulx="905" uly="1914" lrx="968" lry="3181" />
+      <zone xml:id="f_002.008.f.030" ulx="797" uly="1909" lrx="858" lry="3180" />
+      <zone xml:id="f_002.008.f.031" ulx="687" uly="1917" lrx="753" lry="3182" />
+      <zone xml:id="f_002.008.f.032" ulx="580" uly="1920" lrx="647" lry="3182" />
+      <zone xml:id="f_002.008.f.033" ulx="472" uly="1924" lrx="537" lry="3183" />
+    </surface>
+    <surface xml:id="f_002.008.g" facs="jpg/001Midorigo16.jpg" ulx="0" uly="0" lrx="4517" lry="6259">
+      <zone xml:id="f_002.008.g.001" ulx="4181" uly="3259" lrx="4252" lry="4201" />
+      <zone xml:id="f_002.008.g.002" ulx="4070" uly="3319" lrx="4137" lry="4562" />
+      <zone xml:id="f_002.008.g.003" ulx="3958" uly="3267" lrx="4028" lry="4563" />
+      <zone xml:id="f_002.008.g.004" ulx="3846" uly="3266" lrx="3916" lry="4558" />
+      <zone xml:id="f_002.008.g.005" ulx="3738" uly="3262" lrx="3805" lry="4562" />
+      <zone xml:id="f_002.008.g.006" ulx="3623" uly="3255" lrx="3693" lry="4563" />
+      <zone xml:id="f_002.008.g.007" ulx="3513" uly="3269" lrx="3580" lry="4432" />
+      <zone xml:id="f_002.008.g.008" ulx="3303" uly="3461" lrx="3424" lry="4243" />
+      <zone xml:id="f_002.008.g.009" ulx="3219" uly="4053" lrx="3277" lry="4514" />
+      <zone xml:id="f_002.008.g.010" ulx="3072" uly="3531" lrx="3136" lry="4121" />
+      <zone xml:id="f_002.008.g.011" ulx="2954" uly="3332" lrx="3028" lry="4559" />
+      <zone xml:id="f_002.008.g.012" ulx="2848" uly="3339" lrx="2920" lry="4560" />
+      <zone xml:id="f_002.008.g.013" ulx="2735" uly="3339" lrx="2815" lry="4557" />
+      <zone xml:id="f_002.008.g.014" ulx="2628" uly="3336" lrx="2697" lry="4555" />
+      <zone xml:id="f_002.008.g.015" ulx="2513" uly="3335" lrx="2588" lry="4556" />
+      <zone xml:id="f_002.008.g.016" ulx="2407" uly="3336" lrx="2478" lry="4559" />
+      <zone xml:id="f_002.008.g.017" ulx="2294" uly="3337" lrx="2369" lry="4561" />
+      <zone xml:id="f_002.008.g.018" ulx="2186" uly="3335" lrx="2252" lry="4478" />
+      <zone xml:id="f_002.008.g.019" ulx="2047" uly="3354" lrx="2128" lry="4531" />
+      <zone xml:id="f_002.008.g.020" ulx="1914" uly="3277" lrx="1997" lry="4560" />
+      <zone xml:id="f_002.008.g.021" ulx="1789" uly="3274" lrx="1871" lry="4537" />
+      <zone xml:id="f_002.008.g.022" ulx="1653" uly="3269" lrx="1734" lry="4558" />
+      <zone xml:id="f_002.008.g.023" ulx="1527" uly="3281" lrx="1606" lry="4562" />
+      <zone xml:id="f_002.008.g.024" ulx="1391" uly="3269" lrx="1472" lry="4560" />
+      <zone xml:id="f_002.008.g.025" ulx="1263" uly="3275" lrx="1342" lry="4556" />
+      <zone xml:id="f_002.008.g.026" ulx="1128" uly="3278" lrx="1214" lry="4560" />
+      <zone xml:id="f_002.008.g.027" ulx="1003" uly="3279" lrx="1082" lry="4556" />
+      <zone xml:id="f_002.008.g.028" ulx="867" uly="3288" lrx="954" lry="4555" />
+      <zone xml:id="f_002.008.g.029" ulx="741" uly="3285" lrx="822" lry="4558" />
+      <zone xml:id="f_002.008.g.030" ulx="610" uly="3282" lrx="693" lry="4546" />
+      <zone xml:id="f_002.008.g.031" ulx="480" uly="3279" lrx="561" lry="4554" />
+    </surface>
+    <surface xml:id="f_002.008.h" facs="jpg/001Midorigo16.jpg" ulx="0" uly="0" lrx="4517" lry="6259">
+      <zone xml:id="f_002.008.h.001" ulx="4162" uly="4633" lrx="4243" lry="5924" />
+      <zone xml:id="f_002.008.h.002" ulx="4030" uly="4647" lrx="4111" lry="5926" />
+      <zone xml:id="f_002.008.h.003" ulx="3899" uly="4576" lrx="3981" lry="5925" />
+      <zone xml:id="f_002.008.h.004" ulx="3763" uly="4576" lrx="3847" lry="5921" />
+      <zone xml:id="f_002.008.h.005" ulx="3628" uly="4608" lrx="3714" lry="5932" />
+      <zone xml:id="f_002.008.h.006" ulx="3496" uly="4576" lrx="3584" lry="5929" />
+      <zone xml:id="f_002.008.h.007" ulx="3366" uly="4576" lrx="3449" lry="5931" />
+      <zone xml:id="f_002.008.h.008" ulx="3243" uly="4640" lrx="3318" lry="5021" />
+      <zone xml:id="f_002.008.h.009" ulx="3104" uly="4725" lrx="3185" lry="5923" />
+      <zone xml:id="f_002.008.h.010" ulx="2966" uly="4654" lrx="3051" lry="5926" />
+      <zone xml:id="f_002.008.h.011" ulx="2839" uly="4576" lrx="2920" lry="5928" />
+      <zone xml:id="f_002.008.h.012" ulx="2706" uly="4620" lrx="2787" lry="5903" />
+      <zone xml:id="f_002.008.h.013" ulx="2572" uly="4630" lrx="2653" lry="5922" />
+      <zone xml:id="f_002.008.h.014" ulx="2443" uly="4619" lrx="2524" lry="5916" />
+      <zone xml:id="f_002.008.h.015" ulx="2310" uly="4576" lrx="2390" lry="5935" />
+      <zone xml:id="f_002.008.h.016" ulx="2179" uly="4621" lrx="2258" lry="5927" />
+      <zone xml:id="f_002.008.h.017" ulx="2116" uly="4639" lrx="2169" lry="4850" />
+      <zone xml:id="f_002.008.h.018" ulx="1958" uly="4729" lrx="2038" lry="5933" />
+      <zone xml:id="f_002.008.h.019" ulx="1835" uly="4651" lrx="1909" lry="5922" />
+      <zone xml:id="f_002.008.h.020" ulx="1696" uly="4576" lrx="1776" lry="5925" />
+      <zone xml:id="f_002.008.h.021" ulx="1571" uly="4644" lrx="1643" lry="5541" />
+      <zone xml:id="f_002.008.h.022" ulx="1375" uly="4899" lrx="1456" lry="5327" />
+      <zone xml:id="f_002.008.h.023" ulx="1234" uly="4685" lrx="1309" lry="5937" />
+      <zone xml:id="f_002.008.h.024" ulx="1132" uly="4576" lrx="1199" lry="5928" />
+      <zone xml:id="f_002.008.h.025" ulx="1025" uly="4644" lrx="1085" lry="4994" />
+      <zone xml:id="f_002.008.h.026" ulx="907" uly="4796" lrx="979" lry="5931" />
+      <zone xml:id="f_002.008.h.027" ulx="804" uly="4799" lrx="868" lry="5284" />
+      <zone xml:id="f_002.008.h.028" ulx="693" uly="4734" lrx="763" lry="5937" />
+      <zone xml:id="f_002.008.h.029" ulx="588" uly="4649" lrx="651" lry="5708" />
+      <zone xml:id="f_002.008.h.030" ulx="478" uly="4735" lrx="544" lry="5769" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="body">
+      <pb facs="#f_002.001" />
+        <lb n="f_002.001.a.001" facs="#f_002.001.a.001" />如父母有子、始生便盲聾。
+        <lb n="f_002.001.a.002" facs="#f_002.001.a.002" />慈悲心慇重、不捨而養活。
+        <lb n="f_002.001.a.003" facs="#f_002.001.a.003" />子不見父母、父母常見子。
+        <lb n="f_002.001.a.004" facs="#f_002.001.a.004" />諸佛視衆生、猶如羅眠羅。
+        <lb n="f_002.001.a.005" facs="#f_002.001.a.005" />『往生要集』
+        <lb n="f_002.001.a.006" facs="#f_002.001.a.006" />ごりどみ
+        <lb n="f_002.001.a.007" facs="#f_002.001.a.007" />第壹卷第貳號
+        <lb n="f_002.001.a.008" facs="#f_002.001.a.008" />一釋迦彌陀は慈悲の父母、
+        <lb n="f_002.001.a.009" facs="#f_002.001.a.009" />種々に善巧方便し、
+        <lb n="f_002.001.a.010" facs="#f_002.001.a.010" />われらが無上の信心を、
+        <lb n="f_002.001.a.011" facs="#f_002.001.a.011" />發起せしめたまひけり。
+        <lb n="f_002.001.a.012" facs="#f_002.001.a.012" />『高僧和讃』
+        <lb n="f_002.001.b.001" facs="#f_002.001.b.001" />目次
+        <lb n="f_002.001.b.002" facs="#f_002.001.b.002" />■天變地異
+        <lb n="f_002.001.b.003" facs="#f_002.001.b.003" />圖『大經』の本義(二)多田鼎
+        <lb n="f_002.001.b.004" facs="#f_002.001.b.004" />■潮の音よしゆき
+        <lb n="f_002.001.b.005" facs="#f_002.001.b.005" />■灰の帝都を訪へる記多田鼎
+        <lb n="f_002.001.b.006" facs="#f_002.001.b.006" />木犀花恭輔
+        <lb n="f_002.001.b.007" facs="#f_002.001.b.007" />■我身に引受けてKT子孃
+        <lb n="f_002.001.b.008" facs="#f_002.001.b.008" />■扉を開いて(二)多田鼎
+        <lb n="f_002.001.b.009" facs="#f_002.001.b.009" />■規定
+        <lb n="f_002.001.b.010" facs="#f_002.001.b.010" />天變地異
+        <lb n="f_002.001.b.011" facs="#f_002.001.b.011" />私共の世は、常樂の淨土でもな
+        <lb n="f_002.001.b.012" facs="#f_002.001.b.012" />く、神の園でもない。私共は殆ど
+        <lb n="f_002.001.b.013" facs="#f_002.001.b.013" />絶間なく、天變にも地異にも脅か
+        <lb n="f_002.001.b.014" facs="#f_002.001.b.014" />されねばならぬ。
+        <lb n="f_002.001.b.015" facs="#f_002.001.b.015" />若し私共の靈も淨く、身も行も
+        <lb n="f_002.001.b.016" facs="#f_002.001.b.016" />淨かであつたならば、私共の世は
+        <lb n="f_002.001.b.017" facs="#f_002.001.b.017" />天人常に充ちた安らかさを喜ぶこ
+        <lb n="f_002.001.b.018" facs="#f_002.001.b.018" />とができるけれども、私共の業が
+        <lb n="f_002.001.b.019" facs="#f_002.001.b.019" />濁れるがために、私共は此劫濁の
+        <lb n="f_002.001.b.020" facs="#f_002.001.b.020" />恐ろしさに慄はねばならぬ。
+        <lb n="f_002.001.b.021" facs="#f_002.001.b.021" />外の恐ろしさは、内の濁の姿で
+        <lb n="f_002.001.b.022" facs="#f_002.001.b.022" />ある。數多の人々は、已むを得ぬ
+        <lb n="f_002.001.b.023" facs="#f_002.001.b.023" />運命として泣く。私共は茲に己れ
+        <lb n="f_002.001.b.024" facs="#f_002.001.b.024" />の業を悲しむ。或る人々は、これ
+        <lb n="f_002.001.b.025" facs="#f_002.001.b.025" />を神の怒としてをのゝく。私共は
+        <lb n="f_002.001.b.026" facs="#f_002.001.b.026" />茲に自分の罪を觀る。
+        <lb n="f_002.001.b.027" facs="#f_002.001.b.027" />佛は呼ばせたまふ、「己に我國に
+        <lb n="f_002.001.b.028" facs="#f_002.001.b.028" />到らば快く安からむ」と。私共は今
+        <lb n="f_002.001.b.029" facs="#f_002.001.b.029" />歸處とならせたまふ大悲を仰がね
+        <lb n="f_002.001.b.030" facs="#f_002.001.b.030" />ばならぬ。
+        <lb n="f_002.001.c.001" facs="#f_002.001.c.001" />「大經」の本義(i)
+        <lb n="f_002.001.c.002" facs="#f_002.001.c.002" />多田鼎
+        <lb n="f_002.001.c.003" facs="#f_002.001.c.003" />二。善知識の本質
+        <lb n="f_002.001.c.004" facs="#f_002.001.c.004" />としての法
+        <lb n="f_002.001.c.005" facs="#f_002.001.c.005" />一たび道を聞くことの大切なこ
+        <lb n="f_002.001.c.006" facs="#f_002.001.c.006" />とのわかつた者は、誰しも善き知
+        <lb n="f_002.001.c.007" facs="#f_002.001.c.007" />識を求めずにはゐられぬ。私は、
+        <lb n="f_002.001.c.008" facs="#f_002.001.c.008" />善知識を求めて、併も會はれぬの
+        <lb n="f_002.001.c.009" facs="#f_002.001.c.009" />を悲むでゐる者を多く知つてゐる
+        <lb n="f_002.001.c.010" facs="#f_002.001.c.010" />私は之を餘處事として見ることは
+        <lb n="f_002.001.c.011" facs="#f_002.001.c.011" />できぬ。『涅槃經』には、一切の梵行
+        <lb n="f_002.001.c.012" facs="#f_002.001.c.012" />の因は量ることのできぬ程である
+        <lb n="f_002.001.c.013" facs="#f_002.001.c.013" />が、善知識をいへば、皆其中にを
+        <lb n="f_002.001.c.014" facs="#f_002.001.c.014" />さまると仰せられ、『華嚴經』には、
+        <lb n="f_002.001.c.015" facs="#f_002.001.c.015" />善知識は我を生むこと父母の如く
+        <lb n="f_002.001.c.016" facs="#f_002.001.c.016" />我を養ふこと乳母の如く、菩提の
+        <lb n="f_002.001.c.017" facs="#f_002.001.c.017" />分を増さしむと示させられた。さ
+        <lb n="f_002.001.c.018" facs="#f_002.001.c.018" />れば善財は次々に數多の善知識を
+        <lb n="f_002.001.c.019" facs="#f_002.001.c.019" />訪はせられた。近く我が法然聖人
+        <lb n="f_002.001.c.020" facs="#f_002.001.c.020" />然聖人にあうて永い間の闇を離れ
+        <lb n="f_002.001.c.021" facs="#f_002.001.c.021" />させられた。私共も矢張夙く善知
+        <lb n="f_002.001.c.022" facs="#f_002.001.c.022" />識をたづねゝばならぬ。されども
+        <lb n="f_002.001.c.023" facs="#f_002.001.c.023" />佛道の善知識は、その小き自分を
+        <lb n="f_002.001.c.024" facs="#f_002.001.c.024" />打出さずして、常に其佛から受け
+        <lb n="f_002.001.c.025" facs="#f_002.001.c.025" />させられた教を以て、私共を導か
+        <lb n="f_002.001.c.026" facs="#f_002.001.c.026" />せらる。即ち善知識が善知識であ
+        <lb n="f_002.001.c.027" facs="#f_002.001.c.027" />らせらるゝことは、其人でなくて
+        <lb n="f_002.001.d.001" facs="#f_002.001.d.001" />一に其法にあることを忘れてはな
+        <lb n="f_002.001.d.002" facs="#f_002.001.d.002" />らぬ。
+        <lb n="f_002.001.d.003" facs="#f_002.001.d.003" />一三千年の前の春、釋尊が此世を
+        <lb n="f_002.001.d.004" facs="#f_002.001.d.004" />去りたまふ時、數多の弟子は、天
+        <lb n="f_002.001.d.005" facs="#f_002.001.d.005" />にもがき、地に悶えて、「世の光、
+        <lb n="f_002.001.d.006" facs="#f_002.001.d.006" />思ひがけなくも消えたまふ、私共
+        <lb n="f_002.001.d.007" facs="#f_002.001.d.007" />は之から如何して覺にむかふこと
+        <lb n="f_002.001.d.008" facs="#f_002.001.d.008" />「ができるか」というて泣いた。爾
+        <lb n="f_002.001.d.009" facs="#f_002.001.d.009" />一時、釋尊は吳々も慰めさせられた
+        <lb n="f_002.001.d.010" facs="#f_002.001.d.010" />一諸々の比丘よ。決して悲むではな
+        <lb n="f_002.001.d.011" facs="#f_002.001.d.011" />らぬ。我が五十年の間、爾等のた
+        <lb n="f_002.001.d.012" facs="#f_002.001.d.012" />「めに説いておいた法が、正しく爾
+        <lb n="f_002.001.d.013" facs="#f_002.001.d.013" />等の師であり、善知識である。爾
+        <lb n="f_002.001.d.014" facs="#f_002.001.d.014" />等は、我が肉身が茲に見えぬやう
+        <lb n="f_002.001.d.015" facs="#f_002.001.d.015" />になるからとて歎いてはならぬ。
+        <lb n="f_002.001.d.016" facs="#f_002.001.d.016" />醫が居らずとも、其醫が其病者の
+        <lb n="f_002.001.d.017" facs="#f_002.001.d.017" />ためにとて與へてくれた藥さへあ
+        <lb n="f_002.001.d.018" facs="#f_002.001.d.018" />らば、其病は直る。私が今爾等に
+        <lb n="f_002.001.d.019" facs="#f_002.001.d.019" />別れても、私が爾等のために與へ
+        <lb n="f_002.001.d.020" facs="#f_002.001.d.020" />ておいた法が、爾等を救ふ。既に
+        <lb n="f_002.001.d.021" facs="#f_002.001.d.021" />斯法がある。我が滅後、縱ひ幾百
+        <lb n="f_002.001.d.022" facs="#f_002.001.d.022" />千年を經ても、爾等が順次に斯法
+        <lb n="f_002.001.d.023" facs="#f_002.001.d.023" />を行ひゆかば、そこに私がをる。
+        <lb n="f_002.001.d.024" facs="#f_002.001.d.024" />如來の法身は、そこに常にゐて滅
+        <lb n="f_002.001.d.025" facs="#f_002.001.d.025" />することはない。」これが我が大聖
+        <lb n="f_002.001.d.026" facs="#f_002.001.d.026" />の最後の遺誡であつた。誠に醫は
+        <lb n="f_002.001.d.027" facs="#f_002.001.d.027" />直に病者をすくはぬ、醫の藥が救
+        <lb n="f_002.001.d.028" facs="#f_002.001.d.028" />ふ。病者に注がれる醫の力は、其
+        <lb n="f_002.001.d.029" facs="#f_002.001.d.029" />藥にこめてある。されば藥は醫の
+      <pb facs="#f_002.002" />
+        <lb n="f_002.002.e.001" facs="#f_002.002.e.001" />一分ではない、醫の魂の全分であ
+        <lb n="f_002.002.e.002" facs="#f_002.002.e.002" />る。其と同じく、眞實の法が、如
+        <lb n="f_002.002.e.003" facs="#f_002.002.e.003" />來の全精神である。茲に私共に加
+        <lb n="f_002.002.e.004" facs="#f_002.002.e.004" />へられる如來の全き眞實が動いて
+        <lb n="f_002.002.e.005" facs="#f_002.002.e.005" />下さつてある。其故、之にあふこ
+        <lb n="f_002.002.e.006" facs="#f_002.002.e.006" />とが如來にあひまつるのである。
+        <lb n="f_002.002.e.007" facs="#f_002.002.e.007" />之を聞くことが如來の御まことを
+        <lb n="f_002.002.e.008" facs="#f_002.002.e.008" />受けるのである。斯法-人の誠
+        <lb n="f_002.002.e.009" facs="#f_002.002.e.009" />でなくて佛の誠、人の善でなくて
+        <lb n="f_002.002.e.010" facs="#f_002.002.e.010" />佛御自身の善を與へたまふ法-
+        <lb n="f_002.002.e.011" facs="#f_002.002.e.011" />之を傳へたまふ人こそ、善知識で
+        <lb n="f_002.002.e.012" facs="#f_002.002.e.012" />ある。世には人の善惡を以て其法
+        <lb n="f_002.002.e.013" facs="#f_002.002.e.013" />の善惡を測る者が少くはない。
+        <lb n="f_002.002.e.014" facs="#f_002.002.e.014" />人々は、 惡い人の法は必ず惡く、
+        <lb n="f_002.002.e.015" facs="#f_002.002.e.015" />善き人の法は總べて善いと認めて
+        <lb n="f_002.002.e.016" facs="#f_002.002.e.016" />ゐる。固より惡い人の法は惡い。
+        <lb n="f_002.002.e.017" facs="#f_002.002.e.017" />けれども善い人の法とて、人の法
+        <lb n="f_002.002.e.018" facs="#f_002.002.e.018" />として善いのであつて、 佛の法と
+        <lb n="f_002.002.e.019" facs="#f_002.002.e.019" />して善いのではない。人の善き法
+        <lb n="f_002.002.e.020" facs="#f_002.002.e.020" />は人の誠から產まれてゐる。佛の
+        <lb n="f_002.002.e.021" facs="#f_002.002.e.021" />善き法は佛の御誠から出でゝゐる
+        <lb n="f_002.002.e.022" facs="#f_002.002.e.022" />さうして佛の御誠は人の誠を超え
+        <lb n="f_002.002.e.023" facs="#f_002.002.e.023" />て人其者を完うしたまふものであ
+        <lb n="f_002.002.e.024" facs="#f_002.002.e.024" />る。今私共の求めずにゐられぬ善
+        <lb n="f_002.002.e.025" facs="#f_002.002.e.025" />一知識は、人道の善知識ではなくて、
+        <lb n="f_002.002.e.026" facs="#f_002.002.e.026" />一佛道の善知識である。されば其善
+        <lb n="f_002.002.e.027" facs="#f_002.002.e.027" />は人としてのではなくて、佛とし
+        <lb n="f_002.002.e.028" facs="#f_002.002.e.028" />てのである。隨つて此善知識は、
+        <lb n="f_002.002.e.029" facs="#f_002.002.e.029" />必ずしも人間の善を以て己れを裝
+        <lb n="f_002.002.f.001" facs="#f_002.002.f.001" />ふことを本とせずして、第一に如
+        <lb n="f_002.002.f.002" facs="#f_002.002.f.002" />來の善によつて飾られ、 これを又
+        <lb n="f_002.002.f.003" facs="#f_002.002.f.003" />私共に運びたまふ御方である。即
+        <lb n="f_002.002.f.004" facs="#f_002.002.f.004" />ち『大經』の序分に仰せられてある
+        <lb n="f_002.002.f.005" facs="#f_002.002.f.005" />如く、純孝の子が父母を愛敬する
+        <lb n="f_002.002.f.006" facs="#f_002.002.f.006" />やうに、私共のために不請の友と
+        <lb n="f_002.002.f.007" facs="#f_002.002.f.007" />なつて、不請の法を施したまふ佛
+        <lb n="f_002.002.f.008" facs="#f_002.002.f.008" />の御使である。 されば私共は、善
+        <lb n="f_002.002.f.009" facs="#f_002.002.f.009" />知識に跪きつゝ、其法を仰ぐ。其
+        <lb n="f_002.002.f.010" facs="#f_002.002.f.010" />法が尊いために、 其人を尊ぶ。釋
+        <lb n="f_002.002.f.011" facs="#f_002.002.f.011" />は嚴しく「法に依つて人に依ら
+        <lb n="f_002.002.f.012" facs="#f_002.002.f.012" />ざれ」と誡めさせられた。私共に
+        <lb n="f_002.002.f.013" facs="#f_002.002.f.013" />今斯法がある。善知識、私共が請
+        <lb n="f_002.002.f.014" facs="#f_002.002.f.014" />はぬのに私共に來て、この請はぬ
+        <lb n="f_002.002.f.015" facs="#f_002.002.f.015" />法をさづけたまふ。誠に受けがた
+        <lb n="f_002.002.f.016" facs="#f_002.002.f.016" />き人身を受け、 存らへがたき此世
+        <lb n="f_002.002.f.017" facs="#f_002.002.f.017" />に存らへて、殊に遇ひがたい斯法
+        <lb n="f_002.002.f.018" facs="#f_002.002.f.018" />にあふ。何といふ不可思議の仕合
+        <lb n="f_002.002.f.019" facs="#f_002.002.f.019" />であらうか。
+        <lb n="f_002.002.f.020" facs="#f_002.002.f.020" />私共は永くまちがへてゐた。「信
+        <lb n="f_002.002.f.021" facs="#f_002.002.f.021" />ずるといふことは、或は遙かに御
+        <lb n="f_002.002.f.022" facs="#f_002.002.f.022" />淨土に念をはこび、或は遠き佛の
+        <lb n="f_002.002.f.023" facs="#f_002.002.f.023" />御すがたに心を向け、又は古き歴
+        <lb n="f_002.002.f.024" facs="#f_002.002.f.024" />史の上の佛祖の行化を胸に肯ふこ
+        <lb n="f_002.002.f.025" facs="#f_002.002.f.025" />」とのやうにも思うてゐた。そのた
+        <lb n="f_002.002.f.026" facs="#f_002.002.f.026" />「めに如何しても哲學的思惟の葛藤
+        <lb n="f_002.002.f.027" facs="#f_002.002.f.027" />や歴史的研究の紛糾から脱れるこ
+        <lb n="f_002.002.f.028" facs="#f_002.002.f.028" />とができなかつた。然るに今我が
+        <lb n="f_002.002.f.029" facs="#f_002.002.f.029" />祖聖は、其『本典』の第一に「教卷」
+        <lb n="f_002.002.g.001" facs="#f_002.002.g.001" />を出して、先づ眞實敎の『大經』を
+        <lb n="f_002.002.g.002" facs="#f_002.002.g.002" />聞かねばならぬことを示させられ
+        <lb n="f_002.002.g.003" facs="#f_002.002.g.003" />た。斯經、是が正しく信の第一の
+        <lb n="f_002.002.g.004" facs="#f_002.002.g.004" />依處であつた。遠き古に、如來親
+        <lb n="f_002.002.g.005" facs="#f_002.002.g.005" />ら打出させられて、列祖の御胸か
+        <lb n="f_002.002.g.006" facs="#f_002.002.g.006" />ら御胸につたへ、只今、近く低く
+        <lb n="f_002.002.g.007" facs="#f_002.002.g.007" />我が祖聖によつて私の耳に屆けた
+        <lb n="f_002.002.g.008" facs="#f_002.002.g.008" />まふ此現實の大法、是が我が暗い
+        <lb n="f_002.002.g.009" facs="#f_002.002.g.009" />心の室に初めて受けらるゝ第一の
+        <lb n="f_002.002.g.010" facs="#f_002.002.g.010" />「御光であつた。斯經、斯藏を開き
+        <lb n="f_002.002.g.011" facs="#f_002.002.g.011" />示さるゝ人、之が師であり、善知
+        <lb n="f_002.002.g.012" facs="#f_002.002.g.012" />一識であつて、茲に佛自らも亦在ま
+        <lb n="f_002.002.g.013" facs="#f_002.002.g.013" />すのであつた。私共は今までの如
+        <lb n="f_002.002.g.014" facs="#f_002.002.g.014" />く、法を外にして、遠く佛をも善
+        <lb n="f_002.002.g.015" facs="#f_002.002.g.015" />知識をも尋てはならぬ。
+        <lb n="f_002.002.g.016" facs="#f_002.002.g.016" />佛敎の經典は甚だ多い。 さうし
+        <lb n="f_002.002.g.017" facs="#f_002.002.g.017" />一て其宣べたまふ所は、各其方を異
+        <lb n="f_002.002.g.018" facs="#f_002.002.g.018" />『にせられてある。『華嚴』には佛境
+        <lb n="f_002.002.g.019" facs="#f_002.002.g.019" />『の莊嚴が示され、『涅槃』には佛性
+        <lb n="f_002.002.g.020" facs="#f_002.002.g.020" />の開發が示され、『阿含』・『方等』・
+        <lb n="f_002.002.g.021" facs="#f_002.002.g.021" />『『般若』には、此世の相と體と、之
+        <lb n="f_002.002.g.022" facs="#f_002.002.g.022" />を打超えてゆく道とが教へられて
+        <lb n="f_002.002.g.023" facs="#f_002.002.g.023" />ある。今私共濁惡の愚かな兒のた
+        <lb n="f_002.002.g.024" facs="#f_002.002.g.024" />めに久遠の大悲を濺がせたまふ本
+        <lb n="f_002.002.g.025" facs="#f_002.002.g.025" />佛阿彌陀如來の本願と其救の大御
+        <lb n="f_002.002.g.026" facs="#f_002.002.g.026" />「業とは、偏に此『大經』の具さに宣
+        <lb n="f_002.002.g.027" facs="#f_002.002.g.027" />べたまふ所である。『經』とは修多
+        <lb n="f_002.002.g.028" facs="#f_002.002.g.028" />一羅、線の義である。佛は此法の絲
+        <lb n="f_002.002.g.029" facs="#f_002.002.g.029" />を以て、御自身に私共を繋がせた
+        <lb n="f_002.002.h.001" facs="#f_002.002.h.001" />まふ。固より諸經皆尊い。けれど
+        <lb n="f_002.002.h.002" facs="#f_002.002.h.002" />も我が大御親の御心と御わざとは
+        <lb n="f_002.002.h.003" facs="#f_002.002.h.003" />斯經によらねば明かに知ることは
+        <lb n="f_002.002.h.004" facs="#f_002.002.h.004" />できぬ。此義において、斯經こそ
+        <lb n="f_002.002.h.005" facs="#f_002.002.h.005" />正しく諸經の本であり、 中心であ
+        <lb n="f_002.002.h.006" facs="#f_002.002.h.006" />る。隨つて私共にとつて、眞實唯
+        <lb n="f_002.002.h.007" facs="#f_002.002.h.007" />一の常經である。是れこそ佛寶
+        <lb n="f_002.002.h.008" facs="#f_002.002.h.008" />(Buddha) より出でゝ僧寳(Sang-
+        <lb n="f_002.002.h.009" facs="#f_002.002.h.009" />(Dhar-
+        <lb n="f_002.002.h.010" facs="#f_002.002.h.010" />である。
+        <lb n="f_002.002.h.011" facs="#f_002.002.h.011" />私共は此現實の第一依處にむか
+        <lb n="f_002.002.h.012" facs="#f_002.002.h.012" />はねばならぬ。今斯法が示されて
+        <lb n="f_002.002.h.013" facs="#f_002.002.h.013" />ある。第二の靈鷲山の會座は、遠
+        <lb n="f_002.002.h.014" facs="#f_002.002.h.014" />くではない、茲である。(九、二一、夜
+        <lb n="f_002.002.h.015" facs="#f_002.002.h.015" />七時、清水より東京に向ふ高麗丸の船室にて)
+        <lb n="f_002.002.h.016" facs="#f_002.002.h.016" />潮の音
+        <lb n="f_002.002.h.017" facs="#f_002.002.h.017" />よしゆき
+        <lb n="f_002.002.h.018" facs="#f_002.002.h.018" />こそのあき
+        <lb n="f_002.002.h.019" facs="#f_002.002.h.019" />うまゐせぬに明けちかみかもまだくらき
+        <lb n="f_002.002.h.020" facs="#f_002.002.h.020" />竹島あたり鴉なくきこゆ
+        <lb n="f_002.002.h.021" facs="#f_002.002.h.021" />狹庭べの其くまぐまのはたすゝきほにで
+        <lb n="f_002.002.h.022" facs="#f_002.002.h.022" />にけりとねながらにきく
+        <lb n="f_002.002.h.023" facs="#f_002.002.h.023" />もろてのべ鏡にうつしひさびさにみやる
+        <lb n="f_002.002.h.024" facs="#f_002.002.h.024" />海の面うすがすみせり
+        <lb n="f_002.002.h.025" facs="#f_002.002.h.025" />うみごしの三がねやまのいたゞきに目は
+        <lb n="f_002.002.h.026" facs="#f_002.002.h.026" />てりながら雨もよひせり
+        <lb n="f_002.002.h.027" facs="#f_002.002.h.027" />うちみやるはしだがさきの尖端にいさよ
+        <lb n="f_002.002.h.028" facs="#f_002.002.h.028" />ふくものあしはやみかも
+        <lb n="f_002.002.h.029" facs="#f_002.002.h.029" />なみがしらしろくたちそめ紺青のうみを
+        <lb n="f_002.002.h.030" facs="#f_002.002.h.030" />おほひてあらしせまりく
+      <pb facs="#f_002.003" />
+        <lb n="f_002.003.a.001" facs="#f_002.003.a.001" />まくらべに岸かむ波のおとたかし夜半の
+        <lb n="f_002.003.a.002" facs="#f_002.003.a.002" />しほどきやゝにきづかふ
+        <lb n="f_002.003.a.003" facs="#f_002.003.a.003" />病める身のみちはるかなり御光にあしふ
+        <lb n="f_002.003.a.004" facs="#f_002.003.a.004" />みしめてゆくてたどらむ
+        <lb n="f_002.003.a.005" facs="#f_002.003.a.005" />轉住
+        <lb n="f_002.003.a.006" facs="#f_002.003.a.006" />西ひがしところ定めねしかすがに御名を
+        <lb n="f_002.003.a.007" facs="#f_002.003.a.007" />し思へばちからねきくる
+        <lb n="f_002.003.a.008" facs="#f_002.003.a.008" />いけるみのあすはもしらずけふのみは光
+        <lb n="f_002.003.a.009" facs="#f_002.003.a.009" />のうちにいきんとぞ思ふ
+        <lb n="f_002.003.a.010" facs="#f_002.003.a.010" />かりそめのわかれと思へど凡夫われたび
+        <lb n="f_002.003.a.011" facs="#f_002.003.a.011" />だちゆくは悲しかりけり
+        <lb n="f_002.003.a.012" facs="#f_002.003.a.012" />きそは三河に今日は津のくに明日はまた
+        <lb n="f_002.003.a.013" facs="#f_002.003.a.013" />何處かゆかむ旅の兒吾は
+        <lb n="f_002.003.a.014" facs="#f_002.003.a.014" />灰の帝都を訪へる記
+        <lb n="f_002.003.a.015" facs="#f_002.003.a.015" />多田鼎
+        <lb n="f_002.003.a.016" facs="#f_002.003.a.016" />(一) 「玆は壞れる處」
+        <lb n="f_002.003.a.017" facs="#f_002.003.a.017" />九月一日、何となく頭の押へつ
+        <lb n="f_002.003.a.018" facs="#f_002.003.a.018" />けられるやうな思のする日であつ
+        <lb n="f_002.003.a.019" facs="#f_002.003.a.019" />た。私は午前十一時蒲郡をたつて
+        <lb n="f_002.003.a.020" facs="#f_002.003.a.020" />刈谷に向つた。それは玉耀會の法
+        <lb n="f_002.003.a.021" facs="#f_002.003.a.021" />筵に出るためであつた。汽車が岡
+        <lb n="f_002.003.a.022" facs="#f_002.003.a.022" />崎につくと、偶々一同朋が入つて
+        <lb n="f_002.003.a.023" facs="#f_002.003.a.023" />こられた。外のことは打忘れて話
+        <lb n="f_002.003.a.024" facs="#f_002.003.a.024" />あひながら、刈谷につき、そこにて
+        <lb n="f_002.003.a.025" facs="#f_002.003.a.025" />別れ、午後一時、石原氏について
+        <lb n="f_002.003.a.026" facs="#f_002.003.a.026" />初めて、正午少しまへに、激しく
+        <lb n="f_002.003.a.027" facs="#f_002.003.a.027" />地がゆれて、皆が多く戸外に飛び
+        <lb n="f_002.003.a.028" facs="#f_002.003.a.028" />出した程であつたことをきいた。
+        <lb n="f_002.003.a.029" facs="#f_002.003.a.029" />されども別に氣にとめなかつた。
+        <lb n="f_002.003.a.030" facs="#f_002.003.a.030" />數名の姉妹と共に、『正信偈』の最
+        <lb n="f_002.003.b.001" facs="#f_002.003.b.001" />後の一節を語らうてゐる間に、又
+        <lb n="f_002.003.b.002" facs="#f_002.003.b.002" />可なり長い地震があつたが、其姉
+        <lb n="f_002.003.b.003" facs="#f_002.003.b.003" />一妹も別にさわがず、私も二三分間
+        <lb n="f_002.003.b.004" facs="#f_002.003.b.004" />話を休んだゞけであつた。
+        <lb n="f_002.003.b.005" facs="#f_002.003.b.005" />其夕、刈谷を出て高須を訪ひ、
+        <lb n="f_002.003.b.006" facs="#f_002.003.b.006" />法壽寺に宿つた。翌朝、杉浦儀兵
+        <lb n="f_002.003.b.007" facs="#f_002.003.b.007" />一衛氏等と、重ねて法を話しあつた。
+        <lb n="f_002.003.b.008" facs="#f_002.003.b.008" />「私は杉浦氏の勢よいのに心をひか
+        <lb n="f_002.003.b.009" facs="#f_002.003.b.009" />一れて、其既往の經歴をたづねた處
+        <lb n="f_002.003.b.010" facs="#f_002.003.b.010" />一氏は直に答へられた、「私は三つで
+        <lb n="f_002.003.b.011" facs="#f_002.003.b.011" />「父にわかれ、六つで母を喪ひまし
+        <lb n="f_002.003.b.012" facs="#f_002.003.b.012" />たが、七つの時、此御寺に參りま
+        <lb n="f_002.003.b.013" facs="#f_002.003.b.013" />すと、御先代の老僧が私に向つて、
+        <lb n="f_002.003.b.014" facs="#f_002.003.b.014" />「爾は此世界を堅固な處と思ふであ
+        <lb n="f_002.003.b.015" facs="#f_002.003.b.015" />「らうが、實はさうではない、佛さ
+        <lb n="f_002.003.b.016" facs="#f_002.003.b.016" />「まの教から承はると、茲は壞れる
+        <lb n="f_002.003.b.017" facs="#f_002.003.b.017" />一處だぞと仰やいました。私は驚い
+        <lb n="f_002.003.b.018" facs="#f_002.003.b.018" />て、其から初めて聽聞に心がけま
+        <lb n="f_002.003.b.019" facs="#f_002.003.b.019" />一した。其後、茲に六十年。毎日、
+        <lb n="f_002.003.b.020" facs="#f_002.003.b.020" />今日が私の死ぬ日だと存じ、何事
+        <lb n="f_002.003.b.021" facs="#f_002.003.b.021" />に會つても、此世の事は一焚だ、
+        <lb n="f_002.003.b.022" facs="#f_002.003.b.022" />との念で今日まで凌いで參りまし
+        <lb n="f_002.003.b.023" facs="#f_002.003.b.023" />「た。」私は之を聞いて言ひやうな
+        <lb n="f_002.003.b.024" facs="#f_002.003.b.024" />一く尊く覺えて、正午、再び刈谷に
+        <lb n="f_002.003.b.025" facs="#f_002.003.b.025" />入り、 專光寺の本堂にて道を宣べ
+        <lb n="f_002.003.b.026" facs="#f_002.003.b.026" />一終はつて客室にかへると、『新愛
+        <lb n="f_002.003.b.027" facs="#f_002.003.b.027" />『知』の號外が來てあつた、「東京は
+        <lb n="f_002.003.b.028" facs="#f_002.003.b.028" />一昨日の地震によつて潰れた。全市
+        <lb n="f_002.003.b.029" facs="#f_002.003.b.029" />火の海となつた。猛火は將に宮城
+        <lb n="f_002.003.c.001" facs="#f_002.003.c.001" />に燃え移らうとしてゐる。」之を讀
+        <lb n="f_002.003.c.002" facs="#f_002.003.c.002" />むで、私は其室にゐた人々と共に、
+        <lb n="f_002.003.c.003" facs="#f_002.003.c.003" />暫くは何とも言ふことができなか
+        <lb n="f_002.003.c.004" facs="#f_002.003.c.004" />つた。
+        <lb n="f_002.003.c.005" facs="#f_002.003.c.005" />誠に此世の事は一くべ、三界は
+        <lb n="f_002.003.c.006" facs="#f_002.003.c.006" />火宅であつた。一切世間の動不動
+        <lb n="f_002.003.c.007" facs="#f_002.003.c.007" />の法は皆是敗壞不安の相であるな
+        <lb n="f_002.003.c.008" facs="#f_002.003.c.008" />かに、本願の念佛のみが、唯一つ
+        <lb n="f_002.003.c.009" facs="#f_002.003.c.009" />のまことであらせらる。
+        <lb n="f_002.003.c.010" facs="#f_002.003.c.010" />歸途の汽車は震災の話で充たさ
+        <lb n="f_002.003.c.011" facs="#f_002.003.c.011" />れてゐたが、唯一人、私の隣に坐
+        <lb n="f_002.003.c.012" facs="#f_002.003.c.012" />つてゐた青年は、無産者のための
+        <lb n="f_002.003.c.013" facs="#f_002.003.c.013" />何かの宣傳の小冊子を、四五冊交
+        <lb n="f_002.003.c.014" facs="#f_002.003.c.014" />る〳〵讀んでゐた。私は斯國の行
+        <lb n="f_002.003.c.015" facs="#f_002.003.c.015" />先を案ぜずにはゐられなかつた。
+        <lb n="f_002.003.c.016" facs="#f_002.003.c.016" />毎日、新聞號外の配達の鈴の音
+        <lb n="f_002.003.c.017" facs="#f_002.003.c.017" />は、幾度も田舍の町や村の人々の
+        <lb n="f_002.003.c.018" facs="#f_002.003.c.018" />一胸を波たゝせた。東京・横濱を中
+        <lb n="f_002.003.c.019" facs="#f_002.003.c.019" />心として殆ど關東全面にわたる震
+        <lb n="f_002.003.c.020" facs="#f_002.003.c.020" />災の恐ろしき噂は、日に日に其渦
+        <lb n="f_002.003.c.021" facs="#f_002.003.c.021" />をひろげた。町の佛敎聯合會は、
+        <lb n="f_002.003.c.022" facs="#f_002.003.c.022" />「字々をめぐつて、これについての
+        <lb n="f_002.003.c.023" facs="#f_002.003.c.023" />「覺悟をのべた。東京や其近在にゐ
+        <lb n="f_002.003.c.024" facs="#f_002.003.c.024" />る近親の身の上を思つては、迚も
+        <lb n="f_002.003.c.025" facs="#f_002.003.c.025" />落ついてゐられぬために、骨をつ
+        <lb n="f_002.003.c.026" facs="#f_002.003.c.026" />て町役場や警察署の證明書を得、
+        <lb n="f_002.003.c.027" facs="#f_002.003.c.027" />一一斗程の米などを背負つて、見舞
+        <lb n="f_002.003.c.028" facs="#f_002.003.c.028" />のために勇ましく出かける者もふ
+        <lb n="f_002.003.d.001" facs="#f_002.003.d.001" />ゑて來た。避難者が、ぼつぼつと
+        <lb n="f_002.003.d.002" facs="#f_002.003.d.002" />歸りかけてきた。六日の深夜、名
+        <lb n="f_002.003.d.003" facs="#f_002.003.d.003" />古屋驛に迎へた避難者の群の慘め
+        <lb n="f_002.003.d.004" facs="#f_002.003.d.004" />な姿は、私の横着な冷い心に涙を
+        <lb n="f_002.003.d.005" facs="#f_002.003.d.005" />催させた。箱根にて震災にあはせ
+        <lb n="f_002.003.d.006" facs="#f_002.003.d.006" />られた東本願寺法主は、十日の朝
+        <lb n="f_002.003.d.007" facs="#f_002.003.d.007" />激しき雨を衝いて、岡崎に來られ、
+        <lb n="f_002.003.d.008" facs="#f_002.003.d.008" />大に同朋を勵まして下さつた。私
+        <lb n="f_002.003.d.009" facs="#f_002.003.d.009" />共、今はぢつとしてゐられぬこと
+        <lb n="f_002.003.d.010" facs="#f_002.003.d.010" />となつて、時には蒲郡の驛頭にた
+        <lb n="f_002.003.d.011" facs="#f_002.003.d.011" />ち、時には避難者を待かねてゐる
+        <lb n="f_002.003.d.012" facs="#f_002.003.d.012" />其兩親や兄弟を見まつた。役場は
+        <lb n="f_002.003.d.013" facs="#f_002.003.d.013" />義金を募つた。青年團は麥粉をあ
+        <lb n="f_002.003.d.014" facs="#f_002.003.d.014" />一つめた。小學校は其兒童に慰問の
+        <lb n="f_002.003.d.015" facs="#f_002.003.d.015" />志を出させた。 寺々では追弔會
+        <lb n="f_002.003.d.016" facs="#f_002.003.d.016" />一が勤まつた。私共の同朋は、古衣
+        <lb n="f_002.003.d.017" facs="#f_002.003.d.017" />や草履や手拭一筋でもとて、十五
+        <lb n="f_002.003.d.018" facs="#f_002.003.d.018" />日までに二千餘點の品を集めて、
+        <lb n="f_002.003.d.019" facs="#f_002.003.d.019" />東京の救護事務局に送つた。
+        <lb n="f_002.003.d.020" facs="#f_002.003.d.020" />下山深明氏は、沼津・清水にき
+        <lb n="f_002.003.d.021" facs="#f_002.003.d.021" />たる避難者の救護に出かけた。或
+        <lb n="f_002.003.d.022" facs="#f_002.003.d.022" />友は伊豆地方までの震害をしらべ
+        <lb n="f_002.003.d.023" facs="#f_002.003.d.023" />た。或友は箱根をこえ、或者は中
+        <lb n="f_002.003.d.024" facs="#f_002.003.d.024" />央線から、幾多の困難を凌いで、
+        <lb n="f_002.003.d.025" facs="#f_002.003.d.025" />東京に出かけた。政府も國民も一
+        <lb n="f_002.003.d.026" facs="#f_002.003.d.026" />致した。諸外國が亦共に厚き同情
+        <lb n="f_002.003.d.027" facs="#f_002.003.d.027" />を寄せて來た。
+        <lb n="f_002.003.d.028" facs="#f_002.003.d.028" />一廿日になつて、避難者及び其家
+        <lb n="f_002.003.d.029" facs="#f_002.003.d.029" />族の慰問も、ざつと一期つけらる
+      <pb facs="#f_002.004" />
+        <lb n="f_002.004.e.001" facs="#f_002.004.e.001" />ることになつたゝめ、我寺の大切
+        <lb n="f_002.004.e.002" facs="#f_002.004.e.002" />な彼岸會に闕けることは、不本意
+        <lb n="f_002.004.e.003" facs="#f_002.004.e.003" />であつたけれども、實は、私は關
+        <lb n="f_002.004.e.004" facs="#f_002.004.e.004" />東の同朋の顏が見たい、其安否が
+        <lb n="f_002.004.e.005" facs="#f_002.004.e.005" />知りたい、殊に私は此大災にあつ
+        <lb n="f_002.004.e.006" facs="#f_002.004.e.006" />た東京其れ自身の教を受けたい、
+        <lb n="f_002.004.e.007" facs="#f_002.004.e.007" />さうして之がためには、今を外し
+        <lb n="f_002.004.e.008" facs="#f_002.004.e.008" />ては、好機の復び得られぬことを
+        <lb n="f_002.004.e.009" facs="#f_002.004.e.009" />思うて、私自ら急に關東にむかふ
+        <lb n="f_002.004.e.010" facs="#f_002.004.e.010" />ことにさだめた。直に仕度をとゝ
+        <lb n="f_002.004.e.011" facs="#f_002.004.e.011" />のへ、其日、午後一時、寺を出で
+        <lb n="f_002.004.e.012" facs="#f_002.004.e.012" />た。雨が蕭々とふつてゐた。町役
+        <lb n="f_002.004.e.013" facs="#f_002.004.e.013" />場にて證明書を得、畑田實治君に
+        <lb n="f_002.004.e.014" facs="#f_002.004.e.014" />送られ、數多の旅客に揉まれて、
+        <lb n="f_002.004.e.015" facs="#f_002.004.e.015" />岡崎に向つた。「一丁往つたら死ぬ
+        <lb n="f_002.004.e.016" facs="#f_002.004.e.016" />かと思へ、二丁往つたら死ぬかと
+        <lb n="f_002.004.e.017" facs="#f_002.004.e.017" />思へ、これが道中の心得である」
+        <lb n="f_002.004.e.018" facs="#f_002.004.e.018" />とは、昔一蓮院秀存師が、其弟子
+        <lb n="f_002.004.e.019" facs="#f_002.004.e.019" />貞信尼の旅立を送られた語である
+        <lb n="f_002.004.e.020" facs="#f_002.004.e.020" />私は無事で歸られるなどと思うて
+        <lb n="f_002.004.e.021" facs="#f_002.004.e.021" />はならぬ。私は唯今だけに立つて
+        <lb n="f_002.004.e.022" facs="#f_002.004.e.022" />ゐる。私は唯今、一念の前に示さ
+        <lb n="f_002.004.e.023" facs="#f_002.004.e.023" />るゝ我世我身のすがたをながめな
+        <lb n="f_002.004.e.024" facs="#f_002.004.e.024" />がら、茲に降らせたまふ本願の御
+        <lb n="f_002.004.e.025" facs="#f_002.004.e.025" />法一つを、大切に受けねばならぬ。
+        <lb n="f_002.004.e.026" facs="#f_002.004.e.026" />(三) 入 京
+        <lb n="f_002.004.e.027" facs="#f_002.004.e.027" />岡崎に入つて、教務所を訪うた。
+        <lb n="f_002.004.e.028" facs="#f_002.004.e.028" />入京の規定によつて、 一包の堅バ
+        <lb n="f_002.004.e.029" facs="#f_002.004.e.029" />一ンとビスケツトとを用意した。中
+        <lb n="f_002.004.f.001" facs="#f_002.004.f.001" />央線の汽車で參る心組であつたの
+        <lb n="f_002.004.f.002" facs="#f_002.004.f.002" />を、急にかへて、東海道にて、兎
+        <lb n="f_002.004.f.003" facs="#f_002.004.f.003" />にかく沼津まで進むことにした。
+        <lb n="f_002.004.f.004" facs="#f_002.004.f.004" />然るに夜驛にいつて見たるに、沼
+        <lb n="f_002.004.f.005" facs="#f_002.004.f.005" />津までの汽車がない。そこで再び
+        <lb n="f_002.004.f.006" facs="#f_002.004.f.006" />岡崎にかへつた。
+        <lb n="f_002.004.f.007" facs="#f_002.004.f.007" />廿一日朝又沼津までゆくのをや
+        <lb n="f_002.004.f.008" facs="#f_002.004.f.008" />め、清水から船にてゆかうと思ひ
+        <lb n="f_002.004.f.009" facs="#f_002.004.f.009" />かへ、岡崎をたち、蒲郡をすぎ、
+        <lb n="f_002.004.f.010" facs="#f_002.004.f.010" />「江尻についた。驛頭は、數多の避
+        <lb n="f_002.004.f.011" facs="#f_002.004.f.011" />一難者や、其出迎人や、又入京者に
+        <lb n="f_002.004.f.012" facs="#f_002.004.f.012" />て、混雜をきはめてゐた。清水に
+        <lb n="f_002.004.f.013" facs="#f_002.004.f.013" />ては、我が同朋が盛に救護のため
+        <lb n="f_002.004.f.014" facs="#f_002.004.f.014" />に働かれてあることを聞いてゐた
+        <lb n="f_002.004.f.015" facs="#f_002.004.f.015" />一が、私は之をたづねる事ができな
+        <lb n="f_002.004.f.016" facs="#f_002.004.f.016" />かつた。夕立が折々烈しく來た。
+        <lb n="f_002.004.f.017" facs="#f_002.004.f.017" />午後五時、高麗丸に乘つて、六時
+        <lb n="f_002.004.f.018" facs="#f_002.004.f.018" />此港を立つた。空は曇つてゐたが
+        <lb n="f_002.004.f.019" facs="#f_002.004.f.019" />波は穩かであつた。
+        <lb n="f_002.004.f.020" facs="#f_002.004.f.020" />廿二日朝七時、 船は芝浦の沖に
+        <lb n="f_002.004.f.021" facs="#f_002.004.f.021" />ついた。八時、艀に移つた。其時
+        <lb n="f_002.004.f.022" facs="#f_002.004.f.022" />「船客は十間餘前の波の間を指して
+        <lb n="f_002.004.f.023" facs="#f_002.004.f.023" />「そら見える。脚だ。腰だ。罹災者
+        <lb n="f_002.004.f.024" facs="#f_002.004.f.024" />「の屍だ」と口々に騷いだ。眼の鈍
+        <lb n="f_002.004.f.025" facs="#f_002.004.f.025" />き私には、何も見えなかつたが、
+        <lb n="f_002.004.f.026" facs="#f_002.004.f.026" />一身が愈々罹災區域に入ることを覺
+        <lb n="f_002.004.f.027" facs="#f_002.004.f.027" />えた。
+        <lb n="f_002.004.f.028" facs="#f_002.004.f.028" />品川臺場の一つの角が崩れてゐ
+        <lb n="f_002.004.f.029" facs="#f_002.004.f.029" />た。東京が黒く見えて來た。一二
+        <lb n="f_002.004.g.001" facs="#f_002.004.g.001" />本の煙突の外、どこにも煙の上が
+        <lb n="f_002.004.g.002" facs="#f_002.004.g.002" />るのが見えぬ。九時、芝浦に上が
+        <lb n="f_002.004.g.003" facs="#f_002.004.g.003" />つた。一隊の兵卒が岸邊に並んで
+        <lb n="f_002.004.g.004" facs="#f_002.004.g.004" />ゐた。誰も別段の調べを受けず、
+        <lb n="f_002.004.g.005" facs="#f_002.004.g.005" />思ひ思ひに散つた。私は獨り金杉
+        <lb n="f_002.004.g.006" facs="#f_002.004.g.006" />の通に出た。雨のなかを、忙はし
+        <lb n="f_002.004.g.007" facs="#f_002.004.g.007" />げに人々の行きかふさま、まるで
+        <lb n="f_002.004.g.008" facs="#f_002.004.g.008" />戰場のやうである。燒け果てた町
+        <lb n="f_002.004.g.009" facs="#f_002.004.g.009" />町の電柱に貼つてある愛知佛教會
+        <lb n="f_002.004.g.010" facs="#f_002.004.g.010" />の兒童救護の張札が、私の胸を温
+        <lb n="f_002.004.g.011" facs="#f_002.004.g.011" />めた。
+        <lb n="f_002.004.g.012" facs="#f_002.004.g.012" />私は三田の畑田六司君を訪ひ君
+        <lb n="f_002.004.g.013" facs="#f_002.004.g.013" />に送られ麻布第三聯隊を望むで、
+        <lb n="f_002.004.g.014" facs="#f_002.004.g.014" />其兵卒が一日の非常召集に己をす
+        <lb n="f_002.004.g.015" facs="#f_002.004.g.015" />てゝ働いた尊き勞作を思ひつゝ新
+        <lb n="f_002.004.g.016" facs="#f_002.004.g.016" />宿に向つた。途中、バラツクが多
+        <lb n="f_002.004.g.017" facs="#f_002.004.g.017" />く造られかゝつてゐた。慶應醫科
+        <lb n="f_002.004.g.018" facs="#f_002.004.g.018" />大學では、盛に罹災者のための醫
+        <lb n="f_002.004.g.019" facs="#f_002.004.g.019" />療が行はれてゐた。
+        <lb n="f_002.004.g.020" facs="#f_002.004.g.020" />新宿から千駄谷にゆき、三浦家
+        <lb n="f_002.004.g.021" facs="#f_002.004.g.021" />を訪うた。家人一同、震災を免れ
+        <lb n="f_002.004.g.022" facs="#f_002.004.g.022" />たが、數日を經て、其幼女が疫痢
+        <lb n="f_002.004.g.023" facs="#f_002.004.g.023" />のために亡くなつた。第一難の次
+        <lb n="f_002.004.g.024" facs="#f_002.004.g.024" />一の日に、第二難が來ぬと誰が引受
+        <lb n="f_002.004.g.025" facs="#f_002.004.g.025" />けやう。此世の平安は、前と後と
+        <lb n="f_002.004.g.026" facs="#f_002.004.g.026" />の波の間の一瞬時であることを私
+        <lb n="f_002.004.g.027" facs="#f_002.004.g.027" />共は忘れてはならぬ。
+        <lb n="f_002.004.g.028" facs="#f_002.004.g.028" />一、千駄谷を出て、小石川なる村上
+        <lb n="f_002.004.g.029" facs="#f_002.004.g.029" />專精師の邸に投じた。師は今朝鮮
+        <lb n="f_002.004.h.001" facs="#f_002.004.h.001" />一にゐられて、無事である。其出立
+        <lb n="f_002.004.h.002" facs="#f_002.004.h.002" />一が丁度一日の朝であつて、第一回
+        <lb n="f_002.004.h.003" facs="#f_002.004.h.003" />一の激震は、師の列車が正に御殿場
+        <lb n="f_002.004.h.004" facs="#f_002.004.h.004" />を馳せてゐた時であつたとの事。
+        <lb n="f_002.004.h.005" facs="#f_002.004.h.005" />業力洵に不思議である。
+        <lb n="f_002.004.h.006" facs="#f_002.004.h.006" />巣鴨の二同朋をたづねた。其一
+        <lb n="f_002.004.h.007" facs="#f_002.004.h.007" />一同朋は、其全事業を燒いてしまつ
+        <lb n="f_002.004.h.008" facs="#f_002.004.h.008" />た人であるが、愈々確かに本願の
+        <lb n="f_002.004.h.009" facs="#f_002.004.h.009" />思召を頂くとて、淚ながらに喜ば
+        <lb n="f_002.004.h.010" facs="#f_002.004.h.010" />れてあつた。
+        <lb n="f_002.004.h.011" facs="#f_002.004.h.011" />(四)本郷、淺草、本所、神田
+        <lb n="f_002.004.h.012" facs="#f_002.004.h.012" />廿三日、 空は爽に晴れた。 私は
+        <lb n="f_002.004.h.013" facs="#f_002.004.h.013" />一小石川を出て本鄕に入つた。電車
+        <lb n="f_002.004.h.014" facs="#f_002.004.h.014" />の窓から帝國大學の一部の燒跡を
+        <lb n="f_002.004.h.015" facs="#f_002.004.h.015" />ながめた。私は初め此大學の敎室
+        <lb n="f_002.004.h.016" facs="#f_002.004.h.016" />や圖書舘などの燒けたことを聞い
+        <lb n="f_002.004.h.017" facs="#f_002.004.h.017" />た時、只ゝ泣けて仕方がなかつた。
+        <lb n="f_002.004.h.018" facs="#f_002.004.h.018" />一今は東洋の文化を以て泰西の文化
+        <lb n="f_002.004.h.019" facs="#f_002.004.h.019" />を補はねばならぬ時である。さう
+        <lb n="f_002.004.h.020" facs="#f_002.004.h.020" />して此東洋文化の尊き泉が、茲に
+        <lb n="f_002.004.h.021" facs="#f_002.004.h.021" />あつた。幾百億の財力を以ても、
+        <lb n="f_002.004.h.022" facs="#f_002.004.h.022" />幾千年の月日を以ても、如何なる
+        <lb n="f_002.004.h.023" facs="#f_002.004.h.023" />人が來て、如何なる法を以ても、
+        <lb n="f_002.004.h.024" facs="#f_002.004.h.024" />重ねて產み出すことのできぬ世界
+        <lb n="f_002.004.h.025" facs="#f_002.004.h.025" />「の寶が、茲にあつた。然るに今や
+        <lb n="f_002.004.h.026" facs="#f_002.004.h.026" />其が空しく灰燼となつた。一面、
+        <lb n="f_002.004.h.027" facs="#f_002.004.h.027" />一人間の智慧の果敢なさを念ふと共
+        <lb n="f_002.004.h.028" facs="#f_002.004.h.028" />に、併も凡夫としての殘惜を押へ
+        <lb n="f_002.004.h.029" facs="#f_002.004.h.029" />ることができぬ。
+      <pb facs="#f_002.005" />
+        <lb n="f_002.005.a.001" facs="#f_002.005.a.001" />電車を下りて、春木町に出た。
+        <lb n="f_002.005.a.002" facs="#f_002.005.a.002" />基督敎の中央會堂は、全く壞れて
+        <lb n="f_002.005.a.003" facs="#f_002.005.a.003" />あつた。森江書店の影が見えぬ。
+        <lb n="f_002.005.a.004" facs="#f_002.005.a.004" />麟祥院には障がないやうであつた
+        <lb n="f_002.005.a.005" facs="#f_002.005.a.005" />切通坂を下ると、下谷・淺草の燒
+        <lb n="f_002.005.a.006" facs="#f_002.005.a.006" />野原が、眼のまへに開けて來た。
+        <lb n="f_002.005.a.007" facs="#f_002.005.a.007" />此邊にさかえてゐた私の知人は、
+        <lb n="f_002.005.a.008" facs="#f_002.005.a.008" />皆燒かれた。路側には、追々に、
+        <lb n="f_002.005.a.009" facs="#f_002.005.a.009" />小やかな飮食店、金物店、古着店
+        <lb n="f_002.005.a.010" facs="#f_002.005.a.010" />などが出來かゝつてゐた。彼方に
+        <lb n="f_002.005.a.011" facs="#f_002.005.a.011" />は二三人頻に何かを灰の中で探し
+        <lb n="f_002.005.a.012" facs="#f_002.005.a.012" />てゐる。此方では燒けさびた亞鉛
+        <lb n="f_002.005.a.013" facs="#f_002.005.a.013" />一板を短き柱に打つけてゐる。草鞋
+        <lb n="f_002.005.a.014" facs="#f_002.005.a.014" />で走る人、靴で急ぐ人、下駄の人
+        <lb n="f_002.005.a.015" facs="#f_002.005.a.015" />荷車に乘つて、自轉車に曳かせて
+        <lb n="f_002.005.a.016" facs="#f_002.005.a.016" />ゆく人、馬車の人、自働車の人、
+        <lb n="f_002.005.a.017" facs="#f_002.005.a.017" />色々樣々な人が通る。さうして誰
+        <lb n="f_002.005.a.018" facs="#f_002.005.a.018" />も皆傍目もふらずに、些とでも觸
+        <lb n="f_002.005.a.019" facs="#f_002.005.a.019" />らば殺しさうな勢を以て、只自分
+        <lb n="f_002.005.a.020" facs="#f_002.005.a.020" />一の的のみを見つめてゐるが如く、
+        <lb n="f_002.005.a.021" facs="#f_002.005.a.021" />默々として命がけになつて動いて
+        <lb n="f_002.005.a.022" facs="#f_002.005.a.022" />ゐた。
+        <lb n="f_002.005.a.023" facs="#f_002.005.a.023" />私は淺草の藏前に出た。高等工
+        <lb n="f_002.005.a.024" facs="#f_002.005.a.024" />業學校も燒けてゐた。私は往來か
+        <lb n="f_002.005.a.025" facs="#f_002.005.a.025" />ら横道に入り、碎けた煉瓦や燒瓦
+        <lb n="f_002.005.a.026" facs="#f_002.005.a.026" />の間をまはつて、知人の家の燒跡
+        <lb n="f_002.005.a.027" facs="#f_002.005.a.027" />をさがした。然るに何といふ思寄
+        <lb n="f_002.005.a.028" facs="#f_002.005.a.028" />らぬことぞ。沙漠の花のやうに、
+        <lb n="f_002.005.a.029" facs="#f_002.005.a.029" />其廢瓦殘灰の中に、雪の如く白き
+        <lb n="f_002.005.b.001" facs="#f_002.005.b.001" />四尺程の觀世音の石像が立たせら
+        <lb n="f_002.005.b.002" facs="#f_002.005.b.002" />れてあつた。定めて斯邊に幾人か
+        <lb n="f_002.005.b.003" facs="#f_002.005.b.003" />の死者があつたゝめであらう。之
+        <lb n="f_002.005.b.004" facs="#f_002.005.b.004" />をたてたのは誰か。私は其人の志
+        <lb n="f_002.005.b.005" facs="#f_002.005.b.005" />を床しく思うた。
+        <lb n="f_002.005.b.006" facs="#f_002.005.b.006" />拜みをはつて眸を投ぐれば、本
+        <lb n="f_002.005.b.007" facs="#f_002.005.b.007" />所の陸軍被服廠-今は此名を聞
+        <lb n="f_002.005.b.008" facs="#f_002.005.b.008" />くさへ誰も一種の戰慄を覺ゆる此
+        <lb n="f_002.005.b.009" facs="#f_002.005.b.009" />大災の中心―は、隅田川を隔て
+        <lb n="f_002.005.b.010" facs="#f_002.005.b.010" />て、直に眼のまへに見えてゐた。
+        <lb n="f_002.005.b.011" facs="#f_002.005.b.011" />私は兩國橋を通つて其兩側がむし
+        <lb n="f_002.005.b.012" facs="#f_002.005.b.012" />られたやうに毀れてゐるのに驚き
+        <lb n="f_002.005.b.013" facs="#f_002.005.b.013" />ながら、隅田の堤を北にむかつた
+        <lb n="f_002.005.b.014" facs="#f_002.005.b.014" />あゝ、年毎の春に、皆の心を醉は
+        <lb n="f_002.005.b.015" facs="#f_002.005.b.015" />せた花の川よ。それが此月の初め
+        <lb n="f_002.005.b.016" facs="#f_002.005.b.016" />には、暫くは屍の川であつた。或
+        <lb n="f_002.005.b.017" facs="#f_002.005.b.017" />人は神田から茲に逃げ、名さへ知
+        <lb n="f_002.005.b.018" facs="#f_002.005.b.018" />らぬ人と相携へて、此川に飛び込
+        <lb n="f_002.005.b.019" facs="#f_002.005.b.019" />み、俄に起つた旋風にまき上げら
+        <lb n="f_002.005.b.020" facs="#f_002.005.b.020" />れまいとて、互に帶を以て二人の
+        <lb n="f_002.005.b.021" facs="#f_002.005.b.021" />身を繋ぎ合ひながら、此川の岸の
+        <lb n="f_002.005.b.022" facs="#f_002.005.b.022" />杭に縛りつけて、頭だけ出して、
+        <lb n="f_002.005.b.023" facs="#f_002.005.b.023" />水をかけあつて、焔の雨を防いで
+        <lb n="f_002.005.b.024" facs="#f_002.005.b.024" />ゐた處、二日の曉、ふと氣づいて
+        <lb n="f_002.005.b.025" facs="#f_002.005.b.025" />見れば、 何たることぞ、 四方は全
+        <lb n="f_002.005.b.026" facs="#f_002.005.b.026" />く黒焦になつて流れて來た幾百千
+        <lb n="f_002.005.b.027" facs="#f_002.005.b.027" />とも知れぬ屍體によつて圍まれて
+        <lb n="f_002.005.b.028" facs="#f_002.005.b.028" />ゐた。之に驚いた二人は、思はず
+        <lb n="f_002.005.b.029" facs="#f_002.005.b.029" />「知らず抱き合つて、悲喜の涙にむ
+        <lb n="f_002.005.c.001" facs="#f_002.005.c.001" />せんだといふ。其恐ろしかつた川
+        <lb n="f_002.005.c.002" facs="#f_002.005.c.002" />が、今は又何事も忘れたやうに、
+        <lb n="f_002.005.c.003" facs="#f_002.005.c.003" />靜かに漣を立てゝ流れてゐる。川
+        <lb n="f_002.005.c.004" facs="#f_002.005.c.004" />よ、爾は何を思つてゐるのであら
+        <lb n="f_002.005.c.005" facs="#f_002.005.c.005" />う。
+        <lb n="f_002.005.c.006" facs="#f_002.005.c.006" />路行く人の歩が、こゝでは遲い。
+        <lb n="f_002.005.c.007" facs="#f_002.005.c.007" />其面は何となく悲みに染められて
+        <lb n="f_002.005.c.008" facs="#f_002.005.c.008" />ゐる。死臭―悲しき人間の死其
+        <lb n="f_002.005.c.009" facs="#f_002.005.c.009" />一者を誰にも感ぜしむる一種の臭―
+        <lb n="f_002.005.c.010" facs="#f_002.005.c.010" />ーが、廣く漲つてゐる。供養の蝦
+        <lb n="f_002.005.c.011" facs="#f_002.005.c.011" />夷菊と線香とを賣る者が、彼方此
+        <lb n="f_002.005.c.012" facs="#f_002.005.c.012" />一方にみえる。日蓮宗の太皷の音が
+        <lb n="f_002.005.c.013" facs="#f_002.005.c.013" />斯る境には不似合な調を以て聞こ
+        <lb n="f_002.005.c.014" facs="#f_002.005.c.014" />えてきた。私は何時の間にか被服
+        <lb n="f_002.005.c.015" facs="#f_002.005.c.015" />一廠の跡に來た。幾回かの焔の旋風
+        <lb n="f_002.005.c.016" facs="#f_002.005.c.016" />に煽りたてられ三萬六千の我同胞
+        <lb n="f_002.005.c.017" facs="#f_002.005.c.017" />が狂ひに狂つて終はつた處、世界
+        <lb n="f_002.005.c.018" facs="#f_002.005.c.018" />何處の歷史を聞いても、斯る狹き
+        <lb n="f_002.005.c.019" facs="#f_002.005.c.019" />一區域にて、彼の如く短き一時期
+        <lb n="f_002.005.c.020" facs="#f_002.005.c.020" />にあつて、かくまで數多の屍骸を
+        <lb n="f_002.005.c.021" facs="#f_002.005.c.021" />「積み上げたことはないといはるゝ
+        <lb n="f_002.005.c.022" facs="#f_002.005.c.022" />此世の焦熱地獄の跡、かくて斯後
+        <lb n="f_002.005.c.023" facs="#f_002.005.c.023" />永く人間の反省、 謹愼、覺醒、冥
+        <lb n="f_002.005.c.024" facs="#f_002.005.c.024" />一想、精進、念佛の道場となるであ
+        <lb n="f_002.005.c.025" facs="#f_002.005.c.025" />らう、否、さうならねばならぬ所
+        <lb n="f_002.005.c.026" facs="#f_002.005.c.026" />の此地に、私は來た。本所區役所
+        <lb n="f_002.005.c.027" facs="#f_002.005.c.027" />一の催した佛敎聯合會の追吊會は、
+        <lb n="f_002.005.c.028" facs="#f_002.005.c.028" />一昨日修められたとのこと。高き白
+        <lb n="f_002.005.c.029" facs="#f_002.005.c.029" />木の卒塔婆は、廣場の中央に立て
+        <lb n="f_002.005.d.001" facs="#f_002.005.d.001" />られ、其前に山の如く高く、骨が
+        <lb n="f_002.005.d.002" facs="#f_002.005.d.002" />「積まれてある。而して白き臺の上
+        <lb n="f_002.005.d.003" facs="#f_002.005.d.003" />一に供物が列ねられ、其前に香爐が
+        <lb n="f_002.005.d.004" facs="#f_002.005.d.004" />置かれ、寶幡二三旒、靜に秋風に
+        <lb n="f_002.005.d.005" facs="#f_002.005.d.005" />「飜つてゐた。數多の人は、交る交
+        <lb n="f_002.005.d.006" facs="#f_002.005.d.006" />る其前に敬をさゝげてゆく。左側
+        <lb n="f_002.005.d.007" facs="#f_002.005.d.007" />の天幕の下にては、市吏が、希望
+        <lb n="f_002.005.d.008" facs="#f_002.005.d.008" />の者に、其遺骨の少分を藏めた白
+        <lb n="f_002.005.d.009" facs="#f_002.005.d.009" />一木の箱を與へてゐた。受けて歸る
+        <lb n="f_002.005.d.010" facs="#f_002.005.d.010" />者の眼は、多く涙で腫れてゐた。
+        <lb n="f_002.005.d.011" facs="#f_002.005.d.011" />『私は進んで『小經』を讀むだ。私の
+        <lb n="f_002.005.d.012" facs="#f_002.005.d.012" />後に、禪僧二名、いつか來て、亦
+        <lb n="f_002.005.d.013" facs="#f_002.005.d.013" />同じく御經を誦んでゐられた。
+        <lb n="f_002.005.d.014" facs="#f_002.005.d.014" />相生町の警察署を見て、署長及
+        <lb n="f_002.005.d.015" facs="#f_002.005.d.015" />「び其署員の悲壯なる最後を偲んだ
+        <lb n="f_002.005.d.016" facs="#f_002.005.d.016" />國技舘は空洞のやうであつた。再
+        <lb n="f_002.005.d.017" facs="#f_002.005.d.017" />び兩國橋を通り、往來織るが如き
+        <lb n="f_002.005.d.018" facs="#f_002.005.d.018" />間を潜るやうにして、重き足をひ
+        <lb n="f_002.005.d.019" facs="#f_002.005.d.019" />きながら、神田に向つた。ニコラ
+        <lb n="f_002.005.d.020" facs="#f_002.005.d.020" />「イの會堂は、其壞れた半分の姿を、
+        <lb n="f_002.005.d.021" facs="#f_002.005.d.021" />一駿河臺の上に見せてゐた。中央佛
+        <lb n="f_002.005.d.022" facs="#f_002.005.d.022" />一教會舘も、明治會舘も、皆燒けて
+        <lb n="f_002.005.d.023" facs="#f_002.005.d.023" />あつた。數多の書店も、皆失せて
+        <lb n="f_002.005.d.024" facs="#f_002.005.d.024" />ゐた。 靑き樹蔭は、 何處にも見え
+        <lb n="f_002.005.d.025" facs="#f_002.005.d.025" />ぬ。皆赭黒き焦土である。其中に
+        <lb n="f_002.005.d.026" facs="#f_002.005.d.026" />金庫の一箇二箇、或は五箇七箇、
+        <lb n="f_002.005.d.027" facs="#f_002.005.d.027" />殘つて立てる其姿こそ哀れであつ
+        <lb n="f_002.005.d.028" facs="#f_002.005.d.028" />た。縱ひ其中の財貨は、まだ燒け
+        <lb n="f_002.005.d.029" facs="#f_002.005.d.029" />ずにあつても、それを開くべき主
+      <pb facs="#f_002.006" />
+        <lb n="f_002.006.e.001" facs="#f_002.006.e.001" />の既に此世にをらぬのも多いであ
+        <lb n="f_002.006.e.002" facs="#f_002.006.e.002" />らう。動もすれば、其前の殘灰の
+        <lb n="f_002.006.e.003" facs="#f_002.006.e.003" />中に、 其主の骨があるかも測られ
+        <lb n="f_002.006.e.004" facs="#f_002.006.e.004" />ぬ。私共は、何事にも、僅かな思
+        <lb n="f_002.006.e.005" facs="#f_002.006.e.005" />を用ゐては、 是で善いと定めてゐ
+        <lb n="f_002.006.e.006" facs="#f_002.006.e.006" />る。 されども此世の何處、 何時に
+        <lb n="f_002.006.e.007" facs="#f_002.006.e.007" />是で善いといふことがあらうか。
+        <lb n="f_002.006.e.008" facs="#f_002.006.e.008" />誠に世は危く脆い。 如來、 之がた
+        <lb n="f_002.006.e.009" facs="#f_002.006.e.009" />めにこそ、 一念一刹那の間、 其本
+        <lb n="f_002.006.e.010" facs="#f_002.006.e.010" />願の大御心を休めさせたまはぬ。
+        <lb n="f_002.006.e.011" facs="#f_002.006.e.011" />是で善いといふは、如來の與へた
+        <lb n="f_002.006.e.012" facs="#f_002.006.e.012" />まふ御名、是れ一つである。
+        <lb n="f_002.006.e.013" facs="#f_002.006.e.013" />我が皇居の安くあらせられたと
+        <lb n="f_002.006.e.014" facs="#f_002.006.e.014" />は、斯國斯民の大なる喜である。
+        <lb n="f_002.006.e.015" facs="#f_002.006.e.015" />九段の佛敎倶樂部、茲にも、障が
+        <lb n="f_002.006.e.016" facs="#f_002.006.e.016" />なかつた。阪の上の松葉舘も無事
+        <lb n="f_002.006.e.017" facs="#f_002.006.e.017" />であつた。私は嬉しかつた。され
+        <lb n="f_002.006.e.018" facs="#f_002.006.e.018" />ども一たび振反つて、靖國神社の
+        <lb n="f_002.006.e.019" facs="#f_002.006.e.019" />前に立ちつゝ、私は私の歩むで來
+        <lb n="f_002.006.e.020" facs="#f_002.006.e.020" />た淺草神田の方面から、廣く日本
+        <lb n="f_002.006.e.021" facs="#f_002.006.e.021" />橋銀座方面にかけて、荒凉たる麻
+        <lb n="f_002.006.e.022" facs="#f_002.006.e.022" />墟になりをはつた帝都を瞰めた時
+        <lb n="f_002.006.e.023" facs="#f_002.006.e.023" />暫くの間、大悲の御名を稱へつゝ
+        <lb n="f_002.006.e.024" facs="#f_002.006.e.024" />茫然として歩をとめずにはゐられ
+        <lb n="f_002.006.e.025" facs="#f_002.006.e.025" />なかつた。
+        <lb n="f_002.006.e.026" facs="#f_002.006.e.026" />(五)東京に語る歌
+        <lb n="f_002.006.e.027" facs="#f_002.006.e.027" />、「一」
+        <lb n="f_002.006.e.028" facs="#f_002.006.e.028" />我が東京よ。竟には此世なべてが落ち
+        <lb n="f_002.006.e.029" facs="#f_002.006.e.029" />く劫末の姿を示して、爾は我が前に横、
+        <lb n="f_002.006.e.030" facs="#f_002.006.e.030" />れり。
+        <lb n="f_002.006.f.001" facs="#f_002.006.f.001" />爾の悲みと恨みと惱みとを思ひて、我胸
+        <lb n="f_002.006.f.002" facs="#f_002.006.f.002" />今破れなむばかりなり。
+        <lb n="f_002.006.f.003" facs="#f_002.006.f.003" />「二」
+        <lb n="f_002.006.f.004" facs="#f_002.006.f.004" />爾の花の如き商店は潰れぬ。爾が黄金の
+        <lb n="f_002.006.f.005" facs="#f_002.006.f.005" />盈てる庫も燒けぬ。學堂も官衙も、さて
+        <lb n="f_002.006.f.006" facs="#f_002.006.f.006" />は酒肆も樓臺も皆毀れぬ。若干の僧と信
+        <lb n="f_002.006.f.007" facs="#f_002.006.f.007" />者とは、救を待ちしが、其祈にかゝはら
+        <lb n="f_002.006.f.008" facs="#f_002.006.f.008" />ず、數多の寺も會堂も亡びぬ。
+        <lb n="f_002.006.f.009" facs="#f_002.006.f.009" />「三」
+        <lb n="f_002.006.f.010" facs="#f_002.006.f.010" />茲に爾が産まれてより四百年。幾千萬の
+        <lb n="f_002.006.f.011" facs="#f_002.006.f.011" />人力、爾がために用ゐられ、全世界の文
+        <lb n="f_002.006.f.012" facs="#f_002.006.f.012" />明、爾がために集められき。
+        <lb n="f_002.006.f.013" facs="#f_002.006.f.013" />然るに爾は今唯燒瓦の荒野となりぬ。
+        <lb n="f_002.006.f.014" facs="#f_002.006.f.014" />「四」
+        <lb n="f_002.006.f.015" facs="#f_002.006.f.015" />我が東京よ。爾の兒等が『東京の歌』を歌
+        <lb n="f_002.006.f.016" facs="#f_002.006.f.016" />ひて、爾が榮光の永に匂ふべきを祝ぎし
+        <lb n="f_002.006.f.017" facs="#f_002.006.f.017" />は、ほんの此頃なりしにあらずや。
+        <lb n="f_002.006.f.018" facs="#f_002.006.f.018" />然るに爾が其十萬の兒は燒け、其數倍の
+        <lb n="f_002.006.f.019" facs="#f_002.006.f.019" />兒は逃げぬ。 されど東京よ。 是れ爾獨り
+        <lb n="f_002.006.f.020" facs="#f_002.006.f.020" />の罪にあらず。
+        <lb n="f_002.006.f.021" facs="#f_002.006.f.021" />「五」
+        <lb n="f_002.006.f.022" facs="#f_002.006.f.022" />昔、ノアの國に洪水溢れしを、古の史
+        <lb n="f_002.006.f.023" facs="#f_002.006.f.023" />家は、天の懲罰ぞと録しぬ。ソドム、ゴ
+        <lb n="f_002.006.f.024" facs="#f_002.006.f.024" />モラの禍をば、人は神の怒のためなりと
+        <lb n="f_002.006.f.025" facs="#f_002.006.f.025" />いへり。
+        <lb n="f_002.006.f.026" facs="#f_002.006.f.026" />されど我は爾の災難を、かくはいはじ。
+        <lb n="f_002.006.f.027" facs="#f_002.006.f.027" />そは斯る神なく、 罪は爾のみにあらで、
+        <lb n="f_002.006.f.028" facs="#f_002.006.f.028" />我等共に其罪をたもてばなり。
+        <lb n="f_002.006.f.029" facs="#f_002.006.f.029" />「六」
+        <lb n="f_002.006.f.030" facs="#f_002.006.f.030" />佛は宣らせたまふ、「爾の靈淨からば、即
+        <lb n="f_002.006.f.031" facs="#f_002.006.f.031" />ち爾の國淨からむ」と我等の業粗ければ
+        <lb n="f_002.006.f.032" facs="#f_002.006.f.032" />こそ、我等の境に惱あれ。福多き娑婆の
+        <lb n="f_002.006.f.033" facs="#f_002.006.f.033" />すがたは、やがて我等が穢多き心のすが
+        <lb n="f_002.006.f.034" facs="#f_002.006.f.034" />たなり。
+        <lb n="f_002.006.f.035" facs="#f_002.006.f.035" />我が東京よ。我等は今我等自らの罪にさ
+        <lb n="f_002.006.g.001" facs="#f_002.006.g.001" />めばや。
+        <lb n="f_002.006.g.002" facs="#f_002.006.g.002" />「七」
+        <lb n="f_002.006.g.003" facs="#f_002.006.g.003" />我等は餘りに我等自らの危きを忘れたり
+        <lb n="f_002.006.g.004" facs="#f_002.006.g.004" />き。
+        <lb n="f_002.006.g.005" facs="#f_002.006.g.005" />佛は「覺めよ、世は脆し、茲に牢き者な
+        <lb n="f_002.006.g.006" facs="#f_002.006.g.006" />し」と宣ふを、我等は常に心を弛めて、
+        <lb n="f_002.006.g.007" facs="#f_002.006.g.007" />茲こそ安けれとて、茲に我が欲樂を逞
+        <lb n="f_002.006.g.008" facs="#f_002.006.g.008" />うせんと努めたりき。我等は凡てを顧み
+        <lb n="f_002.006.g.009" facs="#f_002.006.g.009" />で、唯我が思をとげむとあせりき。
+        <lb n="f_002.006.g.010" facs="#f_002.006.g.010" />「八」
+        <lb n="f_002.006.g.011" facs="#f_002.006.g.011" />我等は奢り、我等は涯れぬ。我等は古聖
+        <lb n="f_002.006.g.012" facs="#f_002.006.g.012" />の法を侮れり。而して日に目に禽獸の群
+        <lb n="f_002.006.g.013" facs="#f_002.006.g.013" />に退きつゝありき。而して是こそ眞實の
+        <lb n="f_002.006.g.014" facs="#f_002.006.g.014" />文化ぞと誇りき。
+        <lb n="f_002.006.g.015" facs="#f_002.006.g.015" />我が東京よ。かくして誠に福祉に入れる
+        <lb n="f_002.006.g.016" facs="#f_002.006.g.016" />者、何處にありや。
+        <lb n="f_002.006.g.017" facs="#f_002.006.g.017" />「九」
+        <lb n="f_002.006.g.018" facs="#f_002.006.g.018" />我等は共に自らの罪にめざめむ。
+        <lb n="f_002.006.g.019" facs="#f_002.006.g.019" />永劫の御佛は、これがために其大悲の翼
+        <lb n="f_002.006.g.020" facs="#f_002.006.g.020" />をひろげ、其御誠の御名を以て、今計等
+        <lb n="f_002.006.g.021" facs="#f_002.006.g.021" />の上に來らせたまふ。
+        <lb n="f_002.006.g.022" facs="#f_002.006.g.022" />斯御名こそ我等がとはの命なれ。我等の
+        <lb n="f_002.006.g.023" facs="#f_002.006.g.023" />力、 引等の光。 孔等は先づ此御名を受け
+        <lb n="f_002.006.g.024" facs="#f_002.006.g.024" />む。
+        <lb n="f_002.006.g.025" facs="#f_002.006.g.025" />「十」
+        <lb n="f_002.006.g.026" facs="#f_002.006.g.026" />我が東京よ。爾は爾の兒をして、再び福
+        <lb n="f_002.006.g.027" facs="#f_002.006.g.027" />の炎に泣かしむべからず。爾の兒ば、些
+        <lb n="f_002.006.g.028" facs="#f_002.006.g.028" />かも早く、 此御訊を受けて、 一人一人、
+        <lb n="f_002.006.g.029" facs="#f_002.006.g.029" />茲に蘇へりて、永への幸の身とならざる
+        <lb n="f_002.006.g.030" facs="#f_002.006.g.030" />べからず。
+        <lb n="f_002.006.g.031" facs="#f_002.006.g.031" />「十一」
+        <lb n="f_002.006.g.032" facs="#f_002.006.g.032" />大正十二年九月一日、爾は悲しくも地獄
+        <lb n="f_002.006.g.033" facs="#f_002.006.g.033" />の門となりぬ。新たに興る爾は、淨土の
+        <lb n="f_002.006.g.034" facs="#f_002.006.g.034" />門とならざるべからず。
+        <lb n="f_002.006.g.035" facs="#f_002.006.g.035" />かくて爾の兒をして、恨の叫びにあらず
+        <lb n="f_002.006.h.001" facs="#f_002.006.h.001" />して、喜びの禮を以て、爾の家を出立た
+        <lb n="f_002.006.h.002" facs="#f_002.006.h.002" />しめざるべからず。
+        <lb n="f_002.006.h.003" facs="#f_002.006.h.003" />「十二」
+        <lb n="f_002.006.h.004" facs="#f_002.006.h.004" />我が東京よ。何とぞ爾の乾ける胸に大悲
+        <lb n="f_002.006.h.005" facs="#f_002.006.h.005" />の乳を受けよ。爾の兒をして、共に本願
+        <lb n="f_002.006.h.006" facs="#f_002.006.h.006" />の御名を呼ばしめよ。
+        <lb n="f_002.006.h.007" facs="#f_002.006.h.007" />爾をして永へに榮えしむべき、新たなる
+        <lb n="f_002.006.h.008" facs="#f_002.006.h.008" />『東京の歌』は、唯此大御名なり。
+        <lb n="f_002.006.h.009" facs="#f_002.006.h.009" />(七) 麴町、麻布、下谷、淺草、巢鴨
+        <lb n="f_002.006.h.010" facs="#f_002.006.h.010" />私は、閑院宮の邸の邊を經て、
+        <lb n="f_002.006.h.011" facs="#f_002.006.h.011" />永田町に水口達氏を訪うた。氏は
+        <lb n="f_002.006.h.012" facs="#f_002.006.h.012" />一日の正午、日本橋の事務所にゐ
+        <lb n="f_002.006.h.013" facs="#f_002.006.h.013" />られた。 地震よりも、隣家にて數
+        <lb n="f_002.006.h.014" facs="#f_002.006.h.014" />多の男女が、或は『法華經』の題目
+        <lb n="f_002.006.h.015" facs="#f_002.006.h.015" />或は天理教の誦文など、口々に唱
+        <lb n="f_002.006.h.016" facs="#f_002.006.h.016" />へて救を祈つた其聲が、多くの恐
+        <lb n="f_002.006.h.017" facs="#f_002.006.h.017" />ろしさ凄さを感ぜしめたと申され
+        <lb n="f_002.006.h.018" facs="#f_002.006.h.018" />た。私共は求めたとて與へられる
+        <lb n="f_002.006.h.019" facs="#f_002.006.h.019" />か否かを定めることはできぬ。叩
+        <lb n="f_002.006.h.020" facs="#f_002.006.h.020" />いたとて開かれるや否やをきめる
+        <lb n="f_002.006.h.021" facs="#f_002.006.h.021" />ことはできぬ。私共は先づ開いて
+        <lb n="f_002.006.h.022" facs="#f_002.006.h.022" />をる門にすゝみ、與へらるゝ賜を
+        <lb n="f_002.006.h.023" facs="#f_002.006.h.023" />受けねばならぬ。
+        <lb n="f_002.006.h.024" facs="#f_002.006.h.024" />南條文雄師の家は全く燒けた。
+        <lb n="f_002.006.h.025" facs="#f_002.006.h.025" />師には恙なかつたが、師は其藏書
+        <lb n="f_002.006.h.026" facs="#f_002.006.h.026" />の一冊をも出さるゝことができな
+        <lb n="f_002.006.h.027" facs="#f_002.006.h.027" />かつた。眞宗會堂は無事であつた。
+        <lb n="f_002.006.h.028" facs="#f_002.006.h.028" />廿四日、風雨は烈しく朝から夜
+        <lb n="f_002.006.h.029" facs="#f_002.006.h.029" />一まで此彼岸會の中日を鎖した。午
+        <lb n="f_002.006.h.030" facs="#f_002.006.h.030" />前に曾我量深氏を訪うた。夜に入
+      <pb facs="#f_002.007" />
+        <lb n="f_002.007.a.001" facs="#f_002.007.a.001" />つて風雨は盆々強さを加へた。上
+        <lb n="f_002.007.a.002" facs="#f_002.007.a.002" />野の森、日比谷の園、燒け錆びた
+        <lb n="f_002.007.a.003" facs="#f_002.007.a.003" />亞鉛の片にて葺ける犬小屋のやう
+        <lb n="f_002.007.a.004" facs="#f_002.007.a.004" />な假住居にゐる我が同胞の身の上
+        <lb n="f_002.007.a.005" facs="#f_002.007.a.005" />が如何であらうかと案じつゝも、
+        <lb n="f_002.007.a.006" facs="#f_002.007.a.006" />私は自分を庇ひつゝ、村上家の清
+        <lb n="f_002.007.a.007" facs="#f_002.007.a.007" />らかな室の溫かな褥の上に休んだ
+        <lb n="f_002.007.a.008" facs="#f_002.007.a.008" />一誠にすまぬことである。アシシの
+        <lb n="f_002.007.a.009" facs="#f_002.007.a.009" />フランシスは、如何なる屈辱のま
+        <lb n="f_002.007.a.010" facs="#f_002.007.a.010" />へにも、御尤であるといふて頭を
+        <lb n="f_002.007.a.011" facs="#f_002.007.a.011" />さげた。鼎よ爾は如何なる苦毒を
+        <lb n="f_002.007.a.012" facs="#f_002.007.a.012" />も甘んじて受くべき身であること
+        <lb n="f_002.007.a.013" facs="#f_002.007.a.013" />を忘れてはならぬ。
+        <lb n="f_002.007.a.014" facs="#f_002.007.a.014" />廿五日、空はからつと晴れた。
+        <lb n="f_002.007.a.015" facs="#f_002.007.a.015" />巢鴨から上野に出で、竹の臺の森
+        <lb n="f_002.007.a.016" facs="#f_002.007.a.016" />を經て櫻木町の知人を訪うた。森
+        <lb n="f_002.007.a.017" facs="#f_002.007.a.017" />の樹蔭には、バラツクの村が出來
+        <lb n="f_002.007.a.018" facs="#f_002.007.a.018" />てゐた。昨夜の雨で濡れたのであ
+        <lb n="f_002.007.a.019" facs="#f_002.007.a.019" />らう。何處にも、破布團や繻絆や
+        <lb n="f_002.007.a.020" facs="#f_002.007.a.020" />破筵や、色々のものが一面に干し
+        <lb n="f_002.007.a.021" facs="#f_002.007.a.021" />てあつた。昨夜の難澁が思ひやら
+        <lb n="f_002.007.a.022" facs="#f_002.007.a.022" />れた。假小屋の薄暗い奧にすくむ
+        <lb n="f_002.007.a.023" facs="#f_002.007.a.023" />でゐる人の青白い顏を見ては、不
+        <lb n="f_002.007.a.024" facs="#f_002.007.a.024" />實の私でも涙を催さずにゐられな
+        <lb n="f_002.007.a.025" facs="#f_002.007.a.025" />かつた。
+        <lb n="f_002.007.a.026" facs="#f_002.007.a.026" />下谷から淺草に向つて、寺々の
+        <lb n="f_002.007.a.027" facs="#f_002.007.a.027" />跡を訪うた。阪東報恩寺の祖影に
+        <lb n="f_002.007.a.028" facs="#f_002.007.a.028" />は障があらせられなかつたとのこ
+        <lb n="f_002.007.a.029" facs="#f_002.007.a.029" />と。祖聖御親筆の『御本書』も燒け
+        <lb n="f_002.007.b.001" facs="#f_002.007.b.001" />たまはなかつた。法善寺の小き假
+        <lb n="f_002.007.b.002" facs="#f_002.007.b.002" />小屋をたづねた。中山理賢師が、
+        <lb n="f_002.007.b.003" facs="#f_002.007.b.003" />聊かの屈託も見せずに、帝都にお
+        <lb n="f_002.007.b.004" facs="#f_002.007.b.004" />ける宗門の復興について教へられ
+        <lb n="f_002.007.b.005" facs="#f_002.007.b.005" />たことは、私の感謝にたへぬ所で
+        <lb n="f_002.007.b.006" facs="#f_002.007.b.006" />あつた。
+        <lb n="f_002.007.b.007" facs="#f_002.007.b.007" />松葉・入谷の町々を經て、東本願
+        <lb n="f_002.007.b.008" facs="#f_002.007.b.008" />寺に參つた。全く燒け失せた跡に
+        <lb n="f_002.007.b.009" facs="#f_002.007.b.009" />假の本堂、假の寺務所がたてられ
+        <lb n="f_002.007.b.010" facs="#f_002.007.b.010" />て、係の人々は、命がけになつて
+        <lb n="f_002.007.b.011" facs="#f_002.007.b.011" />慰問、救護、託兒、吊葬などに努
+        <lb n="f_002.007.b.012" facs="#f_002.007.b.012" />めてゐられた。大谷勝眞、井澤勝
+        <lb n="f_002.007.b.013" facs="#f_002.007.b.013" />什の兩氏にあうた。 罹災者を迎ふ
+        <lb n="f_002.007.b.014" facs="#f_002.007.b.014" />べき數多の假小屋が、境内にたて
+        <lb n="f_002.007.b.015" facs="#f_002.007.b.015" />られてあつた。一時間程、宗門の
+        <lb n="f_002.007.b.016" facs="#f_002.007.b.016" />救護事業の大要を聞き、辭して淺
+        <lb n="f_002.007.b.017" facs="#f_002.007.b.017" />草觀音に詣でた。參詣が仲見世の
+        <lb n="f_002.007.b.018" facs="#f_002.007.b.018" />通を埋めてゐた。 そこを出でゝ隅
+        <lb n="f_002.007.b.019" facs="#f_002.007.b.019" />田川の邊にいで、小やかな假屋に
+        <lb n="f_002.007.b.020" facs="#f_002.007.b.020" />ゐた一知人を訪うて後、待乳山に
+        <lb n="f_002.007.b.021" facs="#f_002.007.b.021" />登つた。丘の上には、こゝで亡く
+        <lb n="f_002.007.b.022" facs="#f_002.007.b.022" />なつた者の遺骨が、二つの箱に納
+        <lb n="f_002.007.b.023" facs="#f_002.007.b.023" />められてあつたが、誰も吊ふ者が
+        <lb n="f_002.007.b.024" facs="#f_002.007.b.024" />なかつた。太陽は今將に西に落ち
+        <lb n="f_002.007.b.025" facs="#f_002.007.b.025" />て、殘照が寂しげに灰の荒野に流
+        <lb n="f_002.007.b.026" facs="#f_002.007.b.026" />れてゐた。淺草から乘合の自働車
+        <lb n="f_002.007.b.027" facs="#f_002.007.b.027" />につめられて下谷に出た。夜にな
+        <lb n="f_002.007.b.028" facs="#f_002.007.b.028" />つた。電燈は點ぜられてあるとは
+        <lb n="f_002.007.b.029" facs="#f_002.007.b.029" />いへ、まだ少い。今宵は明月であ
+        <lb n="f_002.007.c.001" facs="#f_002.007.c.001" />「るけれども、誰も仰ぎもせず、各
+        <lb n="f_002.007.c.002" facs="#f_002.007.c.002" />一各暗い道に急いでゐた。
+        <lb n="f_002.007.c.003" facs="#f_002.007.c.003" />廿六日、何となく疲れを覺えた。
+        <lb n="f_002.007.c.004" facs="#f_002.007.c.004" />(此日は巢鴨の同朋だけをたづねた
+        <lb n="f_002.007.c.005" facs="#f_002.007.c.005" />一落合寅平氏及び令室を見て、令室
+        <lb n="f_002.007.c.006" facs="#f_002.007.c.006" />一が當日猛火の中を、知人の身を勞
+        <lb n="f_002.007.c.007" facs="#f_002.007.c.007" />はりながら遁れ來られた話は、私
+        <lb n="f_002.007.c.008" facs="#f_002.007.c.008" />一に尊かつた。落合氏は、國民思想
+        <lb n="f_002.007.c.009" facs="#f_002.007.c.009" />「の將來について、私に大切な注意
+        <lb n="f_002.007.c.010" facs="#f_002.007.c.010" />をあたへられた。
+        <lb n="f_002.007.c.011" facs="#f_002.007.c.011" />此日、三度ほど、地が裂しく震
+        <lb n="f_002.007.c.012" facs="#f_002.007.c.012" />一つた。私共の命は、本當に明日を
+        <lb n="f_002.007.c.013" facs="#f_002.007.c.013" />測ることができぬ。
+        <lb n="f_002.007.c.014" facs="#f_002.007.c.014" />(八)横濱
+        <lb n="f_002.007.c.015" facs="#f_002.007.c.015" />廿七日、 小石川の水道端に小松
+        <lb n="f_002.007.c.016" facs="#f_002.007.c.016" />一茂治氏夫妻を見、轉じて飯田町を
+        <lb n="f_002.007.c.017" facs="#f_002.007.c.017" />かけまわつて一同朋をたづね、そ
+        <lb n="f_002.007.c.018" facs="#f_002.007.c.018" />れから汽車に乘り、新宿、品川を
+        <lb n="f_002.007.c.019" facs="#f_002.007.c.019" />經て、横濱に入つた。
+        <lb n="f_002.007.c.020" facs="#f_002.007.c.020" />身動きならぬ程の群衆を押分け
+        <lb n="f_002.007.c.021" facs="#f_002.007.c.021" />て、驛を出づれば、灰塵濛々とし
+        <lb n="f_002.007.c.022" facs="#f_002.007.c.022" />て前が暗い。半ば燒け壞れた煉瓦
+        <lb n="f_002.007.c.023" facs="#f_002.007.c.023" />一の建物に寄りながら、買ひ得た牛
+        <lb n="f_002.007.c.024" facs="#f_002.007.c.024" />乳一壜を飮み、埃の中を櫻木町に
+        <lb n="f_002.007.c.025" facs="#f_002.007.c.025" />一進んだ。往來の車と人との騷がし
+        <lb n="f_002.007.c.026" facs="#f_002.007.c.026" />さ、堪へられぬ程であつた。然る
+        <lb n="f_002.007.c.027" facs="#f_002.007.c.027" />一に櫻木町を經て、公園にむかへば、
+        <lb n="f_002.007.c.028" facs="#f_002.007.c.028" />往來の人が俄に少い。寂しさの思
+        <lb n="f_002.007.c.029" facs="#f_002.007.c.029" />が、朝のやうこ勇いた。
+        <lb n="f_002.007.d.001" facs="#f_002.007.d.001" />些かの洋風の建物が、其少しは
+        <lb n="f_002.007.d.002" facs="#f_002.007.d.002" />形だけ全く、其多くは半ば崩れて、
+        <lb n="f_002.007.d.003" facs="#f_002.007.d.003" />彼方此方に二三四五、殘つてある
+        <lb n="f_002.007.d.004" facs="#f_002.007.d.004" />外、一面、茲も矢張、廢瓦殘灰の
+        <lb n="f_002.007.d.005" facs="#f_002.007.d.005" />野にすぎなかつた。殊に東京より
+        <lb n="f_002.007.d.006" facs="#f_002.007.d.006" />も慘めに覺ゆるのは、まだ跡片付
+        <lb n="f_002.007.d.007" facs="#f_002.007.d.007" />が出來ぬ。堆くなつてゐる煉瓦の
+        <lb n="f_002.007.d.008" facs="#f_002.007.d.008" />中に、猶ほ幾人の屍があるか分ら
+        <lb n="f_002.007.d.009" facs="#f_002.007.d.009" />ぬ。死臭は横濱一面に漲つてゐる
+        <lb n="f_002.007.d.010" facs="#f_002.007.d.010" />私は一一これを吊ふことができぬ
+        <lb n="f_002.007.d.011" facs="#f_002.007.d.011" />七百年の前、養和の頃の飢饉に、
+        <lb n="f_002.007.d.012" facs="#f_002.007.d.012" />死者、都の巷に滿ちた時、仁和寺
+        <lb n="f_002.007.d.013" facs="#f_002.007.d.013" />の隆曉は、其屍の一一の額に阿字
+        <lb n="f_002.007.d.014" facs="#f_002.007.d.014" />を書いて佛緣を結ばしめられた。
+        <lb n="f_002.007.d.015" facs="#f_002.007.d.015" />四五兩月の間に、京都だけにて、
+        <lb n="f_002.007.d.016" facs="#f_002.007.d.016" />其屍の數が四萬二千三百に餘つた
+        <lb n="f_002.007.d.017" facs="#f_002.007.d.017" />とのことであつた。私に此誠がな
+        <lb n="f_002.007.d.018" facs="#f_002.007.d.018" />い。私は只靜に御名を稱へつゝ巡
+        <lb n="f_002.007.d.019" facs="#f_002.007.d.019" />つた。
+        <lb n="f_002.007.d.020" facs="#f_002.007.d.020" />公園に東本願寺の出張所があつ
+        <lb n="f_002.007.d.021" facs="#f_002.007.d.021" />た。皆が矢張、眠らず休まず働い
+        <lb n="f_002.007.d.022" facs="#f_002.007.d.022" />てゐられた。梅ケ枝町にあつた本
+        <lb n="f_002.007.d.023" facs="#f_002.007.d.023" />願寺別院が全く燒けて、御本尊も
+        <lb n="f_002.007.d.024" facs="#f_002.007.d.024" />祖影も見えたまはぬことは恐多い
+        <lb n="f_002.007.d.025" facs="#f_002.007.d.025" />ことであつた。出張所を辭して、
+        <lb n="f_002.007.d.026" facs="#f_002.007.d.026" />港橋をすぎ、三春町までいつた。
+        <lb n="f_002.007.d.027" facs="#f_002.007.d.027" />道行く人が愈々稀であつて、寂し
+        <lb n="f_002.007.d.028" facs="#f_002.007.d.028" />さ申樣がなかつた。
+        <lb n="f_002.007.d.029" facs="#f_002.007.d.029" />西に日の傾く頃、辛うじて汽車
+      <pb facs="#f_002.008" />
+        <lb n="f_002.008.e.001" facs="#f_002.008.e.001" />に乘つて、東京にかへつた。
+        <lb n="f_002.008.e.002" facs="#f_002.008.e.002" />廿八日、午前三時、眠が不意の
+        <lb n="f_002.008.e.003" facs="#f_002.008.e.003" />人聲にさまされた。三河の一同朋
+        <lb n="f_002.008.e.004" facs="#f_002.008.e.004" />の疾が急に重くなつたとの知らせ
+        <lb n="f_002.008.e.005" facs="#f_002.008.e.005" />であつた。そこで千葉並に此市の
+        <lb n="f_002.008.e.006" facs="#f_002.008.e.006" />數多の同朋を訪ふことを控えて、
+        <lb n="f_002.008.e.007" facs="#f_002.008.e.007" />急いで歸ることに定めた。唯松澤
+        <lb n="f_002.008.e.008" facs="#f_002.008.e.008" />病院の一患者と、下戸塚の一親戚
+        <lb n="f_002.008.e.009" facs="#f_002.008.e.009" />とは、如何しても尋ねゝばならぬ
+        <lb n="f_002.008.e.010" facs="#f_002.008.e.010" />ために、雨を冐して之を訪ひ、午
+        <lb n="f_002.008.e.011" facs="#f_002.008.e.011" />後一時五十五分、 新宿を立つた。
+        <lb n="f_002.008.e.012" facs="#f_002.008.e.012" />汽車は與瀬で止まつた。其のさ
+        <lb n="f_002.008.e.013" facs="#f_002.008.e.013" />きに震害のある處があるとのこと
+        <lb n="f_002.008.e.014" facs="#f_002.008.e.014" />であつた。廿町程の間畫のやうな
+        <lb n="f_002.008.e.015" facs="#f_002.008.e.015" />山道を歩むで、六時、再び汽車中
+        <lb n="f_002.008.e.016" facs="#f_002.008.e.016" />の人となつた。けれども腰を下す
+        <lb n="f_002.008.e.017" facs="#f_002.008.e.017" />べき席がない。名古屋まで十四時
+        <lb n="f_002.008.e.018" facs="#f_002.008.e.018" />間立ちづめであつた。
+        <lb n="f_002.008.e.019" facs="#f_002.008.e.019" />名古屋に來て、直に東海道の列
+        <lb n="f_002.008.e.020" facs="#f_002.008.e.020" />車に乘かへ、十時、故郷の人とな
+        <lb n="f_002.008.e.021" facs="#f_002.008.e.021" />つた。病の篤かつた同朋は、此臆
+        <lb n="f_002.008.e.022" facs="#f_002.008.e.022" />既に彼世の人となつてあつた。其
+        <lb n="f_002.008.e.023" facs="#f_002.008.e.023" />家を訪うて後、寺に歸つた。
+        <lb n="f_002.008.e.024" facs="#f_002.008.e.024" />七日の間の東京は、私に尊い致
+        <lb n="f_002.008.e.025" facs="#f_002.008.e.025" />をあたへた。其激しい轉變の相は、
+        <lb n="f_002.008.e.026" facs="#f_002.008.e.026" />私には一生忘れられぬであらう所
+        <lb n="f_002.008.e.027" facs="#f_002.008.e.027" />の大切な經典である。 其上、 東古
+        <lb n="f_002.008.e.028" facs="#f_002.008.e.028" />の市民が、電車の車掌も店の人も
+        <lb n="f_002.008.f.001" facs="#f_002.008.f.001" />一路行く紳士も兒童も、皆私-汚
+        <lb n="f_002.008.f.002" facs="#f_002.008.f.002" />い法衣を着けた垢顏亂髮の一田舍
+        <lb n="f_002.008.f.003" facs="#f_002.008.f.003" />僧-にむかつて、皆慇懃であつ
+        <lb n="f_002.008.f.004" facs="#f_002.008.f.004" />たことは、私の思ひがけぬ喜びで
+        <lb n="f_002.008.f.005" facs="#f_002.008.f.005" />あつた。寂しい廢墟に等しい東京
+        <lb n="f_002.008.f.006" facs="#f_002.008.f.006" />は、私を温かい涙で浸してくれた
+        <lb n="f_002.008.f.007" facs="#f_002.008.f.007" />家園であつた。
+        <lb n="f_002.008.f.008" facs="#f_002.008.f.008" />我が關東に幸あれ(
+        <lb n="f_002.008.f.009" facs="#f_002.008.f.009" />(十、四、
+        <lb n="f_002.008.f.010" facs="#f_002.008.f.010" />(、
+        <lb n="f_002.008.f.011" facs="#f_002.008.f.011" />蒲郡にて
+        <lb n="f_002.008.f.012" facs="#f_002.008.f.012" />木犀花
+        <lb n="f_002.008.f.013" facs="#f_002.008.f.013" />恭輔
+        <lb n="f_002.008.f.014" facs="#f_002.008.f.014" />朝夕の勤行なれぬ木犀花
+        <lb n="f_002.008.f.015" facs="#f_002.008.f.015" />木犀やかゝり居て掃く長廊下
+        <lb n="f_002.008.f.016" facs="#f_002.008.f.016" />木犀に歸れば新聞寢つゝ讀む
+        <lb n="f_002.008.f.017" facs="#f_002.008.f.017" />影うつして野川音なき案山子かな
+        <lb n="f_002.008.f.018" facs="#f_002.008.f.018" />秋晴るヽ軒に生薪積上げぬ
+        <lb n="f_002.008.f.019" facs="#f_002.008.f.019" />訪へば秋海棠に客ありき
+        <lb n="f_002.008.f.020" facs="#f_002.008.f.020" />なゐ去つて秋空高し朝の持鐘
+        <lb n="f_002.008.f.021" facs="#f_002.008.f.021" />晝もないて地震あとの庭の蝉かな
+        <lb n="f_002.008.f.022" facs="#f_002.008.f.022" />なゐあとの庭ホツ〳〵と萩白し
+        <lb n="f_002.008.f.023" facs="#f_002.008.f.023" />隣家なき醫師の門扉の守宮かな
+        <lb n="f_002.008.f.024" facs="#f_002.008.f.024" />我身に引受けて
+        <lb n="f_002.008.f.025" facs="#f_002.008.f.025" />(駿河)K 子
+        <lb n="f_002.008.f.026" facs="#f_002.008.f.026" />人の世の出來事とは思はれぬやうな恐ろ〻
+        <lb n="f_002.008.f.027" facs="#f_002.008.f.027" />い此度の大災害を、細かく知る程、をのゝお
+        <lb n="f_002.008.f.028" facs="#f_002.008.f.028" />ずにはゐられませぬ。當てにならぬことを受
+        <lb n="f_002.008.f.029" facs="#f_002.008.f.029" />てにしてゐる愚かさを、知らず〳〵繰返し
+        <lb n="f_002.008.f.030" facs="#f_002.008.f.030" />く自分の心へ、嚴しい御いましめと思ひます
+        <lb n="f_002.008.f.031" facs="#f_002.008.f.031" />何といふ氣の毒な人々の群で御ざいましたで
+        <lb n="f_002.008.f.032" facs="#f_002.008.f.032" />せう。想像も及ばぬやうな苦みのなかに終
+        <lb n="f_002.008.f.033" facs="#f_002.008.f.033" />つげて、又苦みの世界に落ちゆく人を思ひま
+        <lb n="f_002.008.g.001" facs="#f_002.008.g.001" />すと、涙なしにはゐられませぬ。
+        <lb n="f_002.008.g.002" facs="#f_002.008.g.002" />誠のない心にさへ、この悲みで一ぱいにな
+        <lb n="f_002.008.g.003" facs="#f_002.008.g.003" />りますのに、御慈悲の御おやの御胸を御いた
+        <lb n="f_002.008.g.004" facs="#f_002.008.g.004" />めどほしにしてきたことを、恐多く思はせて
+        <lb n="f_002.008.g.005" facs="#f_002.008.g.005" />頂きます。どうか自分たちの力の限、この形
+        <lb n="f_002.008.g.006" facs="#f_002.008.g.006" />害にをのゝいた人々の心を、御親のこゝろに
+        <lb n="f_002.008.g.007" facs="#f_002.008.g.007" />ふれさせる事に盡くさねばなりませぬ。
+        <lb n="f_002.008.g.008" facs="#f_002.008.g.008" />扉を開いて
+        <lb n="f_002.008.g.009" facs="#f_002.008.g.009" />多 田 鼎
+        <lb n="f_002.008.g.010" facs="#f_002.008.g.010" />二、天王祭の夜
+        <lb n="f_002.008.g.011" facs="#f_002.008.g.011" />岡崎の天王祭の夜、菅生川の上の船にてさ
+        <lb n="f_002.008.g.012" facs="#f_002.008.g.012" />さぐる煙火が爆發して、數名の小兒が猛火
+        <lb n="f_002.008.g.013" facs="#f_002.008.g.013" />のなかで、狂死をした。或若者は、すばや
+        <lb n="f_002.008.g.014" facs="#f_002.008.g.014" />く水に飛込むで、死を免れた。亡くなつた
+        <lb n="f_002.008.g.015" facs="#f_002.008.g.015" />小兒の母は狂人のやうになつて神を怨むで
+        <lb n="f_002.008.g.016" facs="#f_002.008.g.016" />ゐる。助かつた若者は偏に神の御庇ぞと立
+        <lb n="f_002.008.g.017" facs="#f_002.008.g.017" />んでゐる。私共は之を如何やうに考へたら
+        <lb n="f_002.008.g.018" facs="#f_002.008.g.018" />ば善いか、教をねがふ。(岡崎、一同朋)
+        <lb n="f_002.008.g.019" facs="#f_002.008.g.019" />聞く所によれば、天王祭の夜、
+        <lb n="f_002.008.g.020" facs="#f_002.008.g.020" />煙火の船には、子供を乘せぬとい
+        <lb n="f_002.008.g.021" facs="#f_002.008.g.021" />ふのが、前からの定めであつた。
+        <lb n="f_002.008.g.022" facs="#f_002.008.g.022" />然るに何時となく此警戒が弛むで
+        <lb n="f_002.008.g.023" facs="#f_002.008.g.023" />つひに斯る氣の毒なことができた
+        <lb n="f_002.008.g.024" facs="#f_002.008.g.024" />固より此度の事の由つて來る其本
+        <lb n="f_002.008.g.025" facs="#f_002.008.g.025" />を遠く遠く尋ぬれば、前の世まで
+        <lb n="f_002.008.g.026" facs="#f_002.008.g.026" />も遡らねばならぬが、近くは其子
+        <lb n="f_002.008.g.027" facs="#f_002.008.g.027" />供及び關係者の油斷が本であつ
+        <lb n="f_002.008.g.028" facs="#f_002.008.g.028" />た。然るに此自分の責任を忘れて、
+        <lb n="f_002.008.g.029" facs="#f_002.008.g.029" />偏に神を怨むといふことは、大き
+        <lb n="f_002.008.g.030" facs="#f_002.008.g.030" />な誤である。天王の神の恩德は、
+        <lb n="f_002.008.g.031" facs="#f_002.008.g.031" />斯る油斷の者をも救ふといふこと
+        <lb n="f_002.008.h.001" facs="#f_002.008.h.001" />ではなくて、大昔の前、斯國斯民
+        <lb n="f_002.008.h.002" facs="#f_002.008.h.002" />のために、一身をさゝげて、誠忠
+        <lb n="f_002.008.h.003" facs="#f_002.008.h.003" />一を盡され、かくて斯日本を今日に
+        <lb n="f_002.008.h.004" facs="#f_002.008.h.004" />「進めて下さつた處にある。然るに
+        <lb n="f_002.008.h.005" facs="#f_002.008.h.005" />其を顧みずして、唯自分一身の我
+        <lb n="f_002.008.h.006" facs="#f_002.008.h.006" />儘な都合のみを本にして、神徳を
+        <lb n="f_002.008.h.007" facs="#f_002.008.h.007" />彼是いふといふことは、亦大きな
+        <lb n="f_002.008.h.008" facs="#f_002.008.h.008" />誤である。
+        <lb n="f_002.008.h.009" facs="#f_002.008.h.009" />助かつた者は神をたゝへてゐる
+        <lb n="f_002.008.h.010" facs="#f_002.008.h.010" />といふけれども、其も矢張自分の
+        <lb n="f_002.008.h.011" facs="#f_002.008.h.011" />「我都合を本にしてのことであれば
+        <lb n="f_002.008.h.012" facs="#f_002.008.h.012" />若し幸に今日は無事であつても、
+        <lb n="f_002.008.h.013" facs="#f_002.008.h.013" />明日にでも其夜の騷ぎが縁となつ
+        <lb n="f_002.008.h.014" facs="#f_002.008.h.014" />て、何等かの障を起したならば、
+        <lb n="f_002.008.h.015" facs="#f_002.008.h.015" />二今日は神をたゝへてゐる彼は、明
+        <lb n="f_002.008.h.016" facs="#f_002.008.h.016" />日必ずや、神を罵る人となるであ
+        <lb n="f_002.008.h.017" facs="#f_002.008.h.017" />らう。
+        <lb n="f_002.008.h.018" facs="#f_002.008.h.018" />私共は明らかに因緣果の大法を
+        <lb n="f_002.008.h.019" facs="#f_002.008.h.019" />さとらねばならぬ。さうして妄に
+        <lb n="f_002.008.h.020" facs="#f_002.008.h.020" />「我儘な思惑を以て、神恩を彼是と
+        <lb n="f_002.008.h.021" facs="#f_002.008.h.021" />計らうてはなりませぬ。
+        <lb n="f_002.008.h.022" facs="#f_002.008.h.022" />規定
+        <lb n="f_002.008.h.023" facs="#f_002.008.h.023" />一一。本誌は、此度、遞信省の第三種郵
+        <lb n="f_002.008.h.024" facs="#f_002.008.h.024" />一便物の認可を受くるため、規定を左の如くに
+        <lb n="f_002.008.h.025" facs="#f_002.008.h.025" />定めました。
+        <lb n="f_002.008.h.026" facs="#f_002.008.h.026" />一部代金五錢(郵税共)半年分金參拾錢
+        <lb n="f_002.008.h.027" facs="#f_002.008.h.027" />一ケ年分金六拾錢
+        <lb n="f_002.008.h.028" facs="#f_002.008.h.028" />一。 讀むで頂きたい方には、 或る期間、御
+        <lb n="f_002.008.h.029" facs="#f_002.008.h.029" />申込なくとも差上げる事があります。
+        <lb n="f_002.008.h.030" facs="#f_002.008.h.030" />一。本誌には他の廣告を受付ませぬ。
+    </div>
+    </body>
+  </text>
+</TEI>

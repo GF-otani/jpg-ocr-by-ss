@@ -1,50 +1,9 @@
 {
   "version": 4,
   "sourceType": "image-folder",
-  "sourceFolder": "C:\\Users\\FujiiGakue\\OneDrive\\デスクトップ\\経典画像\\T0262_『妙法蓮華経』",
-  "sourceName": "T0262_『妙法蓮華経』",
-  "pageCount": 62,
-  "regions": [
-    {
-      "id": "62de07b1-40e7-48ba-96ce-6e76ca5eb402",
-      "name": "範囲 1",
-      "order": 1,
-      "scope": "odd",
-      "x": 0.0857838983050847,
-      "y": 0.0677966101694915,
-      "width": 0.8410560285147974,
-      "height": 0.2655367576469809
-    },
-    {
-      "id": "d259a1df-d4a9-4e31-b4ee-60fd01e30b20",
-      "name": "範囲 2",
-      "order": 2,
-      "scope": "odd",
-      "x": 0.09051779661016945,
-      "y": 0.3288135593220339,
-      "width": 0.834744115952314,
-      "height": 0.25988702289128707
-    },
-    {
-      "id": "7a23c372-f3ce-4b83-88a3-cb364e428d03",
-      "name": "範囲 3",
-      "order": 3,
-      "scope": "odd",
-      "x": 0.0952516949152542,
-      "y": 0.5841808254435911,
-      "width": 0.8315882319046279,
-      "height": 0.25875709663003177
-    },
-    {
-      "id": "3939538f-ca50-4cac-adc6-7e1401fbdf90",
-      "name": "範囲 4",
-      "order": 4,
-      "scope": "even",
-      "x": 0.0763161016949152,
-      "y": 0.0677966101694915,
-      "width": 0.8394780142573988,
-      "height": 0.2655367576469809
-    }
-  ],
+  "sourceFolder": "D:\\Midorigo\\001Midorigo\\003",
+  "sourceName": "003",
+  "pageCount": 8,
+  "regions": [],
   "overrides": {}
 }

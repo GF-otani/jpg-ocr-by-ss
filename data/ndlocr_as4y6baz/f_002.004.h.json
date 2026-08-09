@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3698,
+            0
+          ],
+          [
+            3698,
+            1334
+          ],
+          [
+            3778,
+            0
+          ],
+          [
+            3778,
+            1334
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一にゐられて、無事である。其出立",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3566,
+            0
+          ],
+          [
+            3566,
+            1335
+          ],
+          [
+            3646,
+            0
+          ],
+          [
+            3646,
+            1335
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "一が丁度一日の朝であつて、第一回",
+        "isTextline": "true",
+        "confidence": 0.805,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3428,
+            0
+          ],
+          [
+            3428,
+            1336
+          ],
+          [
+            3516,
+            0
+          ],
+          [
+            3516,
+            1336
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一の激震は、師の列車が正に御殿場",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3295,
+            42
+          ],
+          [
+            3295,
+            1294
+          ],
+          [
+            3382,
+            42
+          ],
+          [
+            3382,
+            1294
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "を馳せてゐた時であつたとの事。",
+        "isTextline": "true",
+        "confidence": 0.88,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3166,
+            47
+          ],
+          [
+            3166,
+            947
+          ],
+          [
+            3246,
+            47
+          ],
+          [
+            3246,
+            947
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "業力洵に不思議である。",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3029,
+            110
+          ],
+          [
+            3029,
+            1310
+          ],
+          [
+            3116,
+            110
+          ],
+          [
+            3116,
+            1310
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "巣鴨の二同朋をたづねた。其一",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2901,
+            0
+          ],
+          [
+            2901,
+            1327
+          ],
+          [
+            2982,
+            0
+          ],
+          [
+            2982,
+            1327
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "一同朋は、其全事業を燒いてしまつ",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2764,
+            0
+          ],
+          [
+            2764,
+            1335
+          ],
+          [
+            2849,
+            0
+          ],
+          [
+            2849,
+            1335
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "た人であるが、愈々確かに本願の",
+        "isTextline": "true",
+        "confidence": 0.86,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2638,
+            25
+          ],
+          [
+            2638,
+            1337
+          ],
+          [
+            2717,
+            25
+          ],
+          [
+            2717,
+            1337
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "思召を頂くとて、淚ながらに喜ば",
+        "isTextline": "true",
+        "confidence": 0.872,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2512,
+            50
+          ],
+          [
+            2512,
+            514
+          ],
+          [
+            2585,
+            50
+          ],
+          [
+            2585,
+            514
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "れてあつた。",
+        "isTextline": "true",
+        "confidence": 0.914,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2362,
+            302
+          ],
+          [
+            2362,
+            1207
+          ],
+          [
+            2434,
+            302
+          ],
+          [
+            2434,
+            1207
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "(四)本郷、淺草、本所、神田",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2245,
+            128
+          ],
+          [
+            2245,
+            1333
+          ],
+          [
+            2323,
+            128
+          ],
+          [
+            2323,
+            1333
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "廿三日、 空は爽に晴れた。 私は",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2110,
+            0
+          ],
+          [
+            2110,
+            1343
+          ],
+          [
+            2194,
+            0
+          ],
+          [
+            2194,
+            1343
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "一小石川を出て本鄕に入つた。電車",
+        "isTextline": "true",
+        "confidence": 0.832,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1975,
+            41
+          ],
+          [
+            1975,
+            1339
+          ],
+          [
+            2062,
+            41
+          ],
+          [
+            2062,
+            1339
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "の窓から帝國大學の一部の燒跡を",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1843,
+            0
+          ],
+          [
+            1843,
+            1343
+          ],
+          [
+            1928,
+            0
+          ],
+          [
+            1928,
+            1343
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ながめた。私は初め此大學の敎室",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1714,
+            52
+          ],
+          [
+            1714,
+            1334
+          ],
+          [
+            1798,
+            52
+          ],
+          [
+            1798,
+            1334
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "や圖書舘などの燒けたことを聞い",
+        "isTextline": "true",
+        "confidence": 0.899,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1587,
+            44
+          ],
+          [
+            1587,
+            1342
+          ],
+          [
+            1669,
+            44
+          ],
+          [
+            1669,
+            1342
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "た時、只ゝ泣けて仕方がなかつた。",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1453,
+            0
+          ],
+          [
+            1453,
+            1340
+          ],
+          [
+            1536,
+            0
+          ],
+          [
+            1536,
+            1340
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "一今は東洋の文化を以て泰西の文化",
+        "isTextline": "true",
+        "confidence": 0.874,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1326,
+            0
+          ],
+          [
+            1326,
+            1335
+          ],
+          [
+            1402,
+            0
+          ],
+          [
+            1402,
+            1335
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "を補はねばならぬ時である。さう",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1191,
+            41
+          ],
+          [
+            1191,
+            1333
+          ],
+          [
+            1274,
+            41
+          ],
+          [
+            1274,
+            1333
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "して此東洋文化の尊き泉が、茲に",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1062,
+            23
+          ],
+          [
+            1062,
+            1300
+          ],
+          [
+            1145,
+            23
+          ],
+          [
+            1145,
+            1300
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "あつた。幾百億の財力を以ても、",
+        "isTextline": "true",
+        "confidence": 0.885,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            929,
+            46
+          ],
+          [
+            929,
+            1333
+          ],
+          [
+            1013,
+            46
+          ],
+          [
+            1013,
+            1333
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "幾千年の月日を以ても、如何なる",
+        "isTextline": "true",
+        "confidence": 0.716,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            802,
+            45
+          ],
+          [
+            802,
+            1312
+          ],
+          [
+            883,
+            45
+          ],
+          [
+            883,
+            1312
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "人が來て、如何なる法を以ても、",
+        "isTextline": "true",
+        "confidence": 0.866,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            672,
+            0
+          ],
+          [
+            672,
+            1347
+          ],
+          [
+            753,
+            0
+          ],
+          [
+            753,
+            1347
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "重ねて產み出すことのできぬ世界",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            540,
+            0
+          ],
+          [
+            540,
+            1343
+          ],
+          [
+            625,
+            0
+          ],
+          [
+            625,
+            1343
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "「の寶が、茲にあつた。然るに今や",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            407,
+            45
+          ],
+          [
+            407,
+            1315
+          ],
+          [
+            495,
+            45
+          ],
+          [
+            495,
+            1315
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "其が空しく灰燼となつた。一面、",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            278,
+            0
+          ],
+          [
+            278,
+            1341
+          ],
+          [
+            360,
+            0
+          ],
+          [
+            360,
+            1341
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "一人間の智慧の果敢なさを念ふと共",
+        "isTextline": "true",
+        "confidence": 0.845,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            148,
+            32
+          ],
+          [
+            148,
+            1339
+          ],
+          [
+            234,
+            32
+          ],
+          [
+            234,
+            1339
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "に、併も凡夫としての殘惜を押へ",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            23,
+            57
+          ],
+          [
+            23,
+            693
+          ],
+          [
+            97,
+            57
+          ],
+          [
+            97,
+            693
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "ることができぬ。",
+        "isTextline": "true",
+        "confidence": 0.897,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3830,
+    "img_height": 1366,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.004.h.jpg",
+    "img_name": "f_002.004.h.jpg"
+  }
+}

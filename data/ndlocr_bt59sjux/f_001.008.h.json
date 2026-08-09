@@ -1,0 +1,1156 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3778,
+            0
+          ],
+          [
+            3778,
+            1334
+          ],
+          [
+            3844,
+            0
+          ],
+          [
+            3844,
+            1334
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一同朋から贈られた厚志の殘金であつた。私",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3646,
+            22
+          ],
+          [
+            3646,
+            1332
+          ],
+          [
+            3711,
+            22
+          ],
+          [
+            3711,
+            1332
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "は之を本とし其後諸方から贈らるゝ淨志を",
+        "isTextline": "true",
+        "confidence": 0.876,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3512,
+            0
+          ],
+          [
+            3512,
+            1331
+          ],
+          [
+            3578,
+            0
+          ],
+          [
+            3578,
+            1331
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一加へ、之によつて少しづゝ傳道の仕事を進め",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3381,
+            0
+          ],
+          [
+            3381,
+            1337
+          ],
+          [
+            3450,
+            0
+          ],
+          [
+            3450,
+            1337
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一て來ました。傳燈會といふは、この機關に與",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3321,
+            297
+          ],
+          [
+            3321,
+            334
+          ],
+          [
+            3357,
+            297
+          ],
+          [
+            3357,
+            334
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "な",
+        "isTextline": "true",
+        "confidence": 0.384,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3251,
+            52
+          ],
+          [
+            3251,
+            583
+          ],
+          [
+            3315,
+            52
+          ],
+          [
+            3315,
+            583
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "へられた名である。",
+        "isTextline": "true",
+        "confidence": 0.915,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3164,
+            297
+          ],
+          [
+            3164,
+            1144
+          ],
+          [
+            3206,
+            297
+          ],
+          [
+            3206,
+            1144
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "このくわいこヽろざしみなおともだちきふ",
+        "isTextline": "true",
+        "confidence": 0.373,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3097,
+            118
+          ],
+          [
+            3097,
+            1328
+          ],
+          [
+            3163,
+            118
+          ],
+          [
+            3163,
+            1328
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "されば本會の淨志は皆同朋の寄附である",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3031,
+            172
+          ],
+          [
+            3031,
+            1313
+          ],
+          [
+            3076,
+            172
+          ],
+          [
+            3076,
+            1313
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "こた いろ ぢか ぢか ほんくわいしゆし",
+        "isTextline": "true",
+        "confidence": 0.266,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2964,
+            0
+          ],
+          [
+            2964,
+            1335
+          ],
+          [
+            3028,
+            0
+          ],
+          [
+            3028,
+            1335
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一が、之が二種に分れて、直接に本會の主旨を",
+        "isTextline": "true",
+        "confidence": 0.856,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2830,
+            0
+          ],
+          [
+            2830,
+            1335
+          ],
+          [
+            2896,
+            0
+          ],
+          [
+            2896,
+            1335
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "「賛けやうとて寄せられたのを「正」とし、次に",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2700,
+            16
+          ],
+          [
+            2700,
+            1341
+          ],
+          [
+            2765,
+            16
+          ],
+          [
+            2765,
+            1341
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "私に向けられたのを私から本會に納めさせて",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2636,
+            36
+          ],
+          [
+            2636,
+            1255
+          ],
+          [
+            2679,
+            36
+          ],
+          [
+            2679,
+            1255
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "いたゞ じゆん はじめてから さくねん",
+        "isTextline": "true",
+        "confidence": 0.323,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2569,
+            0
+          ],
+          [
+            2569,
+            1336
+          ],
+          [
+            2634,
+            0
+          ],
+          [
+            2634,
+            1336
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一項いたのを「准」とする。創立以後、昨年十二",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2505,
+            28
+          ],
+          [
+            2505,
+            842
+          ],
+          [
+            2548,
+            28
+          ],
+          [
+            2548,
+            842
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "ぐわつ くわいけいのあらましつぎごと",
+        "isTextline": "true",
+        "confidence": 0.642,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2436,
+            0
+          ],
+          [
+            2436,
+            1117
+          ],
+          [
+            2500,
+            0
+          ],
+          [
+            2500,
+            1117
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一月までの會計概要は次の如くである。",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2368,
+            90
+          ],
+          [
+            2368,
+            1267
+          ],
+          [
+            2411,
+            90
+          ],
+          [
+            2411,
+            1267
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "わたくしこヽこのおこヽろざし おともだちみなさま",
+        "isTextline": "true",
+        "confidence": 0.385,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2303,
+            112
+          ],
+          [
+            2303,
+            1304
+          ],
+          [
+            2366,
+            112
+          ],
+          [
+            2366,
+            1304
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "私は茲に此厚志について、同朋の兄姉に、",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2243,
+            47
+          ],
+          [
+            2243,
+            609
+          ],
+          [
+            2283,
+            47
+          ],
+          [
+            2283,
+            609
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "つゝし おれい まうしあ",
+        "isTextline": "true",
+        "confidence": 0.358,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2174,
+            41
+          ],
+          [
+            2174,
+            1279
+          ],
+          [
+            2241,
+            41
+          ],
+          [
+            2241,
+            1279
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "謹みて御禮を申上げます。(多田鼎)",
+        "isTextline": "true",
+        "confidence": 0.868,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2076,
+            109
+          ],
+          [
+            2076,
+            788
+          ],
+          [
+            2137,
+            109
+          ],
+          [
+            2137,
+            788
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "收入六九三・四四",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1977,
+            176
+          ],
+          [
+            1977,
+            1050
+          ],
+          [
+            2040,
+            176
+          ],
+          [
+            2040,
+            1050
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "内譯(正)二九五・五四",
+        "isTextline": "true",
+        "confidence": 0.938,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1889,
+            500
+          ],
+          [
+            1889,
+            1049
+          ],
+          [
+            1951,
+            500
+          ],
+          [
+            1951,
+            1049
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "(准)三九六・九四",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1801,
+            176
+          ],
+          [
+            1801,
+            1312
+          ],
+          [
+            1864,
+            176
+          ],
+          [
+            1864,
+            1312
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "利子・九六(大正十年後未算)",
+        "isTextline": "true",
+        "confidence": 0.903,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1706,
+            111
+          ],
+          [
+            1706,
+            782
+          ],
+          [
+            1767,
+            111
+          ],
+          [
+            1767,
+            782
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "支出三九八・二六",
+        "isTextline": "true",
+        "confidence": 0.934,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1604,
+            176
+          ],
+          [
+            1604,
+            1179
+          ],
+          [
+            1667,
+            176
+          ],
+          [
+            1667,
+            1179
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "内譯(謝禮費)一七六・一六",
+        "isTextline": "true",
+        "confidence": 0.931,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1517,
+            498
+          ],
+          [
+            1517,
+            1180
+          ],
+          [
+            1578,
+            498
+          ],
+          [
+            1578,
+            1180
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "(少年會)五七・三〇",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1430,
+            501
+          ],
+          [
+            1430,
+            1177
+          ],
+          [
+            1490,
+            501
+          ],
+          [
+            1490,
+            1177
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "(贈與費)八六・九六",
+        "isTextline": "true",
+        "confidence": 0.906,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1342,
+            501
+          ],
+          [
+            1342,
+            1176
+          ],
+          [
+            1402,
+            501
+          ],
+          [
+            1402,
+            1176
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "(視察費)一〇・〇〇",
+        "isTextline": "true",
+        "confidence": 0.93,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1254,
+            498
+          ],
+          [
+            1254,
+            1176
+          ],
+          [
+            1314,
+            498
+          ],
+          [
+            1314,
+            1176
+          ]
+        ],
+        "id": 29,
+        "isVertical": "true",
+        "text": "(出版費)六〇・七四",
+        "isTextline": "true",
+        "confidence": 0.924,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1167,
+            498
+          ],
+          [
+            1167,
+            1173
+          ],
+          [
+            1226,
+            498
+          ],
+          [
+            1226,
+            1173
+          ]
+        ],
+        "id": 30,
+        "isVertical": "true",
+        "text": "(雜費)七・一〇",
+        "isTextline": "true",
+        "confidence": 0.917,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1079,
+            173
+          ],
+          [
+            1079,
+            849
+          ],
+          [
+            1140,
+            173
+          ],
+          [
+            1140,
+            849
+          ]
+        ],
+        "id": 31,
+        "isVertical": "true",
+        "text": "殘金二九五・一八",
+        "isTextline": "true",
+        "confidence": 0.934,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            896,
+            118
+          ],
+          [
+            896,
+            1057
+          ],
+          [
+            937,
+            118
+          ],
+          [
+            937,
+            1057
+          ]
+        ],
+        "id": 32,
+        "isVertical": "true",
+        "text": "ほんじでんとうくわいおこゝろざしもつだ",
+        "isTextline": "true",
+        "confidence": 0.404,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            829,
+            72
+          ],
+          [
+            829,
+            1333
+          ],
+          [
+            893,
+            72
+          ],
+          [
+            893,
+            1333
+          ]
+        ],
+        "id": 33,
+        "isVertical": "true",
+        "text": "一、本誌は傳燈會の淨志を以て、出しますか",
+        "isTextline": "true",
+        "confidence": 0.895,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            763,
+            221
+          ],
+          [
+            763,
+            1343
+          ],
+          [
+            808,
+            221
+          ],
+          [
+            808,
+            1343
+          ]
+        ],
+        "id": 34,
+        "isVertical": "true",
+        "text": "そのあひだむだいわかのぞみちかたなん",
+        "isTextline": "true",
+        "confidence": 0.607,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            696,
+            116
+          ],
+          [
+            696,
+            1342
+          ],
+          [
+            761,
+            116
+          ],
+          [
+            761,
+            1342
+          ]
+        ],
+        "id": 35,
+        "isVertical": "true",
+        "text": "ら、其間、無代で頒ちます。望の御方は何",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            632,
+            110
+          ],
+          [
+            632,
+            846
+          ],
+          [
+            674,
+            110
+          ],
+          [
+            674,
+            846
+          ]
+        ],
+        "id": 36,
+        "isVertical": "true",
+        "text": "がうおくおまうしこみくだ",
+        "isTextline": "true",
+        "confidence": 0.534,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            565,
+            112
+          ],
+          [
+            565,
+            914
+          ],
+          [
+            627,
+            112
+          ],
+          [
+            627,
+            914
+          ]
+        ],
+        "id": 37,
+        "isVertical": "true",
+        "text": "號まで贈れと御申込下さい。",
+        "isTextline": "true",
+        "confidence": 0.921,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            502,
+            215
+          ],
+          [
+            502,
+            1258
+          ],
+          [
+            543,
+            215
+          ],
+          [
+            543,
+            1258
+          ]
+        ],
+        "id": 38,
+        "isVertical": "true",
+        "text": "ほんくわいよいたゞかたあ",
+        "isTextline": "true",
+        "confidence": 0.549,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            435,
+            138
+          ],
+          [
+            435,
+            1338
+          ],
+          [
+            502,
+            138
+          ],
+          [
+            502,
+            1338
+          ]
+        ],
+        "id": 39,
+        "isVertical": "true",
+        "text": "一、本會から讀むで頂きたい方には、或る",
+        "isTextline": "true",
+        "confidence": 0.9,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            372,
+            175
+          ],
+          [
+            372,
+            1176
+          ],
+          [
+            415,
+            175
+          ],
+          [
+            415,
+            1176
+          ]
+        ],
+        "id": 40,
+        "isVertical": "true",
+        "text": "ときのあひだおまうしこみさしあ こと",
+        "isTextline": "true",
+        "confidence": 0.538,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            308,
+            173
+          ],
+          [
+            308,
+            1340
+          ],
+          [
+            371,
+            173
+          ],
+          [
+            371,
+            1340
+          ]
+        ],
+        "id": 41,
+        "isVertical": "true",
+        "text": "期間、御申込なくとも差上げる事があり",
+        "isTextline": "true",
+        "confidence": 0.921,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            228,
+            177
+          ],
+          [
+            228,
+            330
+          ],
+          [
+            280,
+            177
+          ],
+          [
+            280,
+            330
+          ]
+        ],
+        "id": 42,
+        "isVertical": "true",
+        "text": "ます。",
+        "isTextline": "true",
+        "confidence": 0.891,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            88,
+            134
+          ],
+          [
+            88,
+            1181
+          ],
+          [
+            151,
+            134
+          ],
+          [
+            151,
+            1181
+          ]
+        ],
+        "id": 43,
+        "isVertical": "true",
+        "text": "一、本誌にば他の廣告を受付ませぬ。",
+        "isTextline": "true",
+        "confidence": 0.91,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3914,
+    "img_height": 1406,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.008.h.jpg",
+    "img_name": "f_001.008.h.jpg"
+  }
+}

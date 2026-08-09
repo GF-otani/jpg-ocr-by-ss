@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3707,
+            57
+          ],
+          [
+            3707,
+            1317
+          ],
+          [
+            3789,
+            57
+          ],
+          [
+            3789,
+            1317
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "一に其法にあることを忘れてはな",
+        "isTextline": "true",
+        "confidence": 0.873,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3590,
+            29
+          ],
+          [
+            3590,
+            249
+          ],
+          [
+            3666,
+            29
+          ],
+          [
+            3666,
+            249
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "らぬ。",
+        "isTextline": "true",
+        "confidence": 0.558,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3447,
+            0
+          ],
+          [
+            3447,
+            1317
+          ],
+          [
+            3535,
+            0
+          ],
+          [
+            3535,
+            1317
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "一三千年の前の春、釋尊が此世を",
+        "isTextline": "true",
+        "confidence": 0.805,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3326,
+            0
+          ],
+          [
+            3326,
+            1321
+          ],
+          [
+            3406,
+            0
+          ],
+          [
+            3406,
+            1321
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "去りたまふ時、數多の弟子は、天",
+        "isTextline": "true",
+        "confidence": 0.772,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3193,
+            0
+          ],
+          [
+            3193,
+            1281
+          ],
+          [
+            3277,
+            0
+          ],
+          [
+            3277,
+            1281
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "にもがき、地に悶えて、「世の光、",
+        "isTextline": "true",
+        "confidence": 0.865,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3058,
+            0
+          ],
+          [
+            3058,
+            1322
+          ],
+          [
+            3152,
+            0
+          ],
+          [
+            3152,
+            1322
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "思ひがけなくも消えたまふ、私共",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2932,
+            8
+          ],
+          [
+            2932,
+            1313
+          ],
+          [
+            3016,
+            8
+          ],
+          [
+            3016,
+            1313
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "は之から如何して覺にむかふこと",
+        "isTextline": "true",
+        "confidence": 0.877,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2800,
+            0
+          ],
+          [
+            2800,
+            1326
+          ],
+          [
+            2887,
+            0
+          ],
+          [
+            2887,
+            1326
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "「ができるか」というて泣いた。爾",
+        "isTextline": "true",
+        "confidence": 0.859,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2676,
+            0
+          ],
+          [
+            2676,
+            1318
+          ],
+          [
+            2756,
+            0
+          ],
+          [
+            2756,
+            1318
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "一時、釋尊は吳々も慰めさせられた",
+        "isTextline": "true",
+        "confidence": 0.887,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2545,
+            0
+          ],
+          [
+            2545,
+            1317
+          ],
+          [
+            2628,
+            0
+          ],
+          [
+            2628,
+            1317
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "一諸々の比丘よ。決して悲むではな",
+        "isTextline": "true",
+        "confidence": 0.831,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2411,
+            0
+          ],
+          [
+            2411,
+            1312
+          ],
+          [
+            2495,
+            0
+          ],
+          [
+            2495,
+            1312
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "らぬ。我が五十年の間、爾等のた",
+        "isTextline": "true",
+        "confidence": 0.812,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2283,
+            0
+          ],
+          [
+            2283,
+            1320
+          ],
+          [
+            2369,
+            0
+          ],
+          [
+            2369,
+            1320
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "「めに説いておいた法が、正しく爾",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2148,
+            0
+          ],
+          [
+            2148,
+            1320
+          ],
+          [
+            2238,
+            0
+          ],
+          [
+            2238,
+            1320
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "等の師であり、善知識である。爾",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2021,
+            24
+          ],
+          [
+            2021,
+            1313
+          ],
+          [
+            2106,
+            24
+          ],
+          [
+            2106,
+            1313
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "等は、我が肉身が茲に見えぬやう",
+        "isTextline": "true",
+        "confidence": 0.896,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1895,
+            0
+          ],
+          [
+            1895,
+            1276
+          ],
+          [
+            1971,
+            0
+          ],
+          [
+            1971,
+            1276
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "になるからとて歎いてはならぬ。",
+        "isTextline": "true",
+        "confidence": 0.817,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1758,
+            0
+          ],
+          [
+            1758,
+            1307
+          ],
+          [
+            1844,
+            0
+          ],
+          [
+            1844,
+            1307
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "醫が居らずとも、其醫が其病者の",
+        "isTextline": "true",
+        "confidence": 0.858,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1632,
+            12
+          ],
+          [
+            1632,
+            1313
+          ],
+          [
+            1712,
+            12
+          ],
+          [
+            1712,
+            1313
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "ためにとて與へてくれた藥さへあ",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1495,
+            0
+          ],
+          [
+            1495,
+            1307
+          ],
+          [
+            1583,
+            0
+          ],
+          [
+            1583,
+            1307
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "らば、其病は直る。私が今爾等に",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1373,
+            0
+          ],
+          [
+            1373,
+            1297
+          ],
+          [
+            1456,
+            0
+          ],
+          [
+            1456,
+            1297
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "別れても、私が爾等のために與へ",
+        "isTextline": "true",
+        "confidence": 0.881,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1242,
+            0
+          ],
+          [
+            1242,
+            1301
+          ],
+          [
+            1324,
+            0
+          ],
+          [
+            1324,
+            1301
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "ておいた法が、爾等を救ふ。既に",
+        "isTextline": "true",
+        "confidence": 0.827,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1110,
+            0
+          ],
+          [
+            1110,
+            1311
+          ],
+          [
+            1194,
+            0
+          ],
+          [
+            1194,
+            1311
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "斯法がある。我が滅後、縱ひ幾百",
+        "isTextline": "true",
+        "confidence": 0.776,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            979,
+            0
+          ],
+          [
+            979,
+            1312
+          ],
+          [
+            1069,
+            0
+          ],
+          [
+            1069,
+            1312
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "千年を經ても、爾等が順次に斯法",
+        "isTextline": "true",
+        "confidence": 0.871,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            852,
+            0
+          ],
+          [
+            852,
+            1277
+          ],
+          [
+            933,
+            0
+          ],
+          [
+            933,
+            1277
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "を行ひゆかば、そこに私がをる。",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            718,
+            0
+          ],
+          [
+            718,
+            1313
+          ],
+          [
+            801,
+            0
+          ],
+          [
+            801,
+            1313
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "如來の法身は、そこに常にゐて滅",
+        "isTextline": "true",
+        "confidence": 0.818,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            588,
+            0
+          ],
+          [
+            588,
+            1307
+          ],
+          [
+            670,
+            0
+          ],
+          [
+            670,
+            1307
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "することはない。」これが我が大聖",
+        "isTextline": "true",
+        "confidence": 0.855,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            463,
+            0
+          ],
+          [
+            463,
+            1307
+          ],
+          [
+            546,
+            0
+          ],
+          [
+            546,
+            1307
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "の最後の遺誡であつた。誠に醫は",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            327,
+            0
+          ],
+          [
+            327,
+            1312
+          ],
+          [
+            413,
+            0
+          ],
+          [
+            413,
+            1312
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "直に病者をすくはぬ、醫の藥が救",
+        "isTextline": "true",
+        "confidence": 0.84,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            198,
+            0
+          ],
+          [
+            198,
+            1313
+          ],
+          [
+            280,
+            0
+          ],
+          [
+            280,
+            1313
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "ふ。病者に注がれる醫の力は、其",
+        "isTextline": "true",
+        "confidence": 0.811,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            71,
+            0
+          ],
+          [
+            71,
+            1311
+          ],
+          [
+            153,
+            0
+          ],
+          [
+            153,
+            1311
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "藥にこめてある。されば藥は醫の",
+        "isTextline": "true",
+        "confidence": 0.846,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3819,
+    "img_height": 1364,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.001.d.jpg",
+    "img_name": "f_002.001.d.jpg"
+  }
+}

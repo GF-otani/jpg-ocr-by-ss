@@ -1,0 +1,740 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3617,
+            296
+          ],
+          [
+            3617,
+            631
+          ],
+          [
+            3697,
+            296
+          ],
+          [
+            3697,
+            631
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "目次",
+        "isTextline": "true",
+        "confidence": 0.937,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3465,
+            69
+          ],
+          [
+            3465,
+            612
+          ],
+          [
+            3530,
+            69
+          ],
+          [
+            3530,
+            612
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "■歸敬◎愛の陶冶",
+        "isTextline": "true",
+        "confidence": 0.918,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3357,
+            68
+          ],
+          [
+            3357,
+            1273
+          ],
+          [
+            3423,
+            68
+          ],
+          [
+            3423,
+            1273
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "■『大經』の本義(一)多田鼎",
+        "isTextline": "true",
+        "confidence": 0.928,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3252,
+            69
+          ],
+          [
+            3252,
+            1270
+          ],
+          [
+            3320,
+            69
+          ],
+          [
+            3320,
+            1270
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "一かりずまゐ佐々木義之",
+        "isTextline": "true",
+        "confidence": 0.928,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3144,
+            67
+          ],
+          [
+            3144,
+            1272
+          ],
+          [
+            3211,
+            67
+          ],
+          [
+            3211,
+            1272
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "■病に臥してよしゆき",
+        "isTextline": "true",
+        "confidence": 0.926,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3039,
+            4
+          ],
+          [
+            3039,
+            1278
+          ],
+          [
+            3108,
+            4
+          ],
+          [
+            3108,
+            1278
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "■海外にてあへる三婦人佐々木月樵",
+        "isTextline": "true",
+        "confidence": 0.916,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2930,
+            65
+          ],
+          [
+            2930,
+            1269
+          ],
+          [
+            2996,
+            65
+          ],
+          [
+            2996,
+            1269
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "花束多田鼎",
+        "isTextline": "true",
+        "confidence": 0.926,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2825,
+            65
+          ],
+          [
+            2825,
+            1004
+          ],
+          [
+            2889,
+            65
+          ],
+          [
+            2889,
+            1004
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "■扉を開いて(一)同",
+        "isTextline": "true",
+        "confidence": 0.934,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2718,
+            63
+          ],
+          [
+            2718,
+            805
+          ],
+          [
+            2785,
+            63
+          ],
+          [
+            2785,
+            805
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "■傳燈會の性質◎注意",
+        "isTextline": "true",
+        "confidence": 0.912,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2399,
+            248
+          ],
+          [
+            2399,
+            700
+          ],
+          [
+            2506,
+            248
+          ],
+          [
+            2506,
+            700
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "歸敬",
+        "isTextline": "true",
+        "confidence": 0.925,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2251,
+            107
+          ],
+          [
+            2251,
+            843
+          ],
+          [
+            2325,
+            107
+          ],
+          [
+            2325,
+            843
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "なむ、あみだぶつ。",
+        "isTextline": "true",
+        "confidence": 0.908,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2116,
+            111
+          ],
+          [
+            2116,
+            1330
+          ],
+          [
+            2192,
+            111
+          ],
+          [
+            2192,
+            1330
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "私は永く愚かな日をかさねてま",
+        "isTextline": "true",
+        "confidence": 0.919,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1985,
+            17
+          ],
+          [
+            1985,
+            1327
+          ],
+          [
+            2063,
+            17
+          ],
+          [
+            2063,
+            1327
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "ゐりました。既にあなたのしろし",
+        "isTextline": "true",
+        "confidence": 0.909,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1855,
+            0
+          ],
+          [
+            1855,
+            1326
+          ],
+          [
+            1935,
+            0
+          ],
+          [
+            1935,
+            1326
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "めすやうに、内に泥のやうな思を",
+        "isTextline": "true",
+        "confidence": 0.902,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1729,
+            0
+          ],
+          [
+            1729,
+            1327
+          ],
+          [
+            1806,
+            0
+          ],
+          [
+            1806,
+            1327
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "かゝへつゝ、惱みの炎をもやしな",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1592,
+            5
+          ],
+          [
+            1592,
+            1320
+          ],
+          [
+            1678,
+            5
+          ],
+          [
+            1678,
+            1320
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "がら、外には激しい轉變の波にゆ",
+        "isTextline": "true",
+        "confidence": 0.918,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1468,
+            0
+          ],
+          [
+            1468,
+            1199
+          ],
+          [
+            1545,
+            0
+          ],
+          [
+            1545,
+            1199
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "られて狂ひつゞけてきました。",
+        "isTextline": "true",
+        "confidence": 0.901,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1333,
+            10
+          ],
+          [
+            1333,
+            1326
+          ],
+          [
+            1415,
+            10
+          ],
+          [
+            1415,
+            1326
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "其あひだ、私は幾たびも、あな",
+        "isTextline": "true",
+        "confidence": 0.889,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1205,
+            16
+          ],
+          [
+            1205,
+            1316
+          ],
+          [
+            1288,
+            16
+          ],
+          [
+            1288,
+            1316
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "たをたづねました。けれども盲の",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1071,
+            0
+          ],
+          [
+            1071,
+            1323
+          ],
+          [
+            1154,
+            0
+          ],
+          [
+            1154,
+            1323
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "私は、どこにも、あなたの御光を",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            936,
+            0
+          ],
+          [
+            936,
+            1329
+          ],
+          [
+            1024,
+            0
+          ],
+          [
+            1024,
+            1329
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "拜むことができず、あなたの御手",
+        "isTextline": "true",
+        "confidence": 0.894,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            811,
+            7
+          ],
+          [
+            811,
+            1321
+          ],
+          [
+            890,
+            7
+          ],
+          [
+            890,
+            1321
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "にも觸れることができませなんだ",
+        "isTextline": "true",
+        "confidence": 0.923,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            0
+          ],
+          [
+            679,
+            1324
+          ],
+          [
+            763,
+            0
+          ],
+          [
+            763,
+            1324
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "折々は、是こそあなたの御すがた",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            553,
+            0
+          ],
+          [
+            553,
+            1325
+          ],
+          [
+            632,
+            0
+          ],
+          [
+            632,
+            1325
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "ぞと、飛び立つ程に喜んだことも",
+        "isTextline": "true",
+        "confidence": 0.898,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            415,
+            3
+          ],
+          [
+            415,
+            1325
+          ],
+          [
+            501,
+            3
+          ],
+          [
+            501,
+            1325
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "ありましたが、其掴へた者は、皆",
+        "isTextline": "true",
+        "confidence": 0.918,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            294,
+            0
+          ],
+          [
+            294,
+            1319
+          ],
+          [
+            370,
+            0
+          ],
+          [
+            370,
+            1319
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "私の幻でありました。つひには",
+        "isTextline": "true",
+        "confidence": 0.888,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            159,
+            0
+          ],
+          [
+            159,
+            1284
+          ],
+          [
+            239,
+            0
+          ],
+          [
+            239,
+            1284
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "私は、底もしられぬ暗におちて、",
+        "isTextline": "true",
+        "confidence": 0.893,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            32,
+            5
+          ],
+          [
+            32,
+            1102
+          ],
+          [
+            115,
+            5
+          ],
+          [
+            115,
+            1102
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "たゞもだえにもだえました。",
+        "isTextline": "true",
+        "confidence": 0.932,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3880,
+    "img_height": 1398,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_001.001.b.jpg",
+    "img_name": "f_001.001.b.jpg"
+  }
+}

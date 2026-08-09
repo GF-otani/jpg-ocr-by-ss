@@ -1,0 +1,766 @@
+{
+  "contents": [
+    [
+      {
+        "boundingBox": [
+          [
+            3681,
+            0
+          ],
+          [
+            3681,
+            1301
+          ],
+          [
+            3765,
+            0
+          ],
+          [
+            3765,
+            1301
+          ]
+        ],
+        "id": 0,
+        "isVertical": "true",
+        "text": "ゑて來た。避難者が、ぼつぼつと",
+        "isTextline": "true",
+        "confidence": 0.832,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3553,
+            0
+          ],
+          [
+            3553,
+            1311
+          ],
+          [
+            3635,
+            0
+          ],
+          [
+            3635,
+            1311
+          ]
+        ],
+        "id": 1,
+        "isVertical": "true",
+        "text": "歸りかけてきた。六日の深夜、名",
+        "isTextline": "true",
+        "confidence": 0.82,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3421,
+            0
+          ],
+          [
+            3421,
+            1302
+          ],
+          [
+            3505,
+            0
+          ],
+          [
+            3505,
+            1302
+          ]
+        ],
+        "id": 2,
+        "isVertical": "true",
+        "text": "古屋驛に迎へた避難者の群の慘め",
+        "isTextline": "true",
+        "confidence": 0.825,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3289,
+            0
+          ],
+          [
+            3289,
+            1311
+          ],
+          [
+            3372,
+            0
+          ],
+          [
+            3372,
+            1311
+          ]
+        ],
+        "id": 3,
+        "isVertical": "true",
+        "text": "な姿は、私の横着な冷い心に涙を",
+        "isTextline": "true",
+        "confidence": 0.864,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3160,
+            0
+          ],
+          [
+            3160,
+            1310
+          ],
+          [
+            3241,
+            0
+          ],
+          [
+            3241,
+            1310
+          ]
+        ],
+        "id": 4,
+        "isVertical": "true",
+        "text": "催させた。箱根にて震災にあはせ",
+        "isTextline": "true",
+        "confidence": 0.787,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            3030,
+            0
+          ],
+          [
+            3030,
+            1313
+          ],
+          [
+            3110,
+            0
+          ],
+          [
+            3110,
+            1313
+          ]
+        ],
+        "id": 5,
+        "isVertical": "true",
+        "text": "られた東本願寺法主は、十日の朝",
+        "isTextline": "true",
+        "confidence": 0.796,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2899,
+            0
+          ],
+          [
+            2899,
+            1318
+          ],
+          [
+            2981,
+            0
+          ],
+          [
+            2981,
+            1318
+          ]
+        ],
+        "id": 6,
+        "isVertical": "true",
+        "text": "激しき雨を衝いて、岡崎に來られ、",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2768,
+            0
+          ],
+          [
+            2768,
+            1318
+          ],
+          [
+            2849,
+            0
+          ],
+          [
+            2849,
+            1318
+          ]
+        ],
+        "id": 7,
+        "isVertical": "true",
+        "text": "大に同朋を勵まして下さつた。私",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2638,
+            14
+          ],
+          [
+            2638,
+            1306
+          ],
+          [
+            2717,
+            14
+          ],
+          [
+            2717,
+            1306
+          ]
+        ],
+        "id": 8,
+        "isVertical": "true",
+        "text": "共、今はぢつとしてゐられぬこと",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2508,
+            0
+          ],
+          [
+            2508,
+            1312
+          ],
+          [
+            2588,
+            0
+          ],
+          [
+            2588,
+            1312
+          ]
+        ],
+        "id": 9,
+        "isVertical": "true",
+        "text": "となつて、時には蒲郡の驛頭にた",
+        "isTextline": "true",
+        "confidence": 0.85,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2379,
+            10
+          ],
+          [
+            2379,
+            1303
+          ],
+          [
+            2459,
+            10
+          ],
+          [
+            2459,
+            1303
+          ]
+        ],
+        "id": 10,
+        "isVertical": "true",
+        "text": "ち、時には避難者を待かねてゐる",
+        "isTextline": "true",
+        "confidence": 0.551,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2247,
+            0
+          ],
+          [
+            2247,
+            1311
+          ],
+          [
+            2329,
+            0
+          ],
+          [
+            2329,
+            1311
+          ]
+        ],
+        "id": 11,
+        "isVertical": "true",
+        "text": "其兩親や兄弟を見まつた。役場は",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            2118,
+            0
+          ],
+          [
+            2118,
+            1312
+          ],
+          [
+            2195,
+            0
+          ],
+          [
+            2195,
+            1312
+          ]
+        ],
+        "id": 12,
+        "isVertical": "true",
+        "text": "義金を募つた。青年團は麥粉をあ",
+        "isTextline": "true",
+        "confidence": 0.848,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1985,
+            0
+          ],
+          [
+            1985,
+            1307
+          ],
+          [
+            2068,
+            0
+          ],
+          [
+            2068,
+            1307
+          ]
+        ],
+        "id": 13,
+        "isVertical": "true",
+        "text": "一つめた。小學校は其兒童に慰問の",
+        "isTextline": "true",
+        "confidence": 0.857,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1855,
+            56
+          ],
+          [
+            1855,
+            1319
+          ],
+          [
+            1935,
+            56
+          ],
+          [
+            1935,
+            1319
+          ]
+        ],
+        "id": 14,
+        "isVertical": "true",
+        "text": "志を出させた。 寺々では追弔會",
+        "isTextline": "true",
+        "confidence": 0.775,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1722,
+            0
+          ],
+          [
+            1722,
+            1317
+          ],
+          [
+            1806,
+            0
+          ],
+          [
+            1806,
+            1317
+          ]
+        ],
+        "id": 15,
+        "isVertical": "true",
+        "text": "一が勤まつた。私共の同朋は、古衣",
+        "isTextline": "true",
+        "confidence": 0.862,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1593,
+            0
+          ],
+          [
+            1593,
+            1320
+          ],
+          [
+            1676,
+            0
+          ],
+          [
+            1676,
+            1320
+          ]
+        ],
+        "id": 16,
+        "isVertical": "true",
+        "text": "や草履や手拭一筋でもとて、十五",
+        "isTextline": "true",
+        "confidence": 0.867,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1466,
+            33
+          ],
+          [
+            1466,
+            1280
+          ],
+          [
+            1542,
+            33
+          ],
+          [
+            1542,
+            1280
+          ]
+        ],
+        "id": 17,
+        "isVertical": "true",
+        "text": "日までに二千餘點の品を集めて、",
+        "isTextline": "true",
+        "confidence": 0.795,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1331,
+            13
+          ],
+          [
+            1331,
+            1106
+          ],
+          [
+            1414,
+            13
+          ],
+          [
+            1414,
+            1106
+          ]
+        ],
+        "id": 18,
+        "isVertical": "true",
+        "text": "東京の救護事務局に送つた。",
+        "isTextline": "true",
+        "confidence": 0.847,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1198,
+            110
+          ],
+          [
+            1198,
+            1319
+          ],
+          [
+            1283,
+            110
+          ],
+          [
+            1283,
+            1319
+          ]
+        ],
+        "id": 19,
+        "isVertical": "true",
+        "text": "下山深明氏は、沼津・清水にき",
+        "isTextline": "true",
+        "confidence": 0.785,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            1073,
+            0
+          ],
+          [
+            1073,
+            1321
+          ],
+          [
+            1155,
+            0
+          ],
+          [
+            1155,
+            1321
+          ]
+        ],
+        "id": 20,
+        "isVertical": "true",
+        "text": "たる避難者の救護に出かけた。或",
+        "isTextline": "true",
+        "confidence": 0.835,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            941,
+            25
+          ],
+          [
+            941,
+            1296
+          ],
+          [
+            1024,
+            25
+          ],
+          [
+            1024,
+            1296
+          ]
+        ],
+        "id": 21,
+        "isVertical": "true",
+        "text": "友は伊豆地方までの震害をしらべ",
+        "isTextline": "true",
+        "confidence": 0.851,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            810,
+            0
+          ],
+          [
+            810,
+            1319
+          ],
+          [
+            892,
+            0
+          ],
+          [
+            892,
+            1319
+          ]
+        ],
+        "id": 22,
+        "isVertical": "true",
+        "text": "た。或友は箱根をこえ、或者は中",
+        "isTextline": "true",
+        "confidence": 0.841,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            679,
+            0
+          ],
+          [
+            679,
+            1279
+          ],
+          [
+            761,
+            0
+          ],
+          [
+            761,
+            1279
+          ]
+        ],
+        "id": 23,
+        "isVertical": "true",
+        "text": "央線から、幾多の困難を凌いで、",
+        "isTextline": "true",
+        "confidence": 0.883,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            549,
+            0
+          ],
+          [
+            549,
+            1294
+          ],
+          [
+            629,
+            0
+          ],
+          [
+            629,
+            1294
+          ]
+        ],
+        "id": 24,
+        "isVertical": "true",
+        "text": "東京に出かけた。政府も國民も一",
+        "isTextline": "true",
+        "confidence": 0.803,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            416,
+            23
+          ],
+          [
+            416,
+            1320
+          ],
+          [
+            502,
+            23
+          ],
+          [
+            502,
+            1320
+          ]
+        ],
+        "id": 25,
+        "isVertical": "true",
+        "text": "致した。諸外國が亦共に厚き同情",
+        "isTextline": "true",
+        "confidence": 0.838,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            286,
+            19
+          ],
+          [
+            286,
+            591
+          ],
+          [
+            369,
+            19
+          ],
+          [
+            369,
+            591
+          ]
+        ],
+        "id": 26,
+        "isVertical": "true",
+        "text": "を寄せて來た。",
+        "isTextline": "true",
+        "confidence": 0.844,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            158,
+            7
+          ],
+          [
+            158,
+            1325
+          ],
+          [
+            240,
+            7
+          ],
+          [
+            240,
+            1325
+          ]
+        ],
+        "id": 27,
+        "isVertical": "true",
+        "text": "一廿日になつて、避難者及び其家",
+        "isTextline": "true",
+        "confidence": 0.852,
+        "class_index": 1
+      },
+      {
+        "boundingBox": [
+          [
+            27,
+            30
+          ],
+          [
+            27,
+            1319
+          ],
+          [
+            113,
+            30
+          ],
+          [
+            113,
+            1319
+          ]
+        ],
+        "id": 28,
+        "isVertical": "true",
+        "text": "族の慰問も、ざつと一期つけらる",
+        "isTextline": "true",
+        "confidence": 0.854,
+        "class_index": 1
+      }
+    ]
+  ],
+  "imginfo": {
+    "img_width": 3821,
+    "img_height": 1365,
+    "img_path": "C:\\JPG_OCR_by_SS\\data\\crops\\f_002.003.d.jpg",
+    "img_name": "f_002.003.d.jpg"
+  }
+}
